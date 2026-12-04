@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="wleGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="22" fill="url(#wleGrad)"/>
+  <path d="M22 3 H58 A19 19 0 0 1 77 22 V27 C56 17 24 17 3 27 V22 A19 19 0 0 1 22 3 Z" fill="#FFFFFF" fill-opacity="0.12"/>
+  <!-- Pita Geometris "W" Berlapis (Sayap Buku Terbuka) -->
+  <path d="M17 27 L29 56 L40 35" fill="none" stroke="#BAE6FD" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 35 L51 56 L63 27" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 27 L29 56" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+  <!-- Bintang Kilau Emas di Puncak Tengah -->
+  <path d="M40 12 Q41 18 47 19 Q41 20 40 26 Q39 20 33 19 Q39 18 40 12 Z" fill="#FCD34D"/>
+</svg>
