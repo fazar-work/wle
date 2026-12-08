@@ -639,14 +639,14 @@ export function BasicEnglishPlayer({
                   </div>
                 </div>
                 <p className="text-xs text-slate-700">
-                  <strong>Alasan:</strong> {chapter.indonesianPitfall.why}
+                  <strong>Why:</strong> {chapter.indonesianPitfall.why}
                 </p>
               </div>
 
               {/* Cek Pemahaman Kilat Sebelum Lanjut */}
               <div className="rounded-2xl border-2 border-sky-200 bg-white p-4 space-y-3">
                 <p className="text-xs font-extrabold uppercase tracking-wider text-blue-600">
-                  ⚡ Cek Cepat Sebelum Masuk Latihan:
+                  ⚡ Quick Check Before Practice:
                 </p>
                 <p className="text-sm sm:text-base font-extrabold text-slate-900">
                   {chapter.warmupCheck.question}
@@ -694,7 +694,7 @@ export function BasicEnglishPlayer({
                 }}
                 className="btn-fun-primary flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-sm sm:text-base font-extrabold text-white cursor-pointer"
               >
-                <span>Lanjut ke Langkah 2: Kosakata Bab Ini</span>
+                <span>Continue to Step 2: Chapter Vocabulary</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
             </section>
@@ -710,13 +710,13 @@ export function BasicEnglishPlayer({
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <span className="rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-xs font-extrabold text-emerald-700">
-                    Langkah 2 dari 5 • Bekal Kosakata
+                    Step 2 of 5 • Key Vocabulary
                   </span>
                   <h2 className="mt-2 text-xl sm:text-2xl font-extrabold text-slate-900">
-                    Kosakata yang Dipakai di Latihan Bab {chapter.chapterNumber}
+                    Vocabulary for Chapter {chapter.chapterNumber}
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600">
-                    Klik tombol suara untuk mendengar pelafalan aslinya sebelum mulai menyusun kalimat.
+                    Click the speaker button to hear natural pronunciation before building sentences.
                   </p>
                 </div>
               </div>
@@ -741,7 +741,7 @@ export function BasicEnglishPlayer({
                     <button
                       type="button"
                       onClick={() => speakEnglish(v.exampleEn)}
-                      title="Dengar contoh kalimat"
+                      title="Listen to example sentence"
                       className="shrink-0 flex h-9 w-9 items-center justify-center rounded-xl border border-sky-200 bg-white text-blue-700 hover:bg-sky-50 cursor-pointer"
                     >
                       {loadingAudioText === v.exampleEn ? (
@@ -757,7 +757,7 @@ export function BasicEnglishPlayer({
               {/* Pemanasan Cocokkan Makna 3 Kata */}
               <div className="rounded-2xl border-2 border-sky-200 bg-white p-4 space-y-3">
                 <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700">
-                  🎯 Pemanasan Kilat — Pilih Arti yang Tepat:
+                  🎯 Quick Warm-up — Choose the Right Meaning:
                 </p>
                 <div className="space-y-3">
                   {vocabQuizItems.map((vq, qIdx) => {
@@ -773,7 +773,7 @@ export function BasicEnglishPlayer({
                         className="rounded-xl bg-[#F8FBFF] border border-sky-100 p-3 space-y-2"
                       >
                         <p className="text-xs sm:text-sm font-extrabold text-slate-900">
-                          Apa arti <span className="text-blue-700">&ldquo;{vq.english}&rdquo;</span>?
+                          What does <span className="text-blue-700">&ldquo;{vq.english}&rdquo;</span> mean?
                         </p>
                         <div className="flex flex-wrap gap-2">
                           {opts.map((o) => {
@@ -814,7 +814,7 @@ export function BasicEnglishPlayer({
                   className="btn-fun-secondary inline-flex items-center gap-1.5 rounded-2xl px-4 py-3 text-xs sm:text-sm font-extrabold cursor-pointer"
                 >
                   <ArrowLeft className="h-4 w-4" />
-                  <span>Rumus 2D</span>
+                  <span>2D Pattern</span>
                 </button>
 
                 <button
@@ -825,7 +825,7 @@ export function BasicEnglishPlayer({
                   }}
                   className="btn-fun-primary inline-flex items-center gap-2 rounded-2xl px-6 py-3 text-xs sm:text-sm font-extrabold text-white cursor-pointer"
                 >
-                  <span>Mulai Latihan 1: Susun Kalimat (10 Soal)</span>
+                  <span>Start Practice 1: Build Sentences (10 Items)</span>
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </div>
@@ -843,11 +843,11 @@ export function BasicEnglishPlayer({
                 <div className="flex items-center gap-2">
                   <span className="rounded-xl bg-indigo-50 border border-indigo-200 px-3 py-1 text-xs font-extrabold text-indigo-700">
                     <Layers className="inline h-3.5 w-3.5 mr-1" />
-                    Susun Kalimat {builderPos + 1} / {builderQueue.length}
+                    Build Sentence {builderPos + 1} / {builderQueue.length}
                   </span>
                   {builderPos >= (isExtraDrillMode ? 6 : chapter.sentenceBuilders.length) && (
                     <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-800">
-                      🔁 Perbaikan Sampai Tepat
+                      🔁 Review Until Correct
                     </span>
                   )}
                 </div>
@@ -861,7 +861,7 @@ export function BasicEnglishPlayer({
                   className="inline-flex items-center gap-1.5 rounded-xl border border-sky-200 bg-[#F8FBFF] px-3 py-1.5 text-xs font-extrabold text-blue-700 hover:bg-sky-50 cursor-pointer"
                 >
                   <Keyboard className="h-3.5 w-3.5" />
-                  <span>{typingMode ? 'Pakai Balok Kata' : 'Ketik Manual'}</span>
+                  <span>{typingMode ? 'Use Word Chips' : 'Type Manually'}</span>
                 </button>
               </div>
 
@@ -880,7 +880,7 @@ export function BasicEnglishPlayer({
                   disabled={builderResult !== null}
                   value={typedDraft}
                   onChange={(e) => setTypedDraft(e.target.value)}
-                  placeholder="Ketik kalimat Bahasa Inggris lengkap di sini..."
+                  placeholder="Type the complete English sentence here..."
                   className="w-full rounded-2xl border-2 border-sky-200 bg-white px-4 py-3.5 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none"
                 />
               ) : (
@@ -889,7 +889,7 @@ export function BasicEnglishPlayer({
                   <div className="min-h-[68px] rounded-2xl border-2 border-dashed border-sky-300 bg-[#F8FBFF] p-3.5 flex flex-wrap items-center gap-2">
                     {pickedChipIndices.length === 0 ? (
                       <span className="text-xs font-semibold text-slate-400">
-                        Ketuk kata-kata di bawah secara berurutan untuk menyusun kalimat...
+                        Tap the words below in order to build the sentence...
                       </span>
                     ) : (
                       pickedChipIndices.map((chipIdx, orderPos) => (
@@ -935,7 +935,7 @@ export function BasicEnglishPlayer({
                   {pickedChipIndices.length > 0 && builderResult === null && (
                     <div className="flex items-center justify-between text-xs text-slate-500">
                       <span>
-                        Pratinjau: <strong className="text-slate-800">{assembledPreview}</strong>
+                        Preview: <strong className="text-slate-800">{assembledPreview}</strong>
                       </span>
                       <button
                         type="button"
@@ -943,7 +943,7 @@ export function BasicEnglishPlayer({
                         className="inline-flex items-center gap-1 font-bold text-slate-500 hover:text-rose-600 cursor-pointer"
                       >
                         <RotateCcw className="h-3.5 w-3.5" />
-                        Ulangi Susunan
+                        Reset Order
                       </button>
                     </div>
                   )}
@@ -964,12 +964,12 @@ export function BasicEnglishPlayer({
                       {builderResult === 'correct' ? (
                         <>
                           <CheckCircle2 className="h-5 w-5 text-emerald-600" />
-                          <span>Sempurna! Susunan Kalimatmu Tepat</span>
+                          <span>Perfect! Your sentence is spot on</span>
                         </>
                       ) : (
                         <>
                           <XCircle className="h-5 w-5 text-rose-600" />
-                          <span>Belum Pas — Soal Ini Akan Muncul Lagi di Akhir Bab</span>
+                          <span>Not quite — we&apos;ll revisit this item at the end</span>
                         </>
                       )}
                     </p>
@@ -980,12 +980,12 @@ export function BasicEnglishPlayer({
                       className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-white px-3 py-1 text-xs font-extrabold text-emerald-800 cursor-pointer"
                     >
                       <Volume2 className="h-3.5 w-3.5" />
-                      <span>Dengar Kalimat</span>
+                      <span>Listen</span>
                     </button>
                   </div>
 
                   <p className="text-sm font-extrabold">
-                    ✅ Jawaban Tepat: &ldquo;{currentBuilder.targetSentence}&rdquo;
+                    ✅ Correct Sentence: &ldquo;{currentBuilder.targetSentence}&rdquo;
                   </p>
                   <p className="text-xs leading-relaxed opacity-90">
                     <InlineFormattedText text={currentBuilder.explanationId} />
@@ -1004,7 +1004,7 @@ export function BasicEnglishPlayer({
                     onClick={handleCheckBuilder}
                     className="btn-fun-primary w-full rounded-2xl py-3.5 text-sm sm:text-base font-extrabold text-white disabled:opacity-40 cursor-pointer"
                   >
-                    Periksa Susunan Kalimat
+                    Check Sentence
                   </button>
                 ) : (
                   <button
@@ -1014,8 +1014,8 @@ export function BasicEnglishPlayer({
                   >
                     <span>
                       {builderPos === builderQueue.length - 1
-                        ? 'Lanjut ke Langkah 4: Speed Drill Cepat →'
-                        : 'Kalimat Berikutnya →'}
+                        ? 'Continue to Step 4: Speed Drill →'
+                        : 'Next Sentence →'}
                     </span>
                   </button>
                 )}
@@ -1038,11 +1038,11 @@ export function BasicEnglishPlayer({
 
                 {drillPos >= (isExtraDrillMode ? 15 : chapter.speedDrills.length) ? (
                   <span className="rounded-full bg-rose-100 px-3 py-1 text-xs font-extrabold text-rose-700">
-                    🔁 Putaran Perbaikan Wajib 100% Benar
+                    🔁 Mastery Review Round
                   </span>
                 ) : (
                   <span className="text-xs font-bold text-slate-400">
-                    Salah = otomatis diulang di akhir
+                    Missed items repeat automatically at the end
                   </span>
                 )}
               </div>
@@ -1105,12 +1105,12 @@ export function BasicEnglishPlayer({
                       {selectedDrillOption === currentDrill.correctAnswer ? (
                         <>
                           <CheckCircle2 className="h-5 w-5 text-emerald-600" />
-                          <span>Tepat Sekali!</span>
+                          <span>Spot on!</span>
                         </>
                       ) : (
                         <>
                           <XCircle className="h-5 w-5 text-rose-600" />
-                          <span>Kurang Tepat — Kita Ulangi Nanti Sampai Hafal</span>
+                          <span>Not quite — we&apos;ll review this again at the end</span>
                         </>
                       )}
                     </p>
@@ -1128,13 +1128,13 @@ export function BasicEnglishPlayer({
                         className="inline-flex items-center gap-1 rounded-xl border border-sky-200 bg-white px-2.5 py-1 text-xs font-extrabold text-blue-700 cursor-pointer"
                       >
                         <Volume2 className="h-3.5 w-3.5" />
-                        <span>Dengar</span>
+                        <span>Listen</span>
                       </button>
                     )}
                   </div>
 
                   <p className="text-xs sm:text-sm leading-relaxed">
-                    <strong>Pembahasan:</strong>{' '}
+                    <strong>Explanation:</strong>{' '}
                     <InlineFormattedText text={currentDrill.explanationId} />
                   </p>
                 </div>
@@ -1149,9 +1149,9 @@ export function BasicEnglishPlayer({
                   <span>
                     {drillPos === drillQueue.length - 1
                       ? isExtraDrillMode
-                        ? 'Lihat Hasil Putaran Tambahan →'
-                        : 'Lanjut ke Langkah 5: Lab Pengucapan →'
-                      : 'Soal Berikutnya →'}
+                        ? 'View Extra Round Summary →'
+                        : 'Continue to Step 5: Speak Lab →'
+                      : 'Next Question →'}
                   </span>
                 </button>
               )}
@@ -1168,10 +1168,10 @@ export function BasicEnglishPlayer({
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 border border-rose-200 px-3 py-1 text-xs font-extrabold text-rose-700">
                   <Mic className="h-3.5 w-3.5" />
-                  Langkah 5 dari 5 • Lab Pengucapan {chapter.pronunciationLab.code}
+                  Step 5 of 5 • Speak Lab {chapter.pronunciationLab.code}
                 </span>
                 <span className="text-xs font-extrabold text-slate-500">
-                  Kalimat {pronPos + 1} / {chapter.pronunciationLab.items.length}
+                  Sentence {pronPos + 1} / {chapter.pronunciationLab.items.length}
                 </span>
               </div>
 
@@ -1218,7 +1218,7 @@ export function BasicEnglishPlayer({
                     className="btn-fun-primary inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-extrabold text-white cursor-pointer"
                   >
                     <Volume2 className="h-4 w-4" />
-                    <span>Putar Suara Asli (1.0x)</span>
+                    <span>Play Normal (1.0x)</span>
                   </button>
 
                   <button
@@ -1227,7 +1227,7 @@ export function BasicEnglishPlayer({
                     className="btn-fun-secondary inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-extrabold cursor-pointer"
                   >
                     <Turtle className="h-4 w-4" />
-                    <span>Putar Pelan (0.75x)</span>
+                    <span>Play Slow (0.75x)</span>
                   </button>
                 </div>
               </div>
@@ -1235,12 +1235,12 @@ export function BasicEnglishPlayer({
               {/* Perekam Suara Murid */}
               <div className="space-y-2.5">
                 <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700">
-                  🎙️ Tirukan Kalimat di Atas dengan Lantang:
+                  🎙️ Repeat the Sentence Above Aloud:
                 </p>
                 <SpeechRecorder
                   value={spokenText}
                   onChange={setSpokenText}
-                  placeholder="Klik 'Tap untuk Mulai Bicara', ucapkan kalimat Bahasa Inggris di atas, atau ketik ulang untuk melatih memori..."
+                  placeholder="Click 'Tap to Speak', say the English sentence aloud, or type it to practice recall..."
                 />
 
                 {spokenText.trim().length > 0 && (
@@ -1253,11 +1253,11 @@ export function BasicEnglishPlayer({
                   >
                     <span>
                       {speechMatchPct >= 65
-                        ? '🎉 Pengucapanmu terdengar sangat jelas dan akurat!'
-                        : '👍 Bagus! Coba ulangi sekali lagi agar kata yang bergaris bawah makin jelas.'}
+                        ? '🎉 Your pronunciation sounds super clear and accurate!'
+                        : '👍 Good try! Repeat once more to make the underlined words even clearer.'}
                     </span>
                     <span className="rounded-lg bg-white px-2.5 py-1 text-xs font-extrabold">
-                      Kecocokan {speechMatchPct}%
+                      Match {speechMatchPct}%
                     </span>
                   </div>
                 )}
@@ -1273,7 +1273,7 @@ export function BasicEnglishPlayer({
                   }}
                   className="btn-fun-secondary rounded-2xl px-4 py-3 text-xs sm:text-sm font-extrabold disabled:opacity-40 cursor-pointer"
                 >
-                  Sebelumnya
+                  Previous
                 </button>
 
                 <button
@@ -1291,8 +1291,8 @@ export function BasicEnglishPlayer({
                 >
                   <span>
                     {pronPos === chapter.pronunciationLab.items.length - 1
-                      ? 'Selesaikan Bab Ini 🎉'
-                      : 'Kalimat Berikutnya →'}
+                      ? 'Complete Chapter 🎉'
+                      : 'Next Sentence →'}
                   </span>
                 </button>
               </div>
@@ -1311,31 +1311,30 @@ export function BasicEnglishPlayer({
 
                 <span className="rounded-full bg-emerald-100 px-3.5 py-1 text-xs font-extrabold text-emerald-800">
                   {savingProgress
-                    ? 'Menyimpan progresmu...'
-                    : `✓ Bab ${chapter.chapterNumber} Tuntas • Total ${Math.max(1, savedRounds)}x Putaran`}
+                    ? 'Saving your progress...'
+                    : `✓ Chapter ${chapter.chapterNumber} Completed • ${Math.max(1, savedRounds)}x Round${Math.max(1, savedRounds) > 1 ? 's' : ''}`}
                 </span>
 
                 <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                  Mantap! Kamu Menuntaskan {chapter.titleId}
+                  Awesome! You Completed {chapter.titleEn}
                 </h1>
                 <p className="max-w-lg text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Semua susunan kalimat dan soal latihan yang sempat meleset sudah kamu perbaiki
-                  sampai tuntas. Kamu bebas mengulang bab ini dengan variasi soal baru atau lanjut
-                  ke bab berikutnya!
+                  Every sentence builder and drill item — including any missed ones — has been
+                  mastered. Practice another fresh round or continue to the next chapter!
                 </p>
               </div>
 
               {/* Ringkasan Ketuntasan Tanpa Skor */}
               <div className="grid grid-cols-2 gap-3 max-w-sm mx-auto">
                 <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-3.5">
-                  <p className="text-xl font-extrabold text-emerald-700">✓ Tuntas</p>
-                  <p className="text-[11px] font-bold text-emerald-800">Semua Soal Dikuasai</p>
+                  <p className="text-xl font-extrabold text-emerald-700">✓ Mastered</p>
+                  <p className="text-[11px] font-bold text-emerald-800">All Items Completed</p>
                 </div>
                 <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5">
                   <p className="text-xl font-extrabold text-amber-700">
                     {Math.max(1, savedRounds)}x
                   </p>
-                  <p className="text-[11px] font-bold text-amber-800">Putaran Bab Ini</p>
+                  <p className="text-[11px] font-bold text-amber-800">Chapter Rounds</p>
                 </div>
               </div>
 
@@ -1350,13 +1349,13 @@ export function BasicEnglishPlayer({
                   {loadingExtraBatch ? (
                     <>
                       <Loader2 className="h-4 w-4 animate-spin" />
-                      <span>Menyiapkan Variasi Kalimat Baru...</span>
+                      <span>Preparing Fresh Variations...</span>
                     </>
                   ) : (
                     <>
                       <Flame className="h-4 w-4 fill-amber-400 text-amber-500" />
                       <span>
-                        Latih Lagi Bab Ini dengan 21 Soal Baru (Putaran Ke-{Math.max(1, savedRounds) + 1})
+                        Practice Again with 21 Fresh Items (Round #{Math.max(1, savedRounds) + 1})
                       </span>
                     </>
                   )}
@@ -1368,7 +1367,7 @@ export function BasicEnglishPlayer({
                     className="btn-fun-primary flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 px-5 text-sm sm:text-base font-extrabold text-white"
                   >
                     <span>
-                      Lanjut ke Bab {chapter.chapterNumber + 1}
+                      Continue to Chapter {chapter.chapterNumber + 1}
                       {nextChapterTitle ? `: ${nextChapterTitle}` : ''}
                     </span>
                     <ArrowRight className="h-4 w-4" />
@@ -1380,7 +1379,7 @@ export function BasicEnglishPlayer({
                   className="inline-flex items-center justify-center gap-1.5 pt-1 text-xs font-extrabold text-slate-500 hover:text-blue-700"
                 >
                   <RefreshCw className="h-3.5 w-3.5" />
-                  <span>Kembali ke Peta 64 Bab Basic English</span>
+                  <span>Back to All 64 Basic English Chapters</span>
                 </Link>
               </div>
             </section>

@@ -32,7 +32,7 @@ export default async function BasicEnglishChapterPage({
     <BasicEnglishPlayer
       key={chapterNum}
       chapter={bundle}
-      nextChapterTitle={nextMeta?.titleId ?? null}
+      nextChapterTitle={nextMeta?.titleEn ?? null}
       initialProgress={initialProgress}
     />
   );
