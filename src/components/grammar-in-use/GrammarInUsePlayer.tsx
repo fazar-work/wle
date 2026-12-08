@@ -1111,7 +1111,9 @@ export function GrammarInUsePlayer({
                     ✅ Correct Sentence: &ldquo;{currentFix.correctSentence}&rdquo;
                     {currentFix.isAlreadyOk ? ' (Already OK)' : ''}
                   </p>
-                  <p className="text-xs leading-relaxed">{currentFix.explanationId}</p>
+                  <p className="text-xs leading-relaxed">
+                    <InlineFormattedText text={currentFix.explanationId} />
+                  </p>
                 </div>
               )}
 
@@ -1238,7 +1240,8 @@ export function GrammarInUsePlayer({
                     </button>
                   </div>
                   <p className="text-xs sm:text-sm leading-relaxed">
-                    <strong>Explanation:</strong> {currentGap.explanationId}
+                    <strong>Explanation:</strong>{' '}
+                    <InlineFormattedText text={currentGap.explanationId} />
                   </p>
                 </div>
               )}

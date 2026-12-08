@@ -681,7 +681,7 @@ export function BasicEnglishPlayer({
                 </div>
                 {warmupSelected && (
                   <p className="text-xs font-semibold text-slate-600">
-                    💡 {chapter.warmupCheck.whyId}
+                    💡 <InlineFormattedText text={chapter.warmupCheck.whyId} />
                   </p>
                 )}
               </div>
@@ -988,7 +988,7 @@ export function BasicEnglishPlayer({
                     ✅ Jawaban Tepat: &ldquo;{currentBuilder.targetSentence}&rdquo;
                   </p>
                   <p className="text-xs leading-relaxed opacity-90">
-                    {currentBuilder.explanationId}
+                    <InlineFormattedText text={currentBuilder.explanationId} />
                   </p>
                 </div>
               )}
@@ -1134,7 +1134,8 @@ export function BasicEnglishPlayer({
                   </div>
 
                   <p className="text-xs sm:text-sm leading-relaxed">
-                    <strong>Pembahasan:</strong> {currentDrill.explanationId}
+                    <strong>Pembahasan:</strong>{' '}
+                    <InlineFormattedText text={currentDrill.explanationId} />
                   </p>
                 </div>
               )}
@@ -1179,7 +1180,7 @@ export function BasicEnglishPlayer({
                   {chapter.pronunciationLab.focusTitle}
                 </h2>
                 <p className="mt-1 text-xs sm:text-sm text-slate-600">
-                  💡 {chapter.pronunciationLab.ruleNoteId}
+                  💡 <InlineFormattedText text={chapter.pronunciationLab.ruleNoteId} />
                 </p>
               </div>
 
