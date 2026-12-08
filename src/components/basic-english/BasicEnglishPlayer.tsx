@@ -25,6 +25,8 @@ import { WordBlockAnimator2D } from '@/components/video/MotionBoard2D';
 import { CoachMascot } from '@/components/ui/CoachMascot';
 import { InlineFormattedText } from '@/components/ui/FormattedText';
 import { SpeechRecorder } from '@/components/ui/SpeechRecorder';
+import { playCelebrateSound } from '@/lib/ui/sound-fx';
+import { launchConfetti } from '@/lib/ui/confetti';
 import type {
   BasicEnglishChapterBundle,
   BasicSentenceBuilderItem,
@@ -254,6 +256,8 @@ export function BasicEnglishPlayer({
   useEffect(() => {
     if (step !== 6 || savedThisRunRef.current) return;
     savedThisRunRef.current = true;
+    playCelebrateSound();
+    launchConfetti();
 
     const elapsedMin = Math.max(
       4,
