@@ -20,7 +20,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "The -ed ending: a person's feelings",
         "ruleId": "Use **-ed** adjectives (**bored, tired, interested, exhausted**) to express how someone feels. Inanimate objects or situations never use this **-ed** form.",
         "examples": [
-          "Rina felt exhausted after commuting two hours in the rain.",
+          "Sofia felt exhausted after commuting two hours in the rain.",
           "Are you interested in joining our weekend cycling group?",
           "The passengers got annoyed when the flight was delayed again."
         ]
@@ -60,14 +60,14 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The subject is an activity (*working twelve hours straight*) that makes people tired, so use **exhausting**."
       },
       {
-        "s": "Sinta was ___ when her childhood friend suddenly walked into the café.",
+        "s": "Chloe was ___ when her childhood friend suddenly walked into the café.",
         "a": "astonished",
         "o": [
           "astonishing",
           "astonish",
           "astonishes"
         ],
-        "e": "We are describing Sinta's feeling of surprise, so the correct form is **astonished**."
+        "e": "We are describing Chloe's feeling of surprise, so the correct form is **astonished**."
       },
       {
         "s": "The directions on the invitation were ___, so several guests went to the wrong hall.",
@@ -181,15 +181,15 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Describing the noun *sign* (a worrying sign), so use **worrying**."
       },
       {
-        "s": "Dimas never listens to anyone else and only brags; people find him really ___.",
-        "c": "Other colleagues get tired whenever Dimas talks for half an hour.",
+        "s": "Ethan never listens to anyone else and only brags; people find him really ___.",
+        "c": "Other colleagues get tired whenever Ethan talks for half an hour.",
         "a": "boring",
         "o": [
           "bored",
           "bore",
           "boredom"
         ],
-        "e": "Here, Dimas's nature makes other people bored, so use **boring**."
+        "e": "Here, Ethan's nature makes other people bored, so use **boring**."
       },
       {
         "s": "We were ___ to hear that the local bookstore is closing next month.",
@@ -209,13 +209,13 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Correct. The traffic jam is the cause of frustration, so it uses **frustrating**."
       },
       {
-        "w": "Nadia felt very tiring after carrying three heavy boxes upstairs.",
-        "r": "Nadia felt very tired after carrying three heavy boxes upstairs.",
-        "e": "Nadia's feeling of tiredness must use **tired**, not **tiring**."
+        "w": "Emma felt very tiring after carrying three heavy boxes upstairs.",
+        "r": "Emma felt very tired after carrying three heavy boxes upstairs.",
+        "e": "Emma's feeling of tiredness must use **tired**, not **tiring**."
       },
       {
-        "w": "Were you surprised when Raka announced his resignation?",
-        "r": "Were you surprised when Raka announced his resignation?",
+        "w": "Were you surprised when Daniel announced his resignation?",
+        "r": "Were you surprised when Daniel announced his resignation?",
         "e": "Correct. **surprised** is appropriate for asking about someone's feelings."
       },
       {
@@ -246,7 +246,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Budi watched a three-hour lecture with no pictures and felt sleepy. (the lecture / be / really / boring)",
+        "sit": "Lucas watched a three-hour lecture with no pictures and felt sleepy. (the lecture / be / really / boring)",
         "t": "The lecture was really boring."
       },
       {
@@ -262,8 +262,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "The match result was surprising."
       },
       {
-        "sit": "Tono read the assembly manual twice and still did not understand it. (Tono / feel / confused / by the manual)",
-        "t": "Tono felt confused by the manual."
+        "sit": "Oliver read the assembly manual twice and still did not understand it. (Oliver / feel / confused / by the manual)",
+        "t": "Oliver felt confused by the manual."
       },
       {
         "sit": "The horror movie had loud sudden noises that scared us. (it / be / a frightening / movie)",
@@ -273,8 +273,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Putri expected a big room, so the tiny hotel room upset her. (Putri / be / disappointed / with the room)",
-        "t": "Putri was disappointed with the room."
+        "sit": "Hannah expected a big room, so the tiny hotel room upset her. (Hannah / be / disappointed / with the room)",
+        "t": "Hannah was disappointed with the room."
       },
       {
         "sit": "Someone keeps tapping a pen loudly next to you during an exam. (that noise / be / very / annoying)",
@@ -302,7 +302,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "ruleId": "The general order of fact adjectives is: **size** -> **age** -> **shape** -> **color** -> **origin** -> **material** + noun. When using **first/next/last** with numbers, place **first/next/last** first (**the first two days**).",
         "examples": [
           "There is a small round wooden table on the balcony.",
-          "Nadia carries a large brown leather tote bag.",
+          "Emma carries a large brown leather tote bag.",
           "I missed the first ten minutes of the webinar."
         ]
       },
@@ -331,7 +331,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Rina found a ___ box in her grandmother's attic.",
+        "s": "Sofia found a ___ box in her grandmother's attic.",
         "a": "small old wooden",
         "o": [
           "wooden old small",
@@ -431,7 +431,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The order is: opinion (**shiny**) -> color (**red**) -> origin (**Italian**) -> noun (**scooter**)."
       },
       {
-        "s": "Fajar seemed ___ during the presentation, even though it was his first pitch.",
+        "s": "Ryan seemed ___ during the presentation, even though it was his first pitch.",
         "a": "confident",
         "o": [
           "confidently",
@@ -570,7 +570,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "Adjective for nouns, adverb (-ly) for verbs",
         "ruleId": "Use an **adjective** before a noun (**a quick reply, heavy rain**), and use an **adverb (-ly)** to explain *how* something is done (**replied quickly, rained heavily**). Careful: the words **friendly, lovely, lonely, silly,** and **elderly** are adjectives, not adverbs.",
         "examples": [
-          "Bima is a patient teacher who explains grammar patiently.",
+          "Liam is a patient teacher who explains grammar patiently.",
           "It rained heavily in Bogor all afternoon.",
           "Everyone at the Makassar branch gave us a friendly welcome."
         ]
@@ -581,7 +581,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "ruleId": "Use an **adjective** after **be, stay, keep, look,** or **feel** (**Please be quiet**), but use an **adverb (-ly)** after an action verb (**Please speak quietly**).",
         "examples": [
           "The roads look icy, so please drive safely.",
-          "Nadia stayed calm and answered every question calmly.",
+          "Emma stayed calm and answered every question calmly.",
           "I felt terrible because I had played terribly in the final set."
         ]
       },
@@ -650,7 +650,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "This word describes the noun **driver**, so it must be an adjective **careful**."
       },
       {
-        "s": "Although the math problem looked hard, Ayu solved it ___ easily.",
+        "s": "Although the math problem looked hard, Lily solved it ___ easily.",
         "a": "surprisingly",
         "o": [
           "surprising",
@@ -670,7 +670,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Before the noun **rain**, use the adjective **heavy**."
       },
       {
-        "s": "Raka speaks English ___ enough to host international webinars.",
+        "s": "Daniel speaks English ___ enough to host international webinars.",
         "a": "fluently",
         "o": [
           "fluent",
@@ -820,10 +820,10 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "The room was reasonably cheap."
       },
       {
-        "sit": "Sinta understood the new accounting software right away. (Sinta / learn / the software / quickly)",
-        "t": "Sinta learned the software quickly.",
+        "sit": "Chloe understood the new accounting software right away. (Chloe / learn / the software / quickly)",
+        "t": "Chloe learned the software quickly.",
         "v": [
-          "Sinta learnt the software quickly."
+          "Chloe learnt the software quickly."
         ]
       },
       {
@@ -834,8 +834,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Budi never rushes or takes risks on the highway. (Budi / always / drive / safely)",
-        "t": "Budi always drives safely."
+        "sit": "Lucas never rushes or takes risks on the highway. (Lucas / always / drive / safely)",
+        "t": "Lucas always drives safely."
       },
       {
         "sit": "Without warning, the projector screen went black. (the screen / go / black / suddenly)",
@@ -855,7 +855,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "good vs well",
         "ruleId": "**good** is an adjective (**a good cook**), while **well** is an adverb (**cooks well**). However, **well** is used as an adjective when it means \"healthy\" (**Are you well?**) and in past participle compounds such as **well-known, well-dressed, well-paid**.",
         "examples": [
-          "Nadia's pronunciation is very good, and she writes well too.",
+          "Emma's pronunciation is very good, and she writes well too.",
           "I hope your parents are keeping well this rainy season.",
           "Pramoedya Ananta Toer is a well-known Indonesian author."
         ]
@@ -883,9 +883,9 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "hard (with effort / intensely)",
-      "leftExample": "Dina trained hard every morning for the marathon.",
+      "leftExample": "Maya trained hard every morning for the marathon.",
       "rightLabel": "hardly (almost not / barely)",
-      "rightExample": "Dina hardly ate anything before the race because she felt nervous.",
+      "rightExample": "Maya hardly ate anything before the race because she felt nervous.",
       "noteId": "**hard** indicates great effort, whereas **hardly** actually means almost zero or barely at all."
     },
     "pitfall": {
@@ -975,7 +975,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Modifies how the two teams played (**played**), so use **well**."
       },
       {
-        "s": "Fajar pushed the jammed drawer ___, and it finally slid open.",
+        "s": "Ryan pushed the jammed drawer ___, and it finally slid open.",
         "a": "hard",
         "o": [
           "hardly",
@@ -1048,8 +1048,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Sinta speaks both Sundanese and English very well.",
-        "r": "Sinta speaks both Sundanese and English very well.",
+        "w": "Chloe speaks both Sundanese and English very well.",
+        "r": "Chloe speaks both Sundanese and English very well.",
         "e": "Correct. **well** is the right adverb for the verb **speaks**."
       },
       {
@@ -1068,8 +1068,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Correct. **hardly any** is appropriate to express a battery level that is almost empty."
       },
       {
-        "w": "Tono studied hardly for three months and passed the civil service test.",
-        "r": "Tono studied hard for three months and passed the civil service test.",
+        "w": "Oliver studied hardly for three months and passed the civil service test.",
+        "r": "Oliver studied hard for three months and passed the civil service test.",
         "e": "**studied hardly** means \"studied almost not at all\"; for \"studied hard / diligently\", use **studied hard**."
       },
       {
@@ -1094,20 +1094,20 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "You played the guitar very well."
       },
       {
-        "sit": "Putri put a lot of effort into her thesis all year. (Putri / work / hard / on her thesis)",
-        "t": "Putri worked hard on her thesis."
+        "sit": "Hannah put a lot of effort into her thesis all year. (Hannah / work / hard / on her thesis)",
+        "t": "Hannah worked hard on her thesis."
       },
       {
         "sit": "The restaurant was so loud that talking was almost impossible. (we / could / hardly / hear / each other)",
         "t": "We could hardly hear each other."
       },
       {
-        "sit": "Ask a friend if they have seen Bima in recent weeks. (you / see / Bima / lately)",
-        "t": "Have you seen Bima lately?"
+        "sit": "Ask a friend if they have seen Liam in recent weeks. (you / see / Liam / lately)",
+        "t": "Have you seen Liam lately?"
       },
       {
-        "sit": "Raka almost never eats sweet desserts. (Raka / hardly ever / eat / cake)",
-        "t": "Raka hardly ever eats cake."
+        "sit": "Daniel almost never eats sweet desserts. (Daniel / hardly ever / eat / cake)",
+        "t": "Daniel hardly ever eats cake."
       },
       {
         "sit": "The sprinter ran at top speed in the final 100 metres. (she / run / very fast / today)",
@@ -1146,7 +1146,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "ruleId": "Use **so ... (that)** or **such ... (that)** to express cause and effect. The conjunction **that** is often omitted in conversation.",
         "examples": [
           "The mango was so sweet (that) the kids finished it in two minutes.",
-          "Rina spoke so clearly that nobody needed subtitles.",
+          "Sofia spoke so clearly that nobody needed subtitles.",
           "It was such an exciting match that the crowd stood up cheering."
         ]
       },
@@ -1285,7 +1285,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Without the noun *time*, the correct form is **so long**."
       },
       {
-        "s": "Nadia has ___ neat handwriting that her notes look printed.",
+        "s": "Emma has ___ neat handwriting that her notes look printed.",
         "a": "such",
         "o": [
           "such a",
@@ -1357,8 +1357,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Correct. The pattern **such a long time** is used correctly."
       },
       {
-        "w": "Dimas walked so fast that I struggled to keep up with him.",
-        "r": "Dimas walked so fast that I struggled to keep up with him.",
+        "w": "Ethan walked so fast that I struggled to keep up with him.",
+        "r": "Ethan walked so fast that I struggled to keep up with him.",
         "e": "Correct. **so** is followed by the adverb **fast** and a **that ...** clause."
       },
       {
@@ -1380,8 +1380,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Rina was exhausted and fell asleep right away. (Rina / be / so tired / that / she / sleep / immediately)",
-        "t": "Rina was so tired that she slept immediately."
+        "sit": "Sofia was exhausted and fell asleep right away. (Sofia / be / so tired / that / she / sleep / immediately)",
+        "t": "Sofia was so tired that she slept immediately."
       },
       {
         "sit": "Your neighbours always help everyone on the street. (they / be / such / kind people)",
@@ -1500,7 +1500,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "*people* is a countable plural noun, so use **too many**."
       },
       {
-        "s": "Fajar didn't practise ___ to win the regional badminton tournament.",
+        "s": "Ryan didn't practise ___ to win the regional badminton tournament.",
         "a": "hard enough",
         "o": [
           "enough hard",
@@ -1571,7 +1571,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Because the pharmacist couldn't even read it, the handwriting is **too messy**."
       },
       {
-        "s": "Putri is seventeen, so she is ___ to apply for a motorbike licence.",
+        "s": "Hannah is seventeen, so she is ___ to apply for a motorbike licence.",
         "a": "old enough",
         "o": [
           "enough old",
@@ -1712,7 +1712,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "ruleId": "**pretty** is often used in casual conversation (**pretty good**). Pay attention to article placement: **quite** is placed *before* **a/an** (**quite a nice café**), while **pretty** and **fairly** are placed *after* **a/an** (**a pretty nice café**). **rather** is often used for a negative impression (**rather noisy**) or a positive surprise (**rather delicious!**).",
         "examples": [
           "It's quite an old building, yet the interior is modern.",
-          "Dina speaks Japanese at a pretty high level.",
+          "Maya speaks Japanese at a pretty high level.",
           "The mangoes looked green, so I was surprised they tasted rather sweet."
         ]
       },
@@ -1781,7 +1781,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "After a negative form (*isn't*), use **quite** (**not quite ready**)."
       },
       {
-        "s": "I ___ agree with Pak Budi's point about cutting unnecessary meetings.",
+        "s": "I ___ agree with Pak Lucas's point about cutting unnecessary meetings.",
         "a": "quite",
         "o": [
           "fairly",
@@ -1873,7 +1873,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "**quite right** means \"completely right\"."
       },
       {
-        "s": "Sinta had a ___ busy week, though she still managed to go jogging twice.",
+        "s": "Chloe had a ___ busy week, though she still managed to go jogging twice.",
         "a": "fairly",
         "o": [
           "quite",
@@ -2167,7 +2167,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Before **than**, the comparative form of **far** is **further** (or *farther*)."
       },
       {
-        "s": "Rina's second novel is ___ than her debut book; it explores family history in Maluku.",
+        "s": "Sofia's second novel is ___ than her debut book; it explores family history in Maluku.",
         "a": "more serious",
         "o": [
           "seriouser",
@@ -2224,8 +2224,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "**cheap** is a one-syllable adjective, so it becomes **cheaper**."
       },
       {
-        "w": "Budi speaks English more confidently now than when he started college.",
-        "r": "Budi speaks English more confidently now than when he started college.",
+        "w": "Lucas speaks English more confidently now than when he started college.",
+        "r": "Lucas speaks English more confidently now than when he started college.",
         "e": "Correct. *-ly* adverbs take **more confidently**."
       }
     ],
@@ -2307,8 +2307,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
       "noteId": "Choose **much / far / a lot** if the difference is striking, and **slightly / a bit / a little** if the difference is slight."
     },
     "pitfall": {
-      "wrong": "Rina is two years elder than her brother.",
-      "right": "Rina is two years older than her brother.",
+      "wrong": "Sofia is two years elder than her brother.",
+      "right": "Sofia is two years older than her brother.",
       "whyId": "The word **elder** can only be placed directly before a family noun (*her elder sister*); if followed by **than**, you must use **older**."
     },
     "gaps": [
@@ -2444,7 +2444,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The pattern **The more ..., the harder ...** shows a direct relationship."
       },
       {
-        "s": "Although Fajar is younger, he is actually ___ than his elder cousin.",
+        "s": "Although Ryan is younger, he is actually ___ than his elder cousin.",
         "a": "taller",
         "o": [
           "elder",
@@ -2563,8 +2563,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "the same as",
         "ruleId": "Always use **the same as** (not *the same like* or *the same than*) when comparing the similarity of two things.",
         "examples": [
-          "Nadia's laptop bag is the same colour as mine.",
-          "Did you get the same exam score as Fajar?",
+          "Emma's laptop bag is the same colour as mine.",
+          "Did you get the same exam score as Ryan?",
           "The buffet menu tonight is exactly the same as yesterday's."
         ]
       },
@@ -2623,7 +2623,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "After **twice**, use the pattern **as much as** (for uncountable costs or prices)."
       },
       {
-        "s": "Sinta arrived at the office earlier than ___.",
+        "s": "Chloe arrived at the office earlier than ___.",
         "a": "I did",
         "o": [
           "I am",
@@ -2653,7 +2653,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "*Participants* is a countable plural noun, so use **as many (... as)**."
       },
       {
-        "s": "Bima doesn't speak Sundanese as fluently as ___.",
+        "s": "Liam doesn't speak Sundanese as fluently as ___.",
         "a": "she does",
         "o": [
           "she is",
@@ -2733,7 +2733,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "**not nearly as funny as** means \"not nearly as funny\"."
       },
       {
-        "s": "Putri typed the minutes much faster than ___.",
+        "s": "Hannah typed the minutes much faster than ___.",
         "a": "me",
         "o": [
           "I am",
@@ -2750,8 +2750,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Correct. The pattern **isn't as complicated as** is structured perfectly."
       },
       {
-        "w": "Raka bought a helmet with the same design like mine.",
-        "r": "Raka bought a helmet with the same design as mine.",
+        "w": "Daniel bought a helmet with the same design like mine.",
+        "r": "Daniel bought a helmet with the same design as mine.",
         "e": "Change **like** to **as** after **the same** (**the same design as**)."
       },
       {
@@ -2794,8 +2794,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Your birthday is May 12 and Tono's is May 12 too. (my birthday / be / the same day / as Tono's)",
-        "t": "My birthday is the same day as Tono's."
+        "sit": "Your birthday is May 12 and Oliver's is May 12 too. (my birthday / be / the same day / as Oliver's)",
+        "t": "My birthday is the same day as Oliver's."
       },
       {
         "sit": "Room A is 40 m² and Room B is 20 m². (Room A / be / twice / as big / as Room B)",
@@ -2806,10 +2806,10 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "Please send it as soon as possible."
       },
       {
-        "sit": "Dina runs 10 km easily; you get tired after 3 km. (Dina / can / run / further / than me)",
-        "t": "Dina can run further than me.",
+        "sit": "Maya runs 10 km easily; you get tired after 3 km. (Maya / can / run / further / than me)",
+        "t": "Maya can run further than me.",
         "v": [
-          "Dina can run farther than me."
+          "Maya can run farther than me."
         ]
       },
       {
@@ -2820,12 +2820,12 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Both brothers measure 175 cm in height. (Raka / be / as tall / as his brother)",
-        "t": "Raka is as tall as his brother."
+        "sit": "Both brothers measure 175 cm in height. (Daniel / be / as tall / as his brother)",
+        "t": "Daniel is as tall as his brother."
       },
       {
-        "sit": "Tari works ten hours a day, whereas Budi works eight. (Tari / work / harder / than Budi does)",
-        "t": "Tari works harder than Budi does."
+        "sit": "Tari works ten hours a day, whereas Lucas works eight. (Tari / work / harder / than Lucas does)",
+        "t": "Tari works harder than Lucas does."
       }
     ]
   },
@@ -2866,7 +2866,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Superlative + in (place/group)",
-      "leftExample": "Raka is the fastest sprinter in our school.",
+      "leftExample": "Daniel is the fastest sprinter in our school.",
       "rightLabel": "Superlative + of (time/amount)",
       "rightExample": "Winning that medal was the proudest moment of his life.",
       "noteId": "Choose **in** for a single location or organization (*in our school*), and choose **of** for a time period (*of his life*) or a plural set."
@@ -2898,7 +2898,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "In front of an island/place name (*Java*), use the preposition **in** after the superlative."
       },
       {
-        "s": "Graduating from university was ___ day of Nadia's life.",
+        "s": "Graduating from university was ___ day of Emma's life.",
         "a": "the happiest",
         "o": [
           "the most happy",
@@ -3009,7 +3009,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Superlatives require **the** + the highest degree form: **the quietest**."
       },
       {
-        "s": "Bima is the tallest ___ the three cousins.",
+        "s": "Liam is the tallest ___ the three cousins.",
         "a": "of",
         "o": [
           "in",
@@ -3132,7 +3132,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "ruleId": "If a sentence has a place adverb (**where?**) and a time adverb (**when? / how long? / how often?**), put **place** first, then **time**.",
         "examples": [
           "We walked to the night market last Saturday.",
-          "Sinta has lived in Balikpapan since 2020.",
+          "Chloe has lived in Balikpapan since 2020.",
           "Did you arrive at the airport on time?"
         ]
       },
@@ -3141,7 +3141,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "Time adverbs at the beginning of a sentence",
         "ruleId": "Time adverbs can often be placed at the start of a sentence (**Every Monday ..., Tomorrow ...**), while place adverbs remain after the verb/object.",
         "examples": [
-          "Every Wednesday morning, Pak Budi cycles to the office.",
+          "Every Wednesday morning, Pak Lucas cycles to the office.",
           "Next Friday we are flying to Lombok for a family wedding.",
           "Last night I left my umbrella at the restaurant."
         ]
@@ -3149,9 +3149,9 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Verb + Object + Manner",
-      "leftExample": "Rina explained the new policy clearly.",
+      "leftExample": "Sofia explained the new policy clearly.",
       "rightLabel": "Verb + Place + Time",
-      "rightExample": "Rina went to the branch office this morning.",
+      "rightExample": "Sofia went to the branch office this morning.",
       "noteId": "The object (*the new policy*) comes right after the verb, and the place (*to the branch office*) comes before the time (*this morning*)."
     },
     "pitfall": {
@@ -3161,7 +3161,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Bima loves ___ very much, especially grilled snapper.",
+        "s": "Liam loves ___ very much, especially grilled snapper.",
         "a": "seafood",
         "o": [
           "very much seafood",
@@ -3191,7 +3191,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The verb **close** is followed immediately by its object **all the windows**."
       },
       {
-        "s": "Nadia has been working ___ without taking a long holiday.",
+        "s": "Emma has been working ___ without taking a long holiday.",
         "a": "at that hospital for five years",
         "o": [
           "for five years at that hospital",
@@ -3231,7 +3231,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The standard order at the end of a sentence is place (**at the MRT entrance**) then time (**at 6 p.m.**)."
       },
       {
-        "s": "Fajar ___ while rushing to catch the bus.",
+        "s": "Ryan ___ while rushing to catch the bus.",
         "a": "dropped his wallet on the pavement",
         "o": [
           "dropped on the pavement his wallet",
@@ -3281,7 +3281,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The place (**at home**) is placed before the time (**yesterday evening**)."
       },
       {
-        "s": "Dina borrowed ___ for her weekend trip.",
+        "s": "Maya borrowed ___ for her weekend trip.",
         "a": "a power bank from her sister",
         "o": [
           "from her sister a power bank",
@@ -3313,8 +3313,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Putri takes the commuter line to Sudirman every weekday.",
-        "r": "Putri takes the commuter line to Sudirman every weekday.",
+        "w": "Hannah takes the commuter line to Sudirman every weekday.",
+        "r": "Hannah takes the commuter line to Sudirman every weekday.",
         "e": "Correct. The order is verb + object + place + time."
       },
       {
@@ -3338,8 +3338,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "The object **Pak Rahmat** must immediately follow the verb **see**, followed by place and then time."
       },
       {
-        "w": "Raka answered all the customer's questions patiently.",
-        "r": "Raka answered all the customer's questions patiently.",
+        "w": "Daniel answered all the customer's questions patiently.",
+        "r": "Daniel answered all the customer's questions patiently.",
         "e": "Correct. The object follows the verb, and the adverb *patiently* is at the end."
       },
       {
@@ -3359,10 +3359,10 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "I like batik shirts very much."
       },
       {
-        "sit": "Sinta went to Medan; this happened last Tuesday. (Sinta / go / to Medan / last Tuesday)",
-        "t": "Sinta went to Medan last Tuesday.",
+        "sit": "Chloe went to Medan; this happened last Tuesday. (Chloe / go / to Medan / last Tuesday)",
+        "t": "Chloe went to Medan last Tuesday.",
         "v": [
-          "Last Tuesday Sinta went to Medan."
+          "Last Tuesday Chloe went to Medan."
         ]
       },
       {
@@ -3370,10 +3370,10 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "Did you lock the gate last night?"
       },
       {
-        "sit": "Budi walks to the bakery at 6 a.m. daily. (Budi / walk / to the bakery / every morning)",
-        "t": "Budi walks to the bakery every morning.",
+        "sit": "Lucas walks to the bakery at 6 a.m. daily. (Lucas / walk / to the bakery / every morning)",
+        "t": "Lucas walks to the bakery every morning.",
         "v": [
-          "Every morning Budi walks to the bakery."
+          "Every morning Lucas walks to the bakery."
         ]
       },
       {
@@ -3388,8 +3388,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Raka left his helmet in the lobby this morning. (Raka / leave / his helmet / in the lobby)",
-        "t": "Raka left his helmet in the lobby."
+        "sit": "Daniel left his helmet in the lobby this morning. (Daniel / leave / his helmet / in the lobby)",
+        "t": "Daniel left his helmet in the lobby."
       },
       {
         "sit": "Tell your team that the meeting is in Room 4 tomorrow. (we / meet / in Room 4 / tomorrow)",
@@ -3411,7 +3411,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "examples": [
           "I usually drink warm lemon water before breakfast.",
           "My sisters both work in graphic design.",
-          "Fajar never forgets to back up his photos."
+          "Ryan never forgets to back up his photos."
         ]
       },
       {
@@ -3429,7 +3429,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "After the first auxiliary verb & the rule for probably",
         "ruleId": "In compound verbs (**have done, can go, will see, has been sent**), place the adverb after the first auxiliary verb. Specifically for **probably**, place it *before* short negative auxiliary contractions (**probably won't, probably doesn't**).",
         "examples": [
-          "Nadia has never ridden a horse before.",
+          "Emma has never ridden a horse before.",
           "Your reimbursement request has already been approved.",
           "It's cloudy, yet it probably won't rain before noon."
         ]
@@ -3479,7 +3479,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "In the compound verb *had seen*, place **never** after the first auxiliary verb **had**."
       },
       {
-        "s": "Raka has a deadline tonight, so he ___ join us for futsal.",
+        "s": "Daniel has a deadline tonight, so he ___ join us for futsal.",
         "a": "probably won't",
         "o": [
           "won't probably",
@@ -3499,7 +3499,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "In the passive form *has been cleaned*, place **already** right after the first auxiliary verb **has**."
       },
       {
-        "s": "Dina and Tari ___ from Padjadjaran University in 2022.",
+        "s": "Maya and Tari ___ from Padjadjaran University in 2022.",
         "a": "both graduated",
         "o": [
           "graduated both",
@@ -3579,7 +3579,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "In the passive form *were given*, place **all** after the first auxiliary verb **were**."
       },
       {
-        "s": "Sinta ___ remembers everyone's coffee preference in our division.",
+        "s": "Chloe ___ remembers everyone's coffee preference in our division.",
         "a": "even",
         "o": [
           "also is",
@@ -3621,8 +3621,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Place **never** after the auxiliary **have**, and before **visited**."
       },
       {
-        "w": "Bima won't probably answer his phone while he is teaching.",
-        "r": "Bima probably won't answer his phone while he is teaching.",
+        "w": "Liam won't probably answer his phone while he is teaching.",
+        "r": "Liam probably won't answer his phone while he is teaching.",
         "e": "The word **probably** must precede the negative contraction **won't**."
       },
       {
@@ -3651,8 +3651,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "The morning bus is always on time."
       },
       {
-        "sit": "Up to now, Rina has zero experience skiing. (Rina / have / never / try / skiing)",
-        "t": "Rina has never tried skiing."
+        "sit": "Up to now, Sofia has zero experience skiing. (Sofia / have / never / try / skiing)",
+        "t": "Sofia has never tried skiing."
       },
       {
         "sit": "Both of your brothers wear glasses. (they / both / wear / glasses)",
@@ -3674,8 +3674,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "We were all hungry afterwards."
       },
       {
-        "sit": "Besides guitar, Fajar plays piano too. (Fajar / also / play / the piano)",
-        "t": "Fajar also plays the piano."
+        "sit": "Besides guitar, Ryan plays piano too. (Ryan / also / play / the piano)",
+        "t": "Ryan also plays the piano."
       }
     ]
   },
@@ -3710,7 +3710,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "examples": [
           "Have you renewed your passport yet?",
           "Don't clear the table — Hendra hasn't finished eating yet.",
-          "When is Sinta arriving? She's already here in the lobby!"
+          "When is Chloe arriving? She's already here in the lobby!"
         ]
       }
     ],
@@ -3758,14 +3758,14 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "At the end of a negative sentence (*don't drink*), use **any more** for the meaning \"no longer\"."
       },
       {
-        "s": "You don't need to wake Budi up — he is ___ dressed and having breakfast.",
+        "s": "You don't need to wake Lucas up — he is ___ dressed and having breakfast.",
         "a": "already",
         "o": [
           "yet",
           "any more",
           "still not"
         ],
-        "e": "Budi was ready earlier than expected, so use **already** after *is*."
+        "e": "Lucas was ready earlier than expected, so use **already** after *is*."
       },
       {
         "s": "This ferry terminal ___ operates night crossings; the last boat leaves at 5 p.m.",
@@ -3778,7 +3778,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Since the verb is positive (*operates*) and its position is in the middle of the sentence, use **no longer**."
       },
       {
-        "s": "I reminded Raka twice yesterday, and he ___ hasn't sent the receipt!",
+        "s": "I reminded Daniel twice yesterday, and he ___ hasn't sent the receipt!",
         "a": "still",
         "o": [
           "yet",
@@ -3886,8 +3886,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Correct. **yet** is at the end of a present perfect question."
       },
       {
-        "w": "Putri doesn't live on Diponegoro Street no more.",
-        "r": "Putri doesn't live on Diponegoro Street any more.",
+        "w": "Hannah doesn't live on Diponegoro Street no more.",
+        "r": "Hannah doesn't live on Diponegoro Street any more.",
         "e": "With the negative verb **doesn't live**, use **any more**, not *no more*."
       },
       {
@@ -3923,8 +3923,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "It is 11 p.m. and Dina is at her desk working. (Dina / be / still / working)",
-        "t": "Dina is still working."
+        "sit": "It is 11 p.m. and Maya is at her desk working. (Maya / be / still / working)",
+        "t": "Maya is still working."
       },
       {
         "sit": "You quit drinking coffee two years ago. (I / not / drink / coffee / any more)",
@@ -3938,14 +3938,14 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "Has the food arrived yet?"
       },
       {
-        "sit": "Fajar paid the electricity bill yesterday, ahead of time. (Fajar / have / already / pay / the bill)",
-        "t": "Fajar has already paid the bill."
+        "sit": "Ryan paid the electricity bill yesterday, ahead of time. (Ryan / have / already / pay / the bill)",
+        "t": "Ryan has already paid the bill."
       },
       {
-        "sit": "You emailed Bima last week and still have zero reply. (Bima / still / have not / reply)",
-        "t": "Bima still has not replied.",
+        "sit": "You emailed Liam last week and still have zero reply. (Liam / still / have not / reply)",
+        "t": "Liam still has not replied.",
         "v": [
-          "Bima still hasn't replied."
+          "Liam still hasn't replied."
         ]
       },
       {
@@ -3960,8 +3960,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Ask whether Pak Budi continues to teach at your school. (Pak Budi / still / teach / here)",
-        "t": "Does Pak Budi still teach here?"
+        "sit": "Ask whether Pak Lucas continues to teach at your school. (Pak Lucas / still / teach / here)",
+        "t": "Does Pak Lucas still teach here?"
       }
     ]
   },
@@ -3984,7 +3984,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "headingId": "Position of even with verbs & comparatives",
         "ruleId": "When modifying a verb, **even** goes in the mid-position (before the main verb, after *be* or auxiliary verbs). We also frequently use **even + comparative** (**even faster, even more delicious**).",
         "examples": [
-          "Sinta loves languages; she has even learned basic Arabic and Russian.",
+          "Chloe loves languages; she has even learned basic Arabic and Russian.",
           "He was so busy at lunch that he didn't even drink a glass of water.",
           "Saturday was crowded, and Sunday was even busier."
         ]
@@ -4045,7 +4045,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "For a future possibility (\"even if it rains\"), use **even if**."
       },
       {
-        "s": "Tono is hopeless in the kitchen; he ___ fry an egg without burning it.",
+        "s": "Oliver is hopeless in the kitchen; he ___ fry an egg without burning it.",
         "a": "can't even",
         "o": [
           "even can't",
@@ -4065,7 +4065,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Before a noun phrase (*my ninety-year-old great-aunt*), just use **even**."
       },
       {
-        "s": "Nadia has visited thirty countries; she ___ spent a week in Iceland.",
+        "s": "Emma has visited thirty countries; she ___ spent a week in Iceland.",
         "a": "has even",
         "o": [
           "even has",
@@ -4145,7 +4145,7 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "e": "Before a prepositional phrase (*on public holidays*) without a verb, use **even**."
       },
       {
-        "s": "After jogging ten kilometres, Putri ___ out of breath!",
+        "s": "After jogging ten kilometres, Hannah ___ out of breath!",
         "a": "wasn't even",
         "o": [
           "even wasn't",
@@ -4217,17 +4217,17 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         "t": "Tuesday was even hotter than Monday."
       },
       {
-        "sit": "Rina felt sick, yet she still attended the seminar. (even though / Rina / feel sick, / she / attend)",
-        "t": "Even though Rina felt sick, she attended.",
+        "sit": "Sofia felt sick, yet she still attended the seminar. (even though / Sofia / feel sick, / she / attend)",
+        "t": "Even though Sofia felt sick, she attended.",
         "v": [
-          "Rina attended even though she felt sick."
+          "Sofia attended even though she felt sick."
         ]
       },
       {
-        "sit": "Budi has zero cooking skills — boiling water confuses him. (Budi / cannot / even / boil water)",
-        "t": "Budi cannot even boil water.",
+        "sit": "Lucas has zero cooking skills — boiling water confuses him. (Lucas / cannot / even / boil water)",
+        "t": "Lucas cannot even boil water.",
         "v": [
-          "Budi can't even boil water."
+          "Lucas can't even boil water."
         ]
       },
       {
@@ -4253,8 +4253,8 @@ export const GIU_DATA_098_112: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Sinta has travelled widely, including a trip to Peru. (Sinta / have / even / visit / Peru)",
-        "t": "Sinta has even visited Peru."
+        "sit": "Chloe has travelled widely, including a trip to Peru. (Chloe / have / even / visit / Peru)",
+        "t": "Chloe has even visited Peru."
       }
     ]
   }

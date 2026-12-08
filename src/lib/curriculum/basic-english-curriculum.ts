@@ -727,7 +727,7 @@ export function getBasicEnglishChapterBundle(
 
     formulaRows = isExcep
       ? [
-          { subject: 'Age (Umur)', verbForm: 'am / is / are + years old', example: 'Bagas is twenty-four years old.', meaningId: 'Menyatakan usia' },
+          { subject: 'Age (Umur)', verbForm: 'am / is / are + years old', example: 'Fazar is twenty-four years old.', meaningId: 'Menyatakan usia' },
           { subject: 'Hunger / Thirst', verbForm: 'am / is / are + hungry / thirsty', example: 'We are thirsty after running.', meaningId: 'Lapar & haus' },
           { subject: 'Fear / Right', verbForm: 'am / is / are + afraid of / right', example: 'You are right about the schedule.', meaningId: 'Takut & benar/salah' },
         ]
@@ -850,13 +850,13 @@ export function getBasicEnglishChapterBundle(
         'Bedakan **its** (miliknya benda/hewan) dengan **it’s** (*it is*).',
       ];
       indonesianPitfall = {
-        wrong: 'Bagas lost her wallet.',
-        right: 'Bagas lost his wallet.',
-        why: 'Bagas adalah laki-laki (he), sehingga kepemilikannya wajib memakai his.',
+        wrong: 'Fazar lost her wallet.',
+        right: 'Fazar lost his wallet.',
+        why: 'Fazar adalah laki-laki (he), sehingga kepemilikannya wajib memakai his.',
       };
       formulaRows = [
         { subject: 'I / You', verbForm: 'my / your + Noun', example: 'I brought my laptop.', meaningId: 'Milikku / milikmu' },
-        { subject: 'He / She / It', verbForm: 'his / her / its + Noun', example: 'Nadia called her mother.', meaningId: 'Miliknya (lk / pr / benda)' },
+        { subject: 'He / She / It', verbForm: 'his / her / its + Noun', example: 'Dian called her mother.', meaningId: 'Miliknya (lk / pr / benda)' },
         { subject: 'We / They', verbForm: 'our / their + Noun', example: 'They finished their report.', meaningId: 'Milik kami / mereka' },
       ];
       motionSpec = {
@@ -866,7 +866,7 @@ export function getBasicEnglishChapterBundle(
         beforeLabel: 'Subjek Pemilik',
         afterLabel: 'Possessive Adjective + Benda',
         beforeTokens: [
-          { text: 'She (Nadia)', role: 'Pemilik', tone: 'subject' },
+          { text: 'She (Dian)', role: 'Pemilik', tone: 'subject' },
           { text: '+', tone: 'aux' },
           { text: 'umbrella', role: 'Benda', tone: 'noun' },
         ],
@@ -874,7 +874,7 @@ export function getBasicEnglishChapterBundle(
           { text: 'her', role: 'Milik Dia (pr)', tone: 'highlight' },
           { text: 'umbrella', role: 'Benda', tone: 'noun' },
         ],
-        audioSentence: 'Nadia brought her umbrella today.',
+        audioSentence: 'Dian brought her umbrella today.',
       };
 
       for (let i = 0; i < 10; i += 1) {
@@ -932,8 +932,8 @@ export function getBasicEnglishChapterBundle(
             why: 'Setelah kata bantu doesn’t, kata kerja wajib kembali ke bentuk dasar have (bukan has).',
           }
         : {
-            wrong: 'Does Bagas works on Sunday?',
-            right: 'Does Bagas work on Sunday?',
+            wrong: 'Does Fazar works on Sunday?',
+            right: 'Does Fazar work on Sunday?',
             why: 'Akhiran -s sudah diambil alih oleh Does, jadi kata kerja utamanya kembali ke work.',
           };
 
@@ -980,17 +980,17 @@ export function getBasicEnglishChapterBundle(
             beforeLabel: 'Kalimat Positif',
             afterLabel: 'Kalimat Tanya',
             beforeTokens: [
-              { text: 'Nadia', role: 'Subjek', tone: 'subject' },
+              { text: 'Dian', role: 'Subjek', tone: 'subject' },
               { text: isHave ? 'has' : 'washes', role: 'Verb + s/es', tone: 'verb' },
               { text: isHave ? 'a ticket.' : 'the dishes.', tone: 'noun' },
             ],
             afterTokens: [
               { text: 'Does', role: 'Kata Bantu', tone: 'highlight' },
-              { text: 'Nadia', role: 'Subjek', tone: 'subject' },
+              { text: 'Dian', role: 'Subjek', tone: 'subject' },
               { text: isHave ? 'have' : 'wash', role: 'Kembali V1!', tone: 'verb' },
               { text: isHave ? 'a ticket?' : 'the dishes?', tone: 'noun' },
             ],
-            audioSentence: isHave ? 'Does Nadia have a train ticket?' : 'Does Nadia wash the dishes?',
+            audioSentence: isHave ? 'Does Dian have a train ticket?' : 'Does Dian wash the dishes?',
           }
         : {
             mode: 'morph',
@@ -1680,18 +1680,18 @@ export function getBasicEnglishChapterBundle(
           beforeLabel: 'Pernyataan Continuous',
           afterLabel: 'Kalimat Tanya Continuous',
           beforeTokens: [
-            { text: 'Bagas', tone: 'subject' },
+            { text: 'Fazar', tone: 'subject' },
             { text: isPast ? 'was' : 'is', tone: 'aux' },
             { text: 'driving', tone: 'verb' },
             { text: 'now.', tone: 'noun' },
           ],
           afterTokens: [
             { text: isPast ? 'Was' : 'Is', tone: 'highlight' },
-            { text: 'Bagas', tone: 'subject' },
+            { text: 'Fazar', tone: 'subject' },
             { text: 'driving', tone: 'verb' },
             { text: isPast ? 'then?' : 'now?', tone: 'noun' },
           ],
-          audioSentence: isPast ? 'Was Bagas driving carefully?' : 'Is Bagas driving right now?',
+          audioSentence: isPast ? 'Was Fazar driving carefully?' : 'Is Fazar driving right now?',
         }
       : {
           mode: 'morph',
@@ -2183,16 +2183,16 @@ export function getBasicEnglishChapterBundle(
       beforeLabel: 'Sinyal Rutinitas (Every Day)',
       afterLabel: 'Sinyal Pengalaman (Already)',
       beforeTokens: [
-        { text: 'Nadia', tone: 'subject' },
+        { text: 'Dian', tone: 'subject' },
         { text: 'writes', role: 'Simple Present', tone: 'verb' },
         { text: 'a summary every week.', tone: 'noun' },
       ],
       afterTokens: [
-        { text: 'Nadia', tone: 'subject' },
+        { text: 'Dian', tone: 'subject' },
         { text: 'has written', role: 'Present Perfect (V3)', tone: 'highlight' },
         { text: 'the summary already.', tone: 'noun' },
       ],
-      audioSentence: 'Nadia has already written a clear summary.',
+      audioSentence: 'Dian has already written a clear summary.',
     };
 
     if (safeNum === 62) {

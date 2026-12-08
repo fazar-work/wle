@@ -40,16 +40,16 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "Special rule after suggest",
         "ruleId": "The word **suggest** is NEVER followed by **to ...** or **object + to ...**. Use **suggest + -ing** or **suggest (that) + subject + base verb / should**.",
         "examples": [
-          "Rina suggested taking the MRT to Bundaran HI because of the traffic.",
+          "Sofia suggested taking the MRT to Bundaran HI because of the traffic.",
           "My supervisor suggested that I apply for the leadership workshop."
         ]
       }
     ],
     "contrast": {
       "leftLabel": "suggest + -ing",
-      "leftExample": "Dimas suggested meeting at a coffee shop near Gambir.",
+      "leftExample": "Ethan suggested meeting at a coffee shop near Gambir.",
       "rightLabel": "suggest (that) + S + V1",
-      "rightExample": "Dimas suggested that we meet at a coffee shop near Gambir.",
+      "rightExample": "Ethan suggested that we meet at a coffee shop near Gambir.",
       "noteId": "Both **suggest** patterns are correct. Use **suggest + -ing** for general suggestions or when the doer is obvious, and use **suggest (that) + subject + base verb** when you want to specify who needs to do it. Never say *suggested to meet* or *suggested us to meet*."
     },
     "pitfall": {
@@ -99,7 +99,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The phrasal verb **put off** (= postpone) must be followed by the **-ing** form."
       },
       {
-        "s": "Sinta has considered ___ to Yogyakarta because life there is calmer.",
+        "s": "Chloe has considered ___ to Yogyakarta because life there is calmer.",
         "a": "moving",
         "o": [
           "to move",
@@ -119,7 +119,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Stop + -ing** means to stop an ongoing activity."
       },
       {
-        "s": "Bima keeps ___ his umbrella on the commuter train.",
+        "s": "Liam keeps ___ his umbrella on the commuter train.",
         "a": "leaving",
         "o": [
           "to leave",
@@ -221,8 +221,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is correct: **give up** is followed by the **-ing** form (**drinking**)."
       },
       {
-        "w": "Nadia suggested us to take a taxi from the station.",
-        "r": "Nadia suggested that we take a taxi from the station.",
+        "w": "Emma suggested us to take a taxi from the station.",
+        "r": "Emma suggested that we take a taxi from the station.",
         "e": "**Suggest** cannot be followed by *object + to V1*; use **suggested that we take...**."
       },
       {
@@ -268,16 +268,16 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Have you finished reading today's newspaper?"
       },
       {
-        "sit": "Budi used to drink sugary soda, but he quit completely last year. (Budi / give up / drink / sugary soda / last year.)",
-        "t": "Budi gave up drinking sugary soda last year."
+        "sit": "Lucas used to drink sugary soda, but he quit completely last year. (Lucas / give up / drink / sugary soda / last year.)",
+        "t": "Lucas gave up drinking sugary soda last year."
       },
       {
         "sit": "Sudirman Road is jammed at 5 p.m. Advise your friend not to drive there then. (we / should / avoid / drive / through Sudirman / at five.)",
         "t": "We should avoid driving through Sudirman at five."
       },
       {
-        "sit": "Traffic was terrible, so Rina proposed taking the commuter train. (Rina / suggest / take / the commuter train / instead.)",
-        "t": "Rina suggested taking the commuter train instead."
+        "sit": "Traffic was terrible, so Sofia proposed taking the commuter train. (Sofia / suggest / take / the commuter train / instead.)",
+        "t": "Sofia suggested taking the commuter train instead."
       },
       {
         "sit": "The police stopped a driver near a school, and he confessed that he was speeding. (the driver / admit / speed / near the school zone.)",
@@ -300,7 +300,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "examples": [
           "We decided to leave before dawn so the toll road would be clear.",
           "With rising rent prices, many young workers can't afford to live downtown.",
-          "Fajar promised not to mention the surprise party to anyone."
+          "Ryan promised not to mention the surprise party to anyone."
         ]
       },
       {
@@ -308,7 +308,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "seem, appear, tend, pretend, claim (+ to be -ing / to have V3)",
         "ruleId": "The verbs **seem, appear, tend, pretend,** and **claim** are also followed by **to ...**. We can use **to be + -ing** for an ongoing action, and **to have + V3** for a past event.",
         "examples": [
-          "Dina tends to speak faster whenever she feels nervous.",
+          "Maya tends to speak faster whenever she feels nervous.",
           "He pretended to be reading his notes, but he was actually daydreaming.",
           "Wait—the locksmith seems to have fixed the gate already!"
         ]
@@ -420,7 +420,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **appear**, a past event is expressed with **to have + V3**."
       },
       {
-        "s": "At seventeen, Ayu learned ___ a manual car in her hometown.",
+        "s": "At seventeen, Lily learned ___ a manual car in her hometown.",
         "a": "to drive",
         "o": [
           "driving",
@@ -440,7 +440,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "To ask for directions to a place, use **know how to ...**."
       },
       {
-        "s": "There were so many menu choices that Bagas didn't know ___ to order.",
+        "s": "There were so many menu choices that Noah didn't know ___ to order.",
         "a": "what",
         "o": [
           "how",
@@ -492,8 +492,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is correct: **manage** is followed by **to + base verb** (**to climb**)."
       },
       {
-        "w": "Raka decided to don't apply for that night-shift job.",
-        "r": "Raka decided not to apply for that night-shift job.",
+        "w": "Daniel decided to don't apply for that night-shift job.",
+        "r": "Daniel decided not to apply for that night-shift job.",
         "e": "The negative form after **decide** is **not to + V1**, not *to don't*."
       },
       {
@@ -535,8 +535,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "You told Fajar a secret and he gave his word he wouldn't reveal it. (Fajar / promise / not / to reveal / our secret.)",
-        "t": "Fajar promised not to reveal our secret."
+        "sit": "You told Ryan a secret and he gave his word he wouldn't reveal it. (Ryan / promise / not / to reveal / our secret.)",
+        "t": "Ryan promised not to reveal our secret."
       },
       {
         "sit": "The projector was broken, yet your coworker somehow fixed it. Ask how! (how / did / you / manage / to fix / the projector?)",
@@ -550,8 +550,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Every person in this building greets Nadia warmly. Use \"seem\". (Nadia / seem / to know / everyone / in this building.)",
-        "t": "Nadia seems to know everyone in this building."
+        "sit": "Every person in this building greets Emma warmly. Use \"seem\". (Emma / seem / to know / everyone / in this building.)",
+        "t": "Emma seems to know everyone in this building."
       },
       {
         "sit": "You have never used the office scanner before. Ask a coworker to show you. (can / you / show / me / how / to use / this scanner?)",
@@ -582,7 +582,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "tell, remind, warn, invite, persuade + object + to ...",
         "ruleId": "The verbs **tell, remind, force, encourage, teach, enable, order, warn, invite, persuade,** and **get** (= to persuade) are followed by **object + to ...** (or **not to ...**). In passive sentences, the pattern becomes **be told / warned / reminded + (not) to ...**.",
         "examples": [
-          "Please remind Dimas to bring his ID card tomorrow morning.",
+          "Please remind Ethan to bring his ID card tomorrow morning.",
           "Who taught your sister to speak Mandarin so fluently?",
           "Hikers were warned not to camp near the river during heavy rain."
         ]
@@ -743,13 +743,13 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
       },
       {
         "s": "Please remind ___ the gas stove before he leaves the house.",
-        "a": "Tono to check",
+        "a": "Oliver to check",
         "o": [
-          "that Tono checks",
-          "Tono check",
-          "Tono checking"
+          "that Oliver checks",
+          "Oliver check",
+          "Oliver checking"
         ],
-        "e": "**Remind** uses the pattern **remind + object + to + V1** (**remind Tono to check**)."
+        "e": "**Remind** uses the pattern **remind + object + to + V1** (**remind Oliver to check**)."
       },
       {
         "s": "Can you help me ___ these chairs into the meeting room?",
@@ -810,8 +810,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "I want you to check these figures carefully."
       },
       {
-        "sit": "Dimas needs his passport tomorrow. Ask his sister to remind him. (please / remind / Dimas / to bring / his passport / tomorrow.)",
-        "t": "Please remind Dimas to bring his passport tomorrow."
+        "sit": "Ethan needs his passport tomorrow. Ask his sister to remind him. (please / remind / Ethan / to bring / his passport / tomorrow.)",
+        "t": "Please remind Ethan to bring his passport tomorrow."
       },
       {
         "sit": "A building was unsafe, so the security guard told you and your friends not to go in. (the security guard / warn / us / not / to enter.)",
@@ -934,7 +934,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "To officially deliver bad news right now, use **regret to inform**."
       },
       {
-        "s": "Rina now regrets ___ so much money on clothes she rarely wears.",
+        "s": "Sofia now regrets ___ so much money on clothes she rarely wears.",
         "a": "spending",
         "o": [
           "to spend",
@@ -1007,7 +1007,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Recalling a past experience that already happened uses **remember + -ing** (**getting**)."
       },
       {
-        "s": "Bima forgot ___ his alarm last night, so he woke up at half past eight.",
+        "s": "Liam forgot ___ his alarm last night, so he woke up at half past eight.",
         "a": "to set",
         "o": [
           "setting",
@@ -1119,8 +1119,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "We regret to inform you of the cancellation."
       },
       {
-        "sit": "Sinta graduated first, and in the next stage of her life she became a surgeon. (after graduating, / Sinta / go on / to become / a surgeon.)",
-        "t": "After graduating, Sinta went on to become a surgeon."
+        "sit": "Chloe graduated first, and in the next stage of her life she became a surgeon. (after graduating, / Chloe / go on / to become / a surgeon.)",
+        "t": "After graduating, Chloe went on to become a surgeon."
       },
       {
         "sit": "Tiny raindrops are just beginning to fall right now. Use \"it's starting\". (look, / it's / start / to drizzle / outside.)",
@@ -1191,7 +1191,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Suggesting a method as a trial solution uses **try + -ing** (**shutting**)."
       },
       {
-        "s": "Nadia tried ___ her eyes open during the midnight bus ride, but she fell asleep within minutes.",
+        "s": "Emma tried ___ her eyes open during the midnight bus ride, but she fell asleep within minutes.",
         "c": "Staying awake required effort, and she failed.",
         "a": "to keep",
         "o": [
@@ -1242,7 +1242,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **help + object**, use the base verb (**arrange**) or *to arrange*, not *-ing*."
       },
       {
-        "s": "If you can't reach Dimas on WhatsApp, try ___ his office landline.",
+        "s": "If you can't reach Ethan on WhatsApp, try ___ his office landline.",
         "c": "Calling the landline is an easy alternative to test.",
         "a": "calling",
         "o": [
@@ -1315,7 +1315,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The loose tiles \"need to be repaired\" (passive meaning): **need fixing**."
       },
       {
-        "s": "Bima tried ___ to the cashier in Japanese, but he forgot half the words.",
+        "s": "Liam tried ___ to the cashier in Japanese, but he forgot half the words.",
         "c": "Speaking Japanese was hard for him.",
         "a": "to speak",
         "o": [
@@ -1353,8 +1353,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **help + object**, use **carry** or **to carry**, not *carrying*."
       },
       {
-        "w": "Fajar tried to persuade his uncle to rest, but the old man kept gardening.",
-        "r": "Fajar tried to persuade his uncle to rest, but the old man kept gardening.",
+        "w": "Ryan tried to persuade his uncle to rest, but the old man kept gardening.",
+        "r": "Ryan tried to persuade his uncle to rest, but the old man kept gardening.",
         "e": "The sentence is correct: **tried to persuade** shows an unsuccessful effort."
       },
       {
@@ -1418,7 +1418,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "like / love / hate + -ing or to ... (vs enjoy / mind + -ing)",
         "ruleId": "For repeated preferences, **like, love, hate,** and **can't bear** can often be followed by either **-ing** or **to ...**. Use **-ing** especially for ongoing situations (**like living here**), and **like to do** when expressing a habit considered wise or appropriate. Remember: **enjoy** and **mind** can only be followed by **-ing**.",
         "examples": [
-          "Sinta moved to Malang two years ago and she really likes living there.",
+          "Chloe moved to Malang two years ago and she really likes living there.",
           "I don't particularly enjoy going to the bank, but I like to settle paperwork early.",
           "Do you enjoy cycling around the Botanical Gardens in the morning?"
         ]
@@ -1477,7 +1477,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **I'd love** (*I would love*), always use **to + V1** (**to visit**)."
       },
       {
-        "s": "Budi has worked at the port for ten years, and he still likes ___ by the sea.",
+        "s": "Lucas has worked at the port for ten years, and he still likes ___ by the sea.",
         "c": "Working by the sea is his current, ongoing situation.",
         "a": "working",
         "o": [
@@ -1610,8 +1610,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**I'd like** (*I would like*) must be followed by **to + V1** (**to book**), not *booking*."
       },
       {
-        "w": "Nadia likes to check all the doors twice before going to sleep.",
-        "r": "Nadia likes to check all the doors twice before going to sleep.",
+        "w": "Emma likes to check all the doors twice before going to sleep.",
+        "r": "Emma likes to check all the doors twice before going to sleep.",
         "e": "The sentence is correct: **likes to check** expresses a good habit done routinely."
       },
       {
@@ -1658,8 +1658,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Sinta already lives close to her office and enjoys that situation. (Sinta / like / live / close / to her office.)",
-        "t": "Sinta likes living close to her office."
+        "sit": "Chloe already lives close to her office and enjoys that situation. (Chloe / like / live / close / to her office.)",
+        "t": "Chloe likes living close to her office."
       },
       {
         "sit": "Paying all your bills early is a wise habit you follow. Use \"like to\". (I / like / to pay / all my bills / early.)",
@@ -1684,8 +1684,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "For tonight's trip, Bagas wants the evening train instead. Use \"would prefer\". (Bagas / would / prefer / to take / the evening train.)",
-        "t": "Bagas would prefer to take the evening train."
+        "sit": "For tonight's trip, Noah wants the evening train instead. Use \"would prefer\". (Noah / would / prefer / to take / the evening train.)",
+        "t": "Noah would prefer to take the evening train."
       }
     ]
   },
@@ -1699,7 +1699,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "For general preferences, use **prefer + noun/-ing + to + noun/-ing** (not *than*!). If using **prefer + to + V1**, the pair is **rather than + V1**.",
         "examples": [
           "My mother prefers hot jasmine tea to iced coffee.",
-          "Dina prefers taking the commuter train to driving in rush-hour traffic.",
+          "Maya prefers taking the commuter train to driving in rush-hour traffic.",
           "Many travellers prefer to fly early rather than risk evening delays."
         ]
       },
@@ -1719,7 +1719,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "examples": [
           "I'm a bit tired—I'd rather stay home this evening.",
           "I'd rather not discuss salary details in a crowded lift.",
-          "Bima would rather walk twenty minutes than wait for the shuttle bus."
+          "Liam would rather walk twenty minutes than wait for the shuttle bus."
         ]
       },
       {
@@ -1756,7 +1756,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The noun comparison pattern with **prefer** is **prefer X to Y**."
       },
       {
-        "s": "Raka prefers cycling to work to ___ stuck in a traffic jam.",
+        "s": "Daniel prefers cycling to work to ___ stuck in a traffic jam.",
         "a": "sitting",
         "o": [
           "sit",
@@ -1899,8 +1899,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is already correct: **prefer A to B** is used to compare two things."
       },
       {
-        "w": "Nadia prefers swimming in the sea than swimming in a pool.",
-        "r": "Nadia prefers swimming in the sea to swimming in a pool.",
+        "w": "Emma prefers swimming in the sea than swimming in a pool.",
+        "r": "Emma prefers swimming in the sea to swimming in a pool.",
         "e": "After **prefer + -ing**, use **to** (**to swimming**), not *than*."
       },
       {
@@ -1914,8 +1914,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Would prefer** must be followed by **to + V1** (**to stay**), not *staying*."
       },
       {
-        "w": "Fajar would rather take a night train than catch a 5 a.m. flight.",
-        "r": "Fajar would rather take a night train than catch a 5 a.m. flight.",
+        "w": "Ryan would rather take a night train than catch a 5 a.m. flight.",
+        "r": "Ryan would rather take a night train than catch a 5 a.m. flight.",
         "e": "The sentence is already correct: **would rather + V1 ... than + V1**."
       },
       {
@@ -1935,8 +1935,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "My father prefers black coffee to sweet tea."
       },
       {
-        "sit": "In general, Dina likes taking the train more than driving. Use \"prefer + -ing\". (Dina / prefer / take / the train / to / drive.)",
-        "t": "Dina prefers taking the train to driving."
+        "sit": "In general, Maya likes taking the train more than driving. Use \"prefer + -ing\". (Maya / prefer / take / the train / to / drive.)",
+        "t": "Maya prefers taking the train to driving."
       },
       {
         "sit": "Tonight specifically, you want to eat at home. Use \"I'd prefer\". (I'd / prefer / to eat / at home / tonight.)",
@@ -1957,8 +1957,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Bima prefers walking to waiting for a bus right now. Use \"would rather ... than\". (Bima / would / rather / walk / than / wait / for a bus.)",
-        "t": "Bima would rather walk than wait for a bus."
+        "sit": "Liam prefers walking to waiting for a bus right now. Use \"would rather ... than\". (Liam / would / rather / walk / than / wait / for a bus.)",
+        "t": "Liam would rather walk than wait for a bus."
       },
       {
         "sit": "Someone is reaching to open a window, and you politely prefer they don't. (I'd / rather / you / didn't / open / that window.)",
@@ -1994,7 +1994,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "Use **before -ing** and **after -ing** for sequence of time, **without -ing** to mean *without doing something*, and **by -ing** to explain **how/the method** something is done.",
         "examples": [
           "Always double-check the recipient's number before transferring money.",
-          "Budi improved his English pronunciation by listening to podcasts daily.",
+          "Lucas improved his English pronunciation by listening to podcasts daily.",
           "She ran ten kilometres around GBK without stopping once."
         ]
       },
@@ -2004,7 +2004,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "Usually, **to** is part of the infinitive (**decide to go**). However, in expressions like **look forward to, prefer ... to ...,** and **be/get used to**, the word **to** is a **preposition** (it can be followed by a noun: *look forward to Friday*), so the verb must end in **-ing**.",
         "examples": [
           "We really look forward to welcoming your team to Surabaya next month.",
-          "Fajar wasn't used to speaking in public, but now he enjoys it."
+          "Ryan wasn't used to speaking in public, but now he enjoys it."
         ]
       }
     ],
@@ -2082,7 +2082,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The expression **fed up with** (= bored/sick of) ends with the preposition **with**, so it is followed by **-ing**."
       },
       {
-        "s": "After ___ from university in Bandung, Dimas worked at a design studio.",
+        "s": "After ___ from university in Bandung, Ethan worked at a design studio.",
         "a": "graduating",
         "o": [
           "graduate",
@@ -2122,7 +2122,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The noun **advantages of** is followed by the **-ing** form (**of owning**)."
       },
       {
-        "s": "In spite ___ only four hours of sleep, Rina looked energetic all morning.",
+        "s": "In spite ___ only four hours of sleep, Sofia looked energetic all morning.",
         "a": "of having",
         "o": [
           "of have",
@@ -2132,7 +2132,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The expression **in spite of** must be followed by a noun or the **-ing** form (**of having**)."
       },
       {
-        "s": "Fajar was upset about ___ informed of the schedule change earlier.",
+        "s": "Ryan was upset about ___ informed of the schedule change earlier.",
         "a": "not being",
         "o": [
           "not be",
@@ -2214,8 +2214,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Thank you for helping me move house yesterday."
       },
       {
-        "sit": "Raka went home from the party and didn't say goodbye to anyone. Use \"without\". (Raka / leave / the party / without / say / goodbye.)",
-        "t": "Raka left the party without saying goodbye."
+        "sit": "Daniel went home from the party and didn't say goodbye to anyone. Use \"without\". (Daniel / leave / the party / without / say / goodbye.)",
+        "t": "Daniel left the party without saying goodbye."
       },
       {
         "sit": "Explain how people can save electricity: turn off unused lights. Use \"by\". (you / can / save / electricity / by / turn off / unused lights.)",
@@ -2254,7 +2254,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "be used to + noun / -ing (already accustomed)",
         "ruleId": "Use **am / is / are / was / were + used to + noun / -ing** when something already feels familiar to someone. The negative form is **isn't used to / wasn't used to**.",
         "examples": [
-          "Rina grew up in Padang, so she's used to very spicy food.",
+          "Sofia grew up in Padang, so she's used to very spicy food.",
           "Because Pak Dedi works at a bakery, he is used to waking up at 3 a.m.",
           "I'm not used to sleeping with the lights on."
         ]
@@ -2274,8 +2274,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "Distinguish: I am used to doing vs I used to do",
         "ruleId": "**I am used to doing** (includes *am/is/are/get*) talks about being accustomed and is followed by **-ing**. Conversely, **I used to do** (without *be/get*) only talks about a **past habit/state that has stopped** and is followed by the **base verb**.",
         "examples": [
-          "Budi is used to riding his motorbike in the rain. (= Sekarang hal itu biasa baginya.)",
-          "Budi used to ride a bicycle to school when he was twelve. (= Dulu biasa, sekarang tidak lagi.)"
+          "Lucas is used to riding his motorbike in the rain. (= Sekarang hal itu biasa baginya.)",
+          "Lucas used to ride a bicycle to school when he was twelve. (= Dulu biasa, sekarang tidak lagi.)"
         ]
       }
     ],
@@ -2394,7 +2394,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**I'm not used** is followed by the preposition **to + -ing** (**to speaking**)."
       },
       {
-        "s": "How long did it take Sinta to get used ___ the night shift?",
+        "s": "How long did it take Chloe to get used ___ the night shift?",
         "a": "to working",
         "o": [
           "to work",
@@ -2414,7 +2414,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Followed by the noun **strangers** in a present context, the correct form is **isn't used to**."
       },
       {
-        "s": "Fajar ___ three cups of coffee a day, but his doctor told him to cut down.",
+        "s": "Ryan ___ three cups of coffee a day, but his doctor told him to cut down.",
         "a": "used to drink",
         "o": [
           "is used to drink",
@@ -2446,8 +2446,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is already correct: **used to + V1** expresses a past action."
       },
       {
-        "w": "It took Bagas a few weeks to get used to live in a dormitory.",
-        "r": "It took Bagas a few weeks to get used to living in a dormitory.",
+        "w": "It took Noah a few weeks to get used to live in a dormitory.",
+        "r": "It took Noah a few weeks to get used to living in a dormitory.",
         "e": "**Get used to** must be followed by the **-ing** form (**living**), not *live*."
       },
       {
@@ -2478,8 +2478,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Waking up before dawn is completely normal for Rina. (Rina / is / used / to / wake up / before dawn.)",
-        "t": "Rina is used to waking up before dawn."
+        "sit": "Waking up before dawn is completely normal for Sofia. (Sofia / is / used / to / wake up / before dawn.)",
+        "t": "Sofia is used to waking up before dawn."
       },
       {
         "sit": "Your friend bought new glasses recently. Ask if they feel normal now. (have / you / got / used / to / your new glasses / yet?)",
@@ -2496,8 +2496,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Living on his own soon felt comfortable to Budi. (Budi / quickly / got / used / to / live / on his own.)",
-        "t": "Budi quickly got used to living on his own."
+        "sit": "Living on his own soon felt comfortable to Lucas. (Lucas / quickly / got / used / to / live / on his own.)",
+        "t": "Lucas quickly got used to living on his own."
       },
       {
         "sit": "In the past, Tari played badminton every Saturday morning, though she doesn't anymore. (Tari / used / to / play / badminton / every Saturday morning.)",
@@ -2529,7 +2529,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "Verb + preposition + -ing (succeed in, insist on, feel like, etc.)",
         "ruleId": "Memorize verb-preposition pairs as a single unit, then follow them with **-ing**: **succeed in, insist on, think of/about, dream of, approve of, decide against, feel like,** and **apologise (to somebody) for**.",
         "examples": [
-          "After three attempts, Nadia finally succeeded in passing her driving test.",
+          "After three attempts, Emma finally succeeded in passing her driving test.",
           "My uncle insisted on paying the bill for the entire table.",
           "Do you feel like having warm soto ayam for dinner tonight?"
         ]
@@ -2557,9 +2557,9 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Verb + prep + -ing",
-      "leftExample": "Tono apologised for arriving twenty minutes late.",
+      "leftExample": "Oliver apologised for arriving twenty minutes late.",
       "rightLabel": "Verb + object + prep + -ing",
-      "rightExample": "Tono thanked Dina for saving him a seat.",
+      "rightExample": "Oliver thanked Maya for saving him a seat.",
       "noteId": "Pay attention to the native prepositions of each English verb, which often differ from Indonesian: we say **congratulate on** (not *for*), **accuse of**, **succeed in** (not *to*), and **insist on** (not *to*)."
     },
     "pitfall": {
@@ -2579,7 +2579,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The fixed pairing for **succeed** is **in + -ing** (**succeeded in finishing**)."
       },
       {
-        "s": "Even though I offered to split the fare, Raka insisted ___ for the taxi.",
+        "s": "Even though I offered to split the fare, Daniel insisted ___ for the taxi.",
         "a": "on paying",
         "o": [
           "to pay",
@@ -2649,7 +2649,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Accuse** always uses the preposition **of + -ing** (**was accused of misusing**)."
       },
       {
-        "s": "Sinta's parents don't approve ___ out past midnight on weekdays.",
+        "s": "Chloe's parents don't approve ___ out past midnight on weekdays.",
         "a": "of her staying",
         "o": [
           "her to stay",
@@ -2659,7 +2659,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Approve** pairs with the preposition **of** + (object/possessive) + **-ing** (**of her staying**)."
       },
       {
-        "s": "Since childhood, Bima has always dreamed ___ his own coffee roastery.",
+        "s": "Since childhood, Liam has always dreamed ___ his own coffee roastery.",
         "a": "of opening",
         "o": [
           "to open",
@@ -2726,8 +2726,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Unlike *manage to*, the verb **succeed** must use **in + -ing** (**in developing**)."
       },
       {
-        "w": "A sudden ankle injury prevented Fajar from competing in the marathon.",
-        "r": "A sudden ankle injury prevented Fajar from competing in the marathon.",
+        "w": "A sudden ankle injury prevented Ryan from competing in the marathon.",
+        "r": "A sudden ankle injury prevented Ryan from competing in the marathon.",
         "e": "The sentence is correct: **prevent + object + from + -ing**."
       },
       {
@@ -2753,8 +2753,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "After working hard, Nadia passed her driving test. Use \"succeeded\". (Nadia / finally / succeed / in / pass / her driving test.)",
-        "t": "Nadia finally succeeded in passing her driving test."
+        "sit": "After working hard, Emma passed her driving test. Use \"succeeded\". (Emma / finally / succeed / in / pass / her driving test.)",
+        "t": "Emma finally succeeded in passing her driving test."
       },
       {
         "sit": "Your uncle wouldn't let anyone else pay for lunch. Use \"insisted\". (my uncle / insist / on / pay / for everyone's lunch.)",
@@ -2773,10 +2773,10 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Heavy rain prevented the ferry from sailing."
       },
       {
-        "sit": "Tono forgot your meeting and said sorry for it. (Tono / apologise / for / forget / our meeting.)",
-        "t": "Tono apologised for forgetting our meeting.",
+        "sit": "Oliver forgot your meeting and said sorry for it. (Oliver / apologise / for / forget / our meeting.)",
+        "t": "Oliver apologised for forgetting our meeting.",
         "v": [
-          "Tono apologized for forgetting our meeting."
+          "Oliver apologized for forgetting our meeting."
         ]
       },
       {
@@ -2818,7 +2818,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "After **have difficulty / have trouble / have a problem**, use the **-ing** form directly (without *in* and without *to*!). The direct **+ -ing** pattern also applies after **spend / waste (time/money)** and **be busy**.",
         "examples": [
           "Did your parents have any difficulty finding Gate 3 at Terminal 3?",
-          "Raka spent the whole Sunday afternoon repotting his indoor plants.",
+          "Daniel spent the whole Sunday afternoon repotting his indoor plants.",
           "Don't disturb Ibu Wulan right now—she's busy reviewing exam papers."
         ]
       },
@@ -2876,7 +2876,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Worth** must be followed by the **-ing** form (**worth visiting**)."
       },
       {
-        "s": "It's no use ___ to convince Dimas—he has already made up his mind.",
+        "s": "It's no use ___ to convince Ethan—he has already made up his mind.",
         "a": "trying",
         "o": [
           "to try",
@@ -2906,7 +2906,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Outdoor recreational activities use the **go + -ing** pattern (**go hiking**)."
       },
       {
-        "s": "Sinta spent three hours ___ her presentation slides look clean and simple.",
+        "s": "Chloe spent three hours ___ her presentation slides look clean and simple.",
         "a": "making",
         "o": [
           "to make",
@@ -3084,7 +3084,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "to + base verb for the purpose of an action (= in order to)",
         "ruleId": "Use **to + V1** to answer the question *Why?* or *What ... for?* regarding someone's purpose in doing something. Never use *for + V1* or *for + -ing* for someone's action purpose.",
         "examples": [
-          "Bima called the clinic to reschedule his Friday appointment.",
+          "Liam called the clinic to reschedule his Friday appointment.",
           "A: What did you open the cupboard for? B: To get a clean mug.",
           "Nita saved part of her bonus to pay for a graphic design course."
         ]
@@ -3118,13 +3118,13 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
       "noteId": "Look at the word that immediately follows: if it is an action/verb (*stretch, buy, meet*), you must use **to**; if it is a noun (*a quick coffee, lunch, information*), use **for**."
     },
     "pitfall": {
-      "wrong": "Raka went to Singapore last week for attend a tech conference.",
-      "right": "Raka went to Singapore last week to attend a tech conference.",
+      "wrong": "Daniel went to Singapore last week for attend a tech conference.",
+      "right": "Daniel went to Singapore last week to attend a tech conference.",
       "whyId": "The word \"untuk\" expressing purpose in Indonesian (**untuk menghadiri**) translates to **to + base verb** (**to attend**), not *for attend* or *for attending*."
     },
     "gaps": [
       {
-        "s": "Ayu went to the post office ___ a birthday parcel to her niece in Ambon.",
+        "s": "Lily went to the post office ___ a birthday parcel to her niece in Ambon.",
         "a": "to send",
         "o": [
           "for send",
@@ -3164,7 +3164,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Asking about the use of an object uses **What is ... for?**."
       },
       {
-        "s": "Dimas put his phone on silent mode ___ it wouldn't ring during the play.",
+        "s": "Ethan put his phone on silent mode ___ it wouldn't ring during the play.",
         "a": "so that",
         "o": [
           "to",
@@ -3234,7 +3234,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "A negative purpose with the subject *you* (*you don't take*) uses **so that**."
       },
       {
-        "s": "Fajar doesn't have enough free time ___ a second foreign language right now.",
+        "s": "Ryan doesn't have enough free time ___ a second foreign language right now.",
         "a": "to learn",
         "o": [
           "for learn",
@@ -3286,9 +3286,9 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is already correct: **wait for + object + to + V1**."
       },
       {
-        "w": "Budi called the restaurant for reserve a private room for twelve people.",
-        "r": "Budi called the restaurant to reserve a private room for twelve people.",
-        "e": "Use **to + V1** (**to reserve**) to state Budi's purpose for calling."
+        "w": "Lucas called the restaurant for reserve a private room for twelve people.",
+        "r": "Lucas called the restaurant to reserve a private room for twelve people.",
+        "e": "Use **to + V1** (**to reserve**) to state Lucas's purpose for calling."
       },
       {
         "w": "Please step aside so that passengers leaving the train can get off first.",
@@ -3296,8 +3296,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is already correct: **so that + subject + can + V1**."
       },
       {
-        "w": "Sinta went out to the minimarket to some mineral water.",
-        "r": "Sinta went out to the minimarket for some mineral water.",
+        "w": "Chloe went out to the minimarket to some mineral water.",
+        "r": "Chloe went out to the minimarket for some mineral water.",
         "e": "Before a noun (*some mineral water*), use **for**, not *to*."
       },
       {
@@ -3334,8 +3334,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Are you waiting for the rain to stop?"
       },
       {
-        "sit": "Bima saved money because he wanted to pay for his master's degree. (Bima / save / money / to pay / for his master's degree.)",
-        "t": "Bima saved money to pay for his master's degree."
+        "sit": "Liam saved money because he wanted to pay for his master's degree. (Liam / save / money / to pay / for his master's degree.)",
+        "t": "Liam saved money to pay for his master's degree."
       },
       {
         "sit": "Explain the general function of a small brush: cleaning reusable straws. (this small brush / is / for / clean / reusable straws.)",
@@ -3379,7 +3379,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "Use **to + V1** (or **to have + V3**) after emotion adjectives like **glad, happy, pleased, delighted, sad, disappointed, surprised, amazed, astonished,** and **relieved** to explain the cause of that feeling.",
         "examples": [
           "We were relieved to hear that the hikers had returned safely to base camp.",
-          "Nadia was surprised to see her primary school teacher on the ferry."
+          "Emma was surprised to see her primary school teacher on the ferry."
         ]
       },
       {
@@ -3466,14 +3466,14 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **the last (+ noun)**, use **to + V1** (**to leave**)."
       },
       {
-        "s": "It was rather silly ___ Bima to argue with the referee over a throw-in.",
+        "s": "It was rather silly ___ Liam to argue with the referee over a throw-in.",
         "a": "of",
         "o": [
           "for",
           "by",
           "with"
         ],
-        "e": "**Silly** evaluates a person's action (Bima), so it pairs with **of**."
+        "e": "**Silly** evaluates a person's action (Liam), so it pairs with **of**."
       },
       {
         "s": "Are those wild mushrooms safe ___, or could they be poisonous?",
@@ -3486,7 +3486,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Do not add *them* at the end because *those wild mushrooms* are already the subject: simply **safe to eat**."
       },
       {
-        "s": "Fajar was disappointed ___ chosen for the debate team this semester.",
+        "s": "Ryan was disappointed ___ chosen for the debate team this semester.",
         "a": "not to be",
         "o": [
           "to not being",
@@ -3506,7 +3506,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The adjective **likely** (= high probability) is followed by **to + V1** (**likely to be**)."
       },
       {
-        "s": "Ayu was the only candidate ___ all three coding problems within an hour.",
+        "s": "Lily was the only candidate ___ all three coding problems within an hour.",
         "a": "to solve",
         "o": [
           "solving",
@@ -3553,14 +3553,14 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Delete **them** because *Some traditional idioms* are already the subject of the sentence."
       },
       {
-        "w": "It was generous of Ibu Dewi to donate fifty books to our reading corner.",
-        "r": "It was generous of Ibu Dewi to donate fifty books to our reading corner.",
+        "w": "It was generous of Ibu Grace to donate fifty books to our reading corner.",
+        "r": "It was generous of Ibu Grace to donate fifty books to our reading corner.",
         "e": "The sentence is correct: **generous of + person + to + V1**."
       },
       {
-        "w": "It was careless for Dimas to leave his car keys in the ignition.",
-        "r": "It was careless of Dimas to leave his car keys in the ignition.",
-        "e": "**Careless** evaluates Dimas's negligence, so it must use **of**, not *for*."
+        "w": "It was careless for Ethan to leave his car keys in the ignition.",
+        "r": "It was careless of Ethan to leave his car keys in the ignition.",
+        "e": "**Careless** evaluates Ethan's negligence, so it must use **of**, not *for*."
       },
       {
         "w": "We were pleased to receive your invitation to the opening ceremony.",
@@ -3659,7 +3659,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "examples": [
           "I was really sorry to hear that your uncle had been hospitalised.",
           "Sorry to interrupt, but there's an urgent phone call for Ibu Maya.",
-          "Raka said he was sorry for losing his temper during the rehearsal."
+          "Daniel said he was sorry for losing his temper during the rehearsal."
         ]
       },
       {
@@ -3674,7 +3674,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "afraid to do (intentional choice)",
-      "leftExample": "Dimas was afraid to ask his director for a pay rise.",
+      "leftExample": "Ethan was afraid to ask his director for a pay rise.",
       "rightLabel": "afraid of -ing (accidental event)",
       "rightExample": "Carry the soup with both hands—I'm afraid of spilling it.",
       "noteId": "Nobody \"chooses\" to spill soup or slip and fall. Therefore, for unintentional things (*spilling, falling, getting lost, missing the flight*), you must use **afraid of + -ing**, not *afraid to...*."
@@ -3789,7 +3789,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Fearing becoming a victim of pickpocketing (passive, unwanted) uses **afraid of being + V3**."
       },
       {
-        "s": "Sinta isn't interested ___ cars; she's perfectly happy taking public transport.",
+        "s": "Chloe isn't interested ___ cars; she's perfectly happy taking public transport.",
         "a": "in driving",
         "o": [
           "to drive",
@@ -3799,7 +3799,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Not being interested in doing an activity uses **not interested in + -ing** (**in driving**)."
       },
       {
-        "s": "After five years at the firm, Bima was sorry ___ such supportive colleagues.",
+        "s": "After five years at the firm, Liam was sorry ___ such supportive colleagues.",
         "c": "He felt sad at the moment of leaving.",
         "a": "to leave",
         "o": [
@@ -3882,8 +3882,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Budi lacked the courage to tell his father the truth. (Budi / was / afraid / to tell / his father / the truth.)",
-        "t": "Budi was afraid to tell his father the truth."
+        "sit": "Lucas lacked the courage to tell his father the truth. (Lucas / was / afraid / to tell / his father / the truth.)",
+        "t": "Lucas was afraid to tell his father the truth."
       },
       {
         "sit": "Ask your friend whether taking pottery classes appeals to them. (are / you / interested / in / take / pottery classes?)",
@@ -3930,7 +3930,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "see / hear / watch / notice + object + base verb (complete action)",
         "ruleId": "Use **object + base verb (without to!)** when someone sees or hears an event **completely from start to finish**.",
         "examples": [
-          "I saw Raka get out of a blue taxi, pay the driver, and enter the clinic.",
+          "I saw Daniel get out of a blue taxi, pay the driver, and enter the clinic.",
           "Did anyone hear the back door slam shut around midnight?",
           "We watched the potter shape a lump of clay into a graceful jug."
         ]
@@ -3940,7 +3940,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "see / hear / watch / feel + object + -ing (in progress)",
         "ruleId": "Use **object + -ing** when we catch someone/something **right in the middle of an activity** (we do not necessarily see the beginning or the end).",
         "examples": [
-          "As my train pulled out, I saw Raka waiting on the opposite platform.",
+          "As my train pulled out, I saw Daniel waiting on the opposite platform.",
           "Waking up at dawn, Sari heard rain pattering softly against the window.",
           "Have you ever felt the ground shaking during a mild tremor?"
         ]
@@ -3958,10 +3958,10 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "see somebody do (complete)",
-      "leftExample": "I saw Dina cross the street and walk into the post office.",
+      "leftExample": "I saw Maya cross the street and walk into the post office.",
       "rightLabel": "see somebody doing (in progress)",
-      "rightExample": "I saw Dina crossing the street while I waited at the red light.",
-      "noteId": "In the left sentence (**cross**), the speaker sees Dina crossing from one sidewalk until she arrives across the street and enters the post office. In the right sentence (**crossing**), the speaker sees Dina while she is in the middle of the street."
+      "rightExample": "I saw Maya crossing the street while I waited at the red light.",
+      "noteId": "In the left sentence (**cross**), the speaker sees Maya crossing from one sidewalk until she arrives across the street and enters the post office. In the right sentence (**crossing**), the speaker sees Maya while she is in the middle of the street."
     },
     "pitfall": {
       "wrong": "Nobody saw the courier to put the parcel on the shoe rack.",
@@ -4023,7 +4023,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "An action caught in progress briefly as we pass by uses **saw + object + -ing** (**flying**)."
       },
       {
-        "s": "I didn't notice Fajar ___ the call—one minute he was online, and the next he was gone.",
+        "s": "I didn't notice Ryan ___ the call—one minute he was online, and the next he was gone.",
         "c": "Leaving the call was a single completed action.",
         "a": "leave",
         "o": [
@@ -4056,7 +4056,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "A complete event (parallel with *and catch*) uses **saw + object + base verb** (**drop**)."
       },
       {
-        "s": "Standing in the garden at dusk, Bima felt a mosquito ___ on his neck.",
+        "s": "Standing in the garden at dusk, Liam felt a mosquito ___ on his neck.",
         "c": "He felt the instant it landed.",
         "a": "land",
         "o": [
@@ -4088,7 +4088,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Hearing a sound happening right now uses **hear + object + -ing** (**calling**)."
       },
       {
-        "s": "I saw Ayu ___ the contract, hand the pen back, and shake hands with the client.",
+        "s": "I saw Lily ___ the contract, hand the pen back, and shake hands with the client.",
         "c": "You witnessed the entire signing process.",
         "a": "sign",
         "o": [
@@ -4110,7 +4110,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "Seeing an activity in progress in the middle of the process uses **watched + objek + -ing** (**setting**)."
       },
       {
-        "s": "After searching the whole house, Nadia found her toddler ___ behind the bedroom curtains.",
+        "s": "After searching the whole house, Emma found her toddler ___ behind the bedroom curtains.",
         "a": "hiding",
         "o": [
           "hide",
@@ -4180,8 +4180,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "We watched the children flying kites on the beach."
       },
       {
-        "sit": "Nadia opened her suitcase and discovered her cat asleep inside. Use \"sleeping\". (Nadia / find / her cat / sleep / inside the suitcase.)",
-        "t": "Nadia found her cat sleeping inside the suitcase."
+        "sit": "Emma opened her suitcase and discovered her cat asleep inside. Use \"sleeping\". (Emma / find / her cat / sleep / inside the suitcase.)",
+        "t": "Emma found her cat sleeping inside the suitcase."
       },
       {
         "sit": "Something crawled all the way across your foot, and you felt it. (I / feel / something / crawl / across my foot.)",
@@ -4206,8 +4206,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "headingId": "Two simultaneous events (and after when / while)",
         "ruleId": "Use an **-ing** clause when someone does two things at the same time, or after **when / while**. Make sure the **subject of the -ing clause is exactly the same as the subject of the main clause**.",
         "examples": [
-          "Ayu sat on the veranda sipping a cup of warm ginger tea.",
-          "Waving goodbye to her parents, Sinta walked through the boarding gate.",
+          "Lily sat on the veranda sipping a cup of warm ginger tea.",
+          "Waving goodbye to her parents, Chloe walked through the boarding gate.",
           "Be extra careful when crossing the road near the market."
         ]
       },
@@ -4227,7 +4227,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "ruleId": "An **-ing** clause (or **Having + V3**) often begins a sentence to explain **why** someone is doing something. The negative form is **Not + -ing** (**Not wanting..., Not knowing...**)—and never add the word *because* in front of it!",
         "examples": [
           "Feeling exhausted after the night flight, Laras went straight to sleep.",
-          "Not knowing anyone at the reception, Fajar stood near the buffet table.",
+          "Not knowing anyone at the reception, Ryan stood near the buffet table.",
           "Not having received a reply, we called the supplier directly."
         ]
       }
@@ -4240,20 +4240,20 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
       "noteId": "Use **-ing** when the reason or action happens at the same time as the main clause. Use **Having + V3** when the first action is clearly finished before the event in the main clause takes place."
     },
     "pitfall": {
-      "wrong": "Because not having an umbrella, Bima waited under the pedestrian bridge.",
-      "right": "Not having an umbrella, Bima waited under the pedestrian bridge.",
+      "wrong": "Because not having an umbrella, Liam waited under the pedestrian bridge.",
+      "right": "Not having an umbrella, Liam waited under the pedestrian bridge.",
       "whyId": "The clause **Not having an umbrella** already means *Because he didn't have an umbrella*. Adding *Because* in front of an **-ing** form creates a double and incorrect sentence structure."
     },
     "gaps": [
       {
-        "s": "___ a slight fever, Dina asked permission to work from home.",
+        "s": "___ a slight fever, Maya asked permission to work from home.",
         "a": "Feeling",
         "o": [
           "Feel",
           "Felt",
           "Because feeling"
         ],
-        "e": "The **-ing** clause (**Feeling a slight fever**) explains the reason Dina worked from home (= *Because she felt...*)."
+        "e": "The **-ing** clause (**Feeling a slight fever**) explains the reason Maya worked from home (= *Because she felt...*)."
       },
       {
         "s": "___ all the exam papers, the lecturer locked her cabinet and went to lunch.",
@@ -4338,7 +4338,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "After **when** for a general warning, use the **-ing** form (**when entering**)."
       },
       {
-        "s": "___ her keys twice before, Sinta attached a bright yellow keychain to them.",
+        "s": "___ her keys twice before, Chloe attached a bright yellow keychain to them.",
         "c": "Losing her keys happened on two earlier occasions.",
         "a": "Having lost",
         "o": [
@@ -4369,7 +4369,7 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "**Being a vegetarian** means *Because he is a vegetarian*."
       },
       {
-        "s": "___ backed up his files the night before, Fajar didn't panic when his laptop crashed.",
+        "s": "___ backed up his files the night before, Ryan didn't panic when his laptop crashed.",
         "a": "Having",
         "o": [
           "Being",
@@ -4391,8 +4391,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Because feeling dizzy in the sun, Ayu sat down on a park bench.",
-        "r": "Feeling dizzy in the sun, Ayu sat down on a park bench.",
+        "w": "Because feeling dizzy in the sun, Lily sat down on a park bench.",
+        "r": "Feeling dizzy in the sun, Lily sat down on a park bench.",
         "e": "Remove **Because**: the clause **Feeling dizzy...** on its own already means *Because she felt dizzy...*."
       },
       {
@@ -4406,14 +4406,14 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "A negative *-ing* clause is formed with **Not + -ing** (**Not knowing**), not *Don't knowing*."
       },
       {
-        "w": "Budi burned his fingers taking the hot tray out of the oven.",
-        "r": "Budi burned his fingers taking the hot tray out of the oven.",
+        "w": "Lucas burned his fingers taking the hot tray out of the oven.",
+        "r": "Lucas burned his fingers taking the hot tray out of the oven.",
         "e": "The sentence is correct: her finger got burned while taking the baking pan out (**taking**)."
       },
       {
-        "w": "Walking home from the station, a stray dog barked at Raka.",
-        "r": "Walking home from the station, Raka was barked at by a stray dog.",
-        "e": "In the opening sentence, it sounds as if the dog walked home from the station! The subject of the main clause must be **Raka**."
+        "w": "Walking home from the station, a stray dog barked at Daniel.",
+        "r": "Walking home from the station, Daniel was barked at by a stray dog.",
+        "e": "In the opening sentence, it sounds as if the dog walked home from the station! The subject of the main clause must be **Daniel**."
       },
       {
         "w": "Not having heard the announcement, several passengers waited at the wrong gate.",
@@ -4421,8 +4421,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "e": "The sentence is correct: **Not having + V3** states the reason for something that didn't happen previously."
       },
       {
-        "w": "Have read the contract twice, Nadia signed at the bottom of the page.",
-        "r": "Having read the contract twice, Nadia signed at the bottom of the page.",
+        "w": "Have read the contract twice, Emma signed at the bottom of the page.",
+        "r": "Having read the contract twice, Emma signed at the bottom of the page.",
         "e": "A perfect participle clause must start with **Having + V3** (**Having read**), not *Have read*."
       },
       {
@@ -4445,8 +4445,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Having finished her report, Maya shut down her laptop."
       },
       {
-        "sit": "Raka hurt his knee while he was playing futsal last night. Use an -ing clause without \"while\". (Raka / hurt / his knee / play / futsal / last night.)",
-        "t": "Raka hurt his knee playing futsal last night."
+        "sit": "Daniel hurt his knee while he was playing futsal last night. Use an -ing clause without \"while\". (Daniel / hurt / his knee / play / futsal / last night.)",
+        "t": "Daniel hurt his knee playing futsal last night."
       },
       {
         "sit": "Warn commuters to be careful when they get off the train. Use \"getting off\". (be / careful / get off / the commuter train.)",
@@ -4457,8 +4457,8 @@ export const GIU_DATA_053_068: GiuUnitContent[] = [
         "t": "Smiling warmly, Ibu Ratna welcomed all the guests."
       },
       {
-        "sit": "Fajar didn't have an umbrella, so he waited at the station. Start with \"Not\". (not / have / an umbrella, / Fajar / wait / at the station.)",
-        "t": "Not having an umbrella, Fajar waited at the station."
+        "sit": "Ryan didn't have an umbrella, so he waited at the station. Start with \"Not\". (not / have / an umbrella, / Ryan / wait / at the station.)",
+        "t": "Not having an umbrella, Ryan waited at the station."
       },
       {
         "sit": "Because Sari lived in Tokyo previously, she speaks fluent Japanese. Start with \"Having\". (have / live / in Tokyo, / Sari / speak / fluent Japanese.)",

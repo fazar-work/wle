@@ -30,7 +30,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "headingId": "By myself and emphasizing \"alone\"",
         "ruleId": "**By myself / by yourself** means alone or without anyone's help. We can also place **myself / herself**, etc., to emphasize that the person did it themselves, not someone else.",
         "examples": [
-          "Nadia travelled around Lombok by herself for a week.",
+          "Emma travelled around Lombok by herself for a week.",
           "Nobody helped us paint the living room — we painted it ourselves.",
           "The director herself welcomed the new interns on Monday morning."
         ]
@@ -40,18 +40,18 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "headingId": "-selves vs each other",
         "ruleId": "Use **ourselves / yourselves / themselves** when each refers to their own self, but use **each other** (or **one another**) when an action is done reciprocally between one person and another.",
         "examples": [
-          "Arif and Bima blamed themselves for losing the client.",
-          "Arif and Bima have known each other since primary school.",
+          "Arif and Liam blamed themselves for losing the client.",
+          "Arif and Liam have known each other since primary school.",
           "My sister and I send each other voice notes almost every evening."
         ]
       }
     ],
     "contrast": {
       "leftLabel": "themselves",
-      "leftExample": "Sinta and Maya looked at themselves in the elevator mirror.",
+      "leftExample": "Chloe and Maya looked at themselves in the elevator mirror.",
       "rightLabel": "each other",
-      "rightExample": "Sinta and Maya looked at each other and burst out laughing.",
-      "noteId": "In the left sentence, Sinta sees Sinta's reflection and Maya sees Maya's reflection; in the right sentence, Sinta looks at Maya and Maya looks at Sinta."
+      "rightExample": "Chloe and Maya looked at each other and burst out laughing.",
+      "noteId": "In the left sentence, Chloe sees Chloe's reflection and Maya sees Maya's reflection; in the right sentence, Chloe looks at Maya and Maya looks at Chloe."
     },
     "pitfall": {
       "wrong": "I couldn't concentrate myself during the online meeting.",
@@ -141,14 +141,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The subject \"we\" emphasizes that we planned it ourselves without anyone else's service → \"ourselves\"."
       },
       {
-        "s": "Rina wasn't feeling well this morning, so I told ___ to go home early.",
+        "s": "Sofia wasn't feeling well this morning, so I told ___ to go home early.",
         "a": "her",
         "o": [
           "herself",
           "she",
           "myself"
         ],
-        "e": "The subject of the second clause is \"I\", while the object is Rina (a different person) → use \"her\"."
+        "e": "The subject of the second clause is \"I\", while the object is Sofia (a different person) → use \"her\"."
       },
       {
         "s": "At the end of the match, the two tennis players shook hands with ___.",
@@ -171,14 +171,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "Unlike wash/shave/dress, the verb \"dry\" is commonly followed by \"myself\" when drying one's body."
       },
       {
-        "s": "Putri taught ___ Korean by watching dramas and reading webtoons.",
+        "s": "Hannah taught ___ Korean by watching dramas and reading webtoons.",
         "a": "herself",
         "o": [
           "her",
           "she",
           "itself"
         ],
-        "e": "Putri is self-taught (taught herself) → \"herself\"."
+        "e": "Hannah is self-taught (taught herself) → \"herself\"."
       },
       {
         "s": "Let's ___ outside the MRT entrance at half past seven.",
@@ -201,14 +201,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The greeting \"kids\" is plural, so the form is \"yourselves\" (be yourselves)."
       },
       {
-        "s": "Even though Fajar and Dion work in the same building, they rarely see ___.",
+        "s": "Even though Ryan and Dion work in the same building, they rarely see ___.",
         "a": "each other",
         "o": [
           "themselves",
           "them",
           "himself"
         ],
-        "e": "The meaning is Fajar rarely meets Dion and vice versa → \"each other\"."
+        "e": "The meaning is Ryan rarely meets Dion and vice versa → \"each other\"."
       }
     ],
     "fixes": [
@@ -255,15 +255,15 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Bagas was chopping chillies and accidentally cut his own finger. (Bagas / cut / himself)",
-        "t": "Bagas cut himself."
+        "sit": "Noah was chopping chillies and accidentally cut his own finger. (Noah / cut / himself)",
+        "t": "Noah cut himself."
       },
       {
-        "sit": "Dina lives alone in a studio flat in Depok. (Dina / live / by / herself)",
-        "t": "Dina lives by herself."
+        "sit": "Maya lives alone in a studio flat in Depok. (Maya / live / by / herself)",
+        "t": "Maya lives by herself."
       },
       {
-        "sit": "Two friends, Riko and Tono, exchanged gifts on Lebaran. (they / give / each other / gifts)",
+        "sit": "Two friends, Riko and Oliver, exchanged gifts on Lebaran. (they / give / each other / gifts)",
         "t": "They gave each other gifts."
       },
       {
@@ -297,8 +297,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
     "points": [
       {
         "label": "A",
-        "headingId": "A friend of mine / a colleague of Budi's",
-        "ruleId": "We say **a friend of mine / a cousin of yours / an uncle of hers / a client of ours**, not *a my friend*. For a person's name or a noun, add **-'s**: **a friend of Rina's**.",
+        "headingId": "A friend of mine / a colleague of Lucas's",
+        "ruleId": "We say **a friend of mine / a cousin of yours / an uncle of hers / a client of ours**, not *a my friend*. For a person's name or a noun, add **-'s**: **a friend of Sofia's**.",
         "examples": [
           "We're going to a wedding of an old friend of mine on Saturday.",
           "Is that man over there a colleague of yours?",
@@ -400,7 +400,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The expression for \"alone\" is \"on your own\" or \"by yourself\" (not *by your own*)."
       },
       {
-        "s": "Bima never buys bottled sambal because he makes ___ at home.",
+        "s": "Liam never buys bottled sambal because he makes ___ at home.",
         "a": "his own",
         "o": [
           "an own",
@@ -544,8 +544,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Dimas is one of my friends. Introduce him! (Dimas / be / a friend / of / mine)",
-        "t": "Dimas is a friend of mine."
+        "sit": "Ethan is one of my friends. Introduce him! (Ethan / be / a friend / of / mine)",
+        "t": "Ethan is a friend of mine."
       },
       {
         "sit": "Sari does not buy tomato sauce; she cooks it at home. (Sari / make / her / own / tomato sauce)",
@@ -1146,8 +1146,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "Can I borrow some paper?"
       },
       {
-        "sit": "Tono left the party silently and spoke to zero people. (Tono / leave / without / say / anything)",
-        "t": "Tono left without saying anything."
+        "sit": "Oliver left the party silently and spoke to zero people. (Oliver / leave / without / say / anything)",
+        "t": "Oliver left without saying anything."
       },
       {
         "sit": "Tell your friend to call you whenever she needs help. (call / me / if / you / need / anything)",
@@ -1272,7 +1272,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The second clause requires a negative subject with the positive verb \"answered\" → \"but nobody\"."
       },
       {
-        "s": "Don't blame Dina; she didn't do ___ wrong.",
+        "s": "Don't blame Maya; she didn't do ___ wrong.",
         "a": "anything",
         "o": [
           "nothing",
@@ -1475,7 +1475,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "ruleId": "**A lot of / lots of** and **plenty of** (= more than enough) are used with both uncountable and plural nouns. In standard affirmative sentences, use **a lot of** instead of *much* (except after **too / so / as**, e.g., *too much noise*).",
         "examples": [
           "No need to rush — we still have plenty of time before boarding.",
-          "Budi drinks a lot of water after playing badminton.",
+          "Lucas drinks a lot of water after playing badminton.",
           "Don't put too much soy sauce into the soup."
         ]
       },
@@ -1594,7 +1594,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "After the word \"Only\" with the plural noun \"houses\", you must use \"a\": \"Only a few\"."
       },
       {
-        "s": "Fajar reads ___ — there are hundreds of books in his study.",
+        "s": "Ryan reads ___ — there are hundreds of books in his study.",
         "a": "a lot",
         "o": [
           "a lot of",
@@ -1712,8 +1712,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "How much does that jacket cost?"
       },
       {
-        "sit": "Nadia knows several French songs — a small positive number. (Nadia / know / a / few / French songs)",
-        "t": "Nadia knows a few French songs."
+        "sit": "Emma knows several French songs — a small positive number. (Emma / know / a / few / French songs)",
+        "t": "Emma knows a few French songs."
       },
       {
         "sit": "Tell your friend there is more than enough food! (we / have / plenty / of / food)",
@@ -1758,7 +1758,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
       {
         "label": "B",
         "headingId": "With \"of\" for specific groups (the / this / my ...)",
-        "ruleId": "Use **most of, some of, many of, any of, none of** before **the / this / that / these / those / my / Rina's**, etc. Especially after **all** (and **half**), the word *of* is optional before nouns (**all the staff** = **all of the staff**), but it is REQUIRED for *most of the...* (not *most the...*).",
+        "ruleId": "Use **most of, some of, many of, any of, none of** before **the / this / that / these / those / my / Sofia's**, etc. Especially after **all** (and **half**), the word *of* is optional before nouns (**all the staff** = **all of the staff**), but it is REQUIRED for *most of the...* (not *most the...*).",
         "examples": [
           "Most of the shops along Braga Street were already open.",
           "Have you read any of Pramoedya's novels?",
@@ -2047,7 +2047,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
       {
         "label": "B",
         "headingId": "Both (of), neither of, either of",
-        "ruleId": "Before **the / these / my / Rina's**, we use **both (of)** (*of* is optional), **neither of**, and **either of** (*of* is required) + plural noun. Before **us / you / them**, all three require **of**.",
+        "ruleId": "Before **the / these / my / Sofia's**, we use **both (of)** (*of* is optional), **neither of**, and **either of** (*of* is required) + plural noun. Before **us / you / them**, all three require **of**.",
         "examples": [
           "Both (of) her parents are retired schoolteachers.",
           "I messaged two technicians, and neither of them has replied yet.",
@@ -2059,7 +2059,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "headingId": "Paired conjunctions: both ... and, either ... or, neither ... nor",
         "ruleId": "We can connect two equivalent parts with **both ... and ...** (both), **either ... or ...** (either), and **neither ... nor ...** (neither).",
         "examples": [
-          "Both Dina and her husband work at the same hospital.",
+          "Both Maya and her husband work at the same hospital.",
           "You can either pick up the parcel here or have it delivered.",
           "The soup was neither hot nor tasty."
         ]
@@ -2190,14 +2190,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "Followed by the singular noun \"road\" and explaining that both the left and right roads lead to the waterfall → \"Either road\"."
       },
       {
-        "s": "I don't have cash, and Bagas doesn't have cash — ___ us brought a wallet!",
+        "s": "I don't have cash, and Noah doesn't have cash — ___ us brought a wallet!",
         "a": "neither of",
         "o": [
           "both of",
           "none of",
           "either"
         ],
-        "e": "Two people (I and Bagas) both do not have a wallet, followed by \"us\" → \"neither of us\"."
+        "e": "Two people (I and Noah) both do not have a wallet, followed by \"us\" → \"neither of us\"."
       },
       {
         "s": "Have you read ___ these two reports yet, or are both still unread?",
@@ -2318,7 +2318,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Rina and Maya are both ready to leave. Use \"both of them\"! (both / of / them / be / ready / now)",
+        "sit": "Sofia and Maya are both ready to leave. Use \"both of them\"! (both / of / them / be / ready / now)",
         "t": "Both of them are ready now."
       }
     ]
@@ -2342,7 +2342,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "headingId": "Whole (= complete / an undivided unit)",
         "ruleId": "**Whole** is generally used with singular countable nouns after **a / the / my / this** (**a whole watermelon, the whole country, my whole life**). Do not use *whole* with uncountable nouns (*all the money*, not *the whole money*).",
         "examples": [
-          "Raka was so hungry that he ate a whole pizza by himself.",
+          "Daniel was so hungry that he ate a whole pizza by himself.",
           "Have you lived your whole life in Kalimantan?",
           "All the furniture in the lobby was replaced last month."
         ]
@@ -2584,8 +2584,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "I brush my teeth every day."
       },
       {
-        "sit": "Budi ate one entire roast chicken! Use \"a whole\"! (Budi / eat / a / whole / chicken)",
-        "t": "Budi ate a whole chicken."
+        "sit": "Lucas ate one entire roast chicken! Use \"a whole\"! (Lucas / eat / a / whole / chicken)",
+        "t": "Lucas ate a whole chicken."
       },
       {
         "sit": "All people in the hall stood up. Use \"everybody\"! (everybody / in / the hall / stand / up)",
@@ -3182,8 +3182,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "The laptop broke yesterday — it belongs to Dimas. Use \"which\"! (the laptop / which / break / belong / to / Dimas)",
-        "t": "The laptop which broke belongs to Dimas."
+        "sit": "The laptop broke yesterday — it belongs to Ethan. Use \"which\"! (the laptop / which / break / belong / to / Ethan)",
+        "t": "The laptop which broke belongs to Ethan."
       }
     ]
   },
@@ -3367,13 +3367,13 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
       },
       {
         "s": "I couldn't open the PDF attachment ___ me this morning.",
-        "a": "Nadia sent",
+        "a": "Emma sent",
         "o": [
-          "Nadia sent it",
-          "who Nadia sent",
-          "what Nadia sent"
+          "Emma sent it",
+          "who Emma sent",
+          "what Emma sent"
         ],
-        "e": "There is a new subject \"Nadia\" + verb \"sent\", so the conjunction can be omitted and without \"it\"."
+        "e": "There is a new subject \"Emma\" + verb \"sent\", so the conjunction can be omitted and without \"it\"."
       },
       {
         "s": "Is this the sharper knife ___ to slice the sashimi?",
@@ -3444,8 +3444,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "Did you find the keys you lost?"
       },
       {
-        "sit": "The coffee Budi brewed is strong — omit \"that\"! (the coffee / Budi / make / be / strong)",
-        "t": "The coffee Budi made is strong."
+        "sit": "The coffee Lucas brewed is strong — omit \"that\"! (the coffee / Lucas / make / be / strong)",
+        "t": "The coffee Lucas made is strong."
       },
       {
         "sit": "Point out the bus you were waiting for — omit \"that\"! (here / be / the bus / we / wait / for)",
@@ -3778,7 +3778,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
       {
         "label": "A",
         "headingId": "Without commas (defining) vs with commas (extra information)",
-        "ruleId": "Without commas, a relative clause defines *who/what* is meant. With **commas**, the subject's identity is already clear (e.g., *Pak Budi, my mother, Mount Bromo*), so the relative clause simply adds extra details.",
+        "ruleId": "Without commas, a relative clause defines *who/what* is meant. With **commas**, the subject's identity is already clear (e.g., *Pak Lucas, my mother, Mount Bromo*), so the relative clause simply adds extra details.",
         "examples": [
           "My eldest sister, who lives in Batam, works in logistics.",
           "Compare: The sister who lives in Batam is older than the one in Solo.",
@@ -3810,7 +3810,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "headingId": "Whose and where in extra information clauses",
         "ruleId": "We can also use **whose** (possession) and **where** (place) inside extra information clauses enclosed by commas.",
         "examples": [
-          "Dina, whose laptop crashed yesterday, borrowed an office tablet.",
+          "Maya, whose laptop crashed yesterday, borrowed an office tablet.",
           "We spent two days in Semarang, where my uncle runs a bakery.",
           "Dr Prasetyo, whose clinic is always busy, sees patients by appointment only."
         ]
@@ -3880,7 +3880,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "In a comma-separated clause for a thing as an object (\"we launched\"), you must use \"which\" (neither *that* nor leaving it blank is allowed)."
       },
       {
-        "s": "Nadia's younger brother, ___ you met at our housewarming party, just got a scholarship.",
+        "s": "Emma's younger brother, ___ you met at our housewarming party, just got a scholarship.",
         "a": "who",
         "o": [
           "that",
@@ -3900,7 +3900,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The national park acts as the subject of the passive verb \"was established\" after a comma → \"which\"."
       },
       {
-        "s": "Bu Lestari, ___ husband is a marine biologist, often joins research trips to Ambon.",
+        "s": "Bu Claire, ___ husband is a marine biologist, often joins research trips to Ambon.",
         "a": "whose",
         "o": [
           "who",
@@ -3960,14 +3960,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "The building acts as the subject for \"can seat...\" (not *there*), and it comes after a comma → \"which\"."
       },
       {
-        "s": "Fajar, ___ portfolio impressed all the judges, won the graphic design award.",
+        "s": "Ryan, ___ portfolio impressed all the judges, won the graphic design award.",
         "a": "whose",
         "o": [
           "who's",
           "who",
           "that"
         ],
-        "e": "Before the noun \"portfolio\" to show Fajar's portfolio → \"whose\"."
+        "e": "Before the noun \"portfolio\" to show Ryan's portfolio → \"whose\"."
       },
       {
         "s": "Have you spoken to Sari, ___ is coordinating the blood donation drive this year?",
@@ -4024,8 +4024,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Combine with commas: Rina is a nurse, and Rina lives next door. (Rina, / who / live / next door, / be / a nurse)",
-        "t": "Rina, who lives next door, is a nurse."
+        "sit": "Combine with commas: Sofia is a nurse, and Sofia lives next door. (Sofia, / who / live / next door, / be / a nurse)",
+        "t": "Sofia, who lives next door, is a nurse."
       },
       {
         "sit": "Combine with commas: Bali is an island, and Bali attracts millions of tourists. (Bali, / which / be / an island, / attract / tourists)",
@@ -4036,8 +4036,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "We stopped in Solo, where we ate lunch."
       },
       {
-        "sit": "Combine with commas: Bima is my cousin, and his bike was stolen! (Bima, / whose / bike / be / steal, / be / my cousin)",
-        "t": "Bima, whose bike was stolen, is my cousin."
+        "sit": "Combine with commas: Liam is my cousin, and his bike was stolen! (Liam, / whose / bike / be / steal, / be / my cousin)",
+        "t": "Liam, whose bike was stolen, is my cousin."
       },
       {
         "sit": "Combine with commas: my car is reliable, and I bought it used. (my car, / which / I / buy / used, / be / reliable)",
@@ -4119,7 +4119,7 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Sinta invited twenty cousins to her engagement dinner, all of ___ arrived on time.",
+        "s": "Chloe invited twenty cousins to her engagement dinner, all of ___ arrived on time.",
         "a": "whom",
         "o": [
           "them",
@@ -4179,14 +4179,14 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "e": "Right after the preposition \"to\" for a person in a relative clause → \"to whom\"."
       },
       {
-        "s": "Bima passed his bar exam on the first attempt, ___ didn't surprise his lecturers at all.",
+        "s": "Liam passed his bar exam on the first attempt, ___ didn't surprise his lecturers at all.",
         "a": "which",
         "o": [
           "what",
           "that",
           "who"
         ],
-        "e": "Referring to the entire fact of Bima's graduation after a comma → \"which\"."
+        "e": "Referring to the entire fact of Liam's graduation after a comma → \"which\"."
       },
       {
         "s": "The company owns two factories in Cikarang, both of ___ run on solar energy.",
@@ -4317,8 +4317,8 @@ export const GIU_DATA_082_097: GiuUnitContent[] = [
         "t": "The lift broke down, which delayed us."
       },
       {
-        "sit": "Rina has two brothers; both are pilots! Join with \", both of whom\"! (Rina / have / two brothers, / both / of / whom / be / pilots)",
-        "t": "Rina has two brothers, both of whom are pilots."
+        "sit": "Sofia has two brothers; both are pilots! Join with \", both of whom\"! (Sofia / have / two brothers, / both / of / whom / be / pilots)",
+        "t": "Sofia has two brothers, both of whom are pilots."
       },
       {
         "sit": "I bought six mangoes; most were sweet! Join with \", most of which\"! (I / buy / six mangoes, / most / of / which / be / sweet)",

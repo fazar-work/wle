@@ -10,7 +10,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "headingId": "Countable nouns",
         "ruleId": "*Countable* nouns have singular forms (*a lamp*, *an orange*) and plural forms (*two lamps*, *some oranges*). Singular *countable* nouns **cannot stand alone** without determiners like **a/an**, **the**, or **my*.",
         "examples": [
-          "Nadia peeled an orange and shared it with her daughter.",
+          "Emma peeled an orange and shared it with her daughter.",
           "There are three new cafés near the commuter station.",
           "I forgot to pack an umbrella, so my jacket got soaked."
         ]
@@ -38,9 +38,9 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Countable (a song / songs)",
-      "leftExample": "Dimas wrote three songs for the band's new album.",
+      "leftExample": "Ethan wrote three songs for the band's new album.",
       "rightLabel": "Uncountable (music)",
-      "rightExample": "Dimas listens to jazz music while driving home.",
+      "rightExample": "Ethan listens to jazz music while driving home.",
       "noteId": "*Song* is a countable unit that can be counted individually, whereas *music* is general art or sound, so it does not take **a** or the plural ending **-s*."
     },
     "pitfall": {
@@ -207,13 +207,13 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "*Rice* cannot be counted (*uncountable*), so remove the article **a*."
       },
       {
-        "w": "Sinta poured a glass of cold milk for her younger brother.",
-        "r": "Sinta poured a glass of cold milk for her younger brother.",
+        "w": "Chloe poured a glass of cold milk for her younger brother.",
+        "r": "Chloe poured a glass of cold milk for her younger brother.",
         "e": "This sentence is correct: the measurement **a glass of** is used correctly for the liquid *milk*."
       },
       {
-        "w": "Tono went to the bookshop to buy dictionary for his class.",
-        "r": "Tono went to the bookshop to buy a dictionary for his class.",
+        "w": "Oliver went to the bookshop to buy dictionary for his class.",
+        "r": "Oliver went to the bookshop to buy a dictionary for his class.",
         "e": "*Dictionary* is a singular countable noun, so it must use **a*."
       },
       {
@@ -252,8 +252,8 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "t": "How much petrol do we have?"
       },
       {
-        "sit": "Bima went shopping and came home with one new jacket. Say what he bought. (Bima / buy / new jacket)",
-        "t": "Bima bought a new jacket."
+        "sit": "Liam went shopping and came home with one new jacket. Say what he bought. (Liam / buy / new jacket)",
+        "t": "Liam bought a new jacket."
       },
       {
         "sit": "There is almost no milk in the carton, just a tiny amount. Describe this. (there / be / only / little milk / left)",
@@ -309,7 +309,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "ruleId": "Never add **a/an** or the plural **-s** to these words: **advice**, **information**, **news**, **furniture**, **luggage / baggage**, **bread**, **permission**, **progress**, **traffic**, **weather**, **work**, **scenery**, **damage**. Use **a piece of ...** for a single item (*a piece of advice*), distinguish **work** (U) from **a job** (C), and remember that **news** always takes a singular verb!",
         "examples": [
           "The news about her recovery made everyone relieved.",
-          "Dewi has found a great new job, though it involves a lot of hard work.",
+          "Grace has found a great new job, though it involves a lot of hard work.",
           "Let me give you a piece of advice before you negotiate the price."
         ]
       }
@@ -441,7 +441,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "When ordering drinks by the serving/glass, the plural *countable* form (**two iced lattes**) is commonly used."
       },
       {
-        "s": "Nadia has made impressive ___ in Japanese since moving to Osaka.",
+        "s": "Emma has made impressive ___ in Japanese since moving to Osaka.",
         "a": "progress",
         "o": [
           "a progress",
@@ -462,7 +462,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "c": "A light bulb fell and shattered into fragments."
       },
       {
-        "s": "Although Fajar is only twenty-six, he has plenty of ___ in handling exports.",
+        "s": "Although Ryan is only twenty-six, he has plenty of ___ in handling exports.",
         "a": "experience",
         "o": [
           "experiences",
@@ -608,8 +608,8 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
       "noteId": "Without **some**, the sentence on the left talks about orchid plants in general. With **some**, the sentence on the right refers to specific orchid plants Mother bought."
     },
     "pitfall": {
-      "wrong": "After graduating next June, Putri wants to become pharmacist.",
-      "right": "After graduating next June, Putri wants to become a pharmacist.",
+      "wrong": "After graduating next June, Hannah wants to become pharmacist.",
+      "right": "After graduating next June, Hannah wants to become a pharmacist.",
       "whyId": "Job titles for a single person in English never stand without an article; always add **a** or **an**."
     },
     "gaps": [
@@ -974,7 +974,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "A cabin has only one roof that is clearly meant, so we use **the roof**."
       },
       {
-        "s": "Nadia ordered a chicken wrap and a mango smoothie, but ___ was far too sweet.",
+        "s": "Emma ordered a chicken wrap and a mango smoothie, but ___ was far too sweet.",
         "a": "the smoothie",
         "o": [
           "a smoothie",
@@ -1063,8 +1063,8 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "When the same movie is mentioned a second time, change *a thriller* to **the thriller**."
       },
       {
-        "w": "Bagas took a taxi to the station because it was pouring with rain.",
-        "r": "Bagas took a taxi to the station because it was pouring with rain.",
+        "w": "Noah took a taxi to the station because it was pouring with rain.",
+        "r": "Noah took a taxi to the station because it was pouring with rain.",
         "e": "This sentence is correct: **a taxi** (any taxi on the street) and **the station** (the clear departure station)."
       },
       {
@@ -1837,7 +1837,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "The clause *we bought at the morning market* narrows the beef down to being specific → **The beef**."
       },
       {
-        "s": "Ayu is passionate about ___ and collects handwoven cloths from Sumba.",
+        "s": "Lily is passionate about ___ and collects handwoven cloths from Sumba.",
         "a": "traditional textiles",
         "o": [
           "the traditional textiles",
@@ -2296,7 +2296,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "headingId": "Use the: plural countries, Republic/Kingdom/States, and island groups",
         "ruleId": "Use **the** when a country name is plural (**the Netherlands**, **the Philippines**) or contains common words like *Republic*, *Kingdom*, *States*, *Emirates* (**the Republic of Indonesia**, **the United Kingdom**, **the United States**, **the United Arab Emirates**), as well as for groups of islands (**the Maldives**, **the Thousand Islands**).",
         "examples": [
-          "Rina's cousin works as a marine engineer in the Netherlands.",
+          "Sofia's cousin works as a marine engineer in the Netherlands.",
           "The Philippines comprises more than seven thousand islands.",
           "We went snorkelling in the Thousand Islands last Saturday."
         ]
@@ -2497,8 +2497,8 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "This sentence is correct: river names are always preceded by **The** (**The Amazon**)."
       },
       {
-        "w": "Rina's uncle works as a trade attaché in Netherlands.",
-        "r": "Rina's uncle works as a trade attaché in the Netherlands.",
+        "w": "Sofia's uncle works as a trade attaché in Netherlands.",
+        "r": "Sofia's uncle works as a trade attaché in the Netherlands.",
         "e": "This plural country name always uses **the**: **the Netherlands**."
       },
       {
@@ -2573,7 +2573,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "examples": [
           "Buses run along Sudirman Street every few minutes.",
           "Our flight landed at Changi Airport ahead of schedule.",
-          "Sinta graduated from the University of Malaya, whereas her brother attended Gadjah Mada University."
+          "Chloe graduated from the University of Malaya, whereas her brother attended Gadjah Mada University."
         ]
       },
       {
@@ -2600,9 +2600,9 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "headingId": "Newspapers & organizations (use the) vs Companies & airlines (without the)",
         "ruleId": "English-language newspapers and official organizations use **the** (**the Jakarta Post**, **the Financial Times**, **the United Nations**, **the European Union**, **the BBC**). Conversely, companies and commercial airlines **do not use the** (**Garuda Indonesia**, **Singapore Airlines**, **Samsung**, **Google**, **Unilever**).",
         "examples": [
-          "Nadia reads an editorial in the Jakarta Post over breakfast.",
+          "Emma reads an editorial in the Jakarta Post over breakfast.",
           "The World Health Organization sent medical supplies to the region.",
-          "Budi has worked as a systems engineer at Samsung since 2021."
+          "Lucas has worked as a systems engineer at Samsung since 2021."
         ]
       }
     ],
@@ -2822,20 +2822,20 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "t": "Our clients are staying at the Hilton Hotel."
       },
       {
-        "sit": "Mention that Fajar studied law at Oxford University. (Fajar / study / law / at / Oxford University)",
-        "t": "Fajar studied law at Oxford University."
+        "sit": "Mention that Ryan studied law at Oxford University. (Ryan / study / law / at / Oxford University)",
+        "t": "Ryan studied law at Oxford University."
       },
       {
-        "sit": "Say that Nadia works for the United Nations. (Nadia / work / for / United Nations)",
-        "t": "Nadia works for the United Nations."
+        "sit": "Say that Emma works for the United Nations. (Emma / work / for / United Nations)",
+        "t": "Emma works for the United Nations."
       },
       {
         "sit": "State that the Great Wall of China is very long. (the Great Wall of China / be / very long)",
         "t": "The Great Wall of China is very long."
       },
       {
-        "sit": "Say that Dimas reads the Financial Times online. (Dimas / read / Financial Times / online)",
-        "t": "Dimas reads the Financial Times online."
+        "sit": "Say that Ethan reads the Financial Times online. (Ethan / read / Financial Times / online)",
+        "t": "Ethan reads the Financial Times online."
       },
       {
         "sit": "Tell a tourist that the bookshop is on Malioboro Street. (the bookshop / be / on / Malioboro Street)",
@@ -3176,7 +3176,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "ruleId": "When a measurement of time, age, distance, or rating comes before another noun, connect them with a **hyphen (-)** and use the **singular** form: **a three-hour journey**, **a ten-minute walk**, **a five-star hotel**, **a six-year-old boy** (compare without a following noun: *The journey took three hours* / *He is six years old*).",
         "examples": [
           "The waterfall is just a fifteen-minute walk from the car park.",
-          "Bima submitted a twenty-page report on renewable energy.",
+          "Liam submitted a twenty-page report on renewable energy.",
           "Our neighbours have a four-year-old daughter."
         ]
       }
@@ -3317,7 +3317,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "A hotel rating before the noun *hotel* uses a hyphen and the singular form: **a five-star hotel**."
       },
       {
-        "s": "Tono brought ___ to celebrate his promotion with the whole team.",
+        "s": "Oliver brought ___ to celebrate his promotion with the whole team.",
         "a": "a box of doughnuts",
         "o": [
           "a doughnut box",
@@ -3432,7 +3432,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
       {
         "label": "A",
         "headingId": "-'s for people and singular animals",
-        "ruleId": "Add **-'s** to singular living nouns to show possession or relationships: **Nadia's laptop**, **my brother's wife**, **the cat's tail**, **someone's bag**. The noun after **-'s** can be omitted if it is clear from context (*Whose umbrella is this? It's Dito's*, or *at my aunt's* = at my aunt's house).",
+        "ruleId": "Add **-'s** to singular living nouns to show possession or relationships: **Emma's laptop**, **my brother's wife**, **the cat's tail**, **someone's bag**. The noun after **-'s** can be omitted if it is clear from context (*Whose umbrella is this? It's Dito's*, or *at my aunt's* = at my aunt's house).",
         "examples": [
           "Is that Farhan's scooter parked beside the gate?",
           "I borrowed my sister's tripod for the graduation photos.",
@@ -3485,13 +3485,13 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
     "gaps": [
       {
         "s": "Excuse me, you're sitting in ___ chair — she just stepped out to take a call.",
-        "a": "Nadia's",
+        "a": "Emma's",
         "o": [
-          "Nadia",
+          "Emma",
           "Nadias'",
-          "the chair of Nadia"
+          "the chair of Emma"
         ],
-        "e": "Possession by a single person (*Nadia*) is expressed by adding **-'s**: **Nadia's chair**."
+        "e": "Possession by a single person (*Emma*) is expressed by adding **-'s**: **Emma's chair**."
       },
       {
         "s": "My twin brothers share a study room, and ___ desk is always piled with comics.",
@@ -3566,7 +3566,7 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "e": "The end of a street (an inanimate object) is always expressed as **the end of the street**."
       },
       {
-        "s": "Dr Putri specialises in ___ dental care and orthodontics.",
+        "s": "Dr Hannah specialises in ___ dental care and orthodontics.",
         "a": "children's",
         "o": [
           "childrens'",
@@ -3708,8 +3708,8 @@ export const GIU_DATA_069_081: GiuUnitContent[] = [
         "t": "Nobody knew the cause of the fire."
       },
       {
-        "sit": "Say that the black helmet outside belongs to Bagas using \"Bagas's\". (the black helmet / outside / be / Bagas)",
-        "t": "The black helmet outside is Bagas's."
+        "sit": "Say that the black helmet outside belongs to Noah using \"Noah's\". (the black helmet / outside / be / Noah)",
+        "t": "The black helmet outside is Noah's."
       },
       {
         "sit": "Say that the staff welcomed the company's decision. (the staff / welcome / company / decision)",

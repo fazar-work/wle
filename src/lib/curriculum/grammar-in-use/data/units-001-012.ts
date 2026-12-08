@@ -11,7 +11,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Use **am/is/are + -ing** when someone is in the middle of an activity while speaking; the action has started but is not yet complete.",
         "examples": [
           "Please don't unplug the router. I'm uploading our client presentation right now.",
-          "Where is Bima? He's praying in the prayer room downstairs.",
+          "Where is Liam? He's praying in the prayer room downstairs.",
           "Listen! Someone is knocking on the front gate."
         ]
       },
@@ -20,7 +20,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Ongoing around the present time",
         "ruleId": "Present continuous is also used for short-term activities happening this week, month, or year (**today, this week, this semester**), even if they are not happening this exact second.",
         "examples": [
-          "Nadia is taking an intensive Mandarin course this semester.",
+          "Emma is taking an intensive Mandarin course this semester.",
           "We're renovating our kitchen this month, so we eat out quite often.",
           "Are you working on any urgent projects this week?"
         ]
@@ -38,9 +38,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Right at the moment of speaking (right now)",
-      "leftExample": "Raka is frying tempeh in the kitchen right now.",
+      "leftExample": "Daniel is frying tempeh in the kitchen right now.",
       "rightLabel": "Around the present time (this month)",
-      "rightExample": "Raka is training for a half-marathon this month.",
+      "rightExample": "Daniel is training for a half-marathon this month.",
       "noteId": "Both use am/is/are + -ing because the action is in progress and not yet finished—whether right this second in the kitchen or throughout this month."
     },
     "pitfall": {
@@ -60,7 +60,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Grandpa is taking a nap right now, so the singular subject uses **is taking**."
       },
       {
-        "s": "Where is Sinta? ___ to the supplier on Zoom right now?",
+        "s": "Where is Chloe? ___ to the supplier on Zoom right now?",
         "a": "Is she talking",
         "o": [
           "Does she talk",
@@ -80,7 +80,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "It is raining at the time the speaker mentions it, so use **is raining**."
       },
       {
-        "s": "Bima isn't at his desk at the moment. He ___ lunch in the canteen.",
+        "s": "Liam isn't at his desk at the moment. He ___ lunch in the canteen.",
         "a": "is having",
         "o": [
           "has",
@@ -100,7 +100,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The plural subject **technicians** and the temporary situation today require **are fixing**."
       },
       {
-        "s": "Nadia ___ an online bookkeeping class this month to help her parents' bakery.",
+        "s": "Emma ___ an online bookkeeping class this month to help her parents' bakery.",
         "a": "is taking",
         "o": [
           "takes",
@@ -251,7 +251,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "You see Dimas standing at the station exit in the rain. Ask him who he is waiting for. (who / you / wait / for?)",
+        "sit": "You see Ethan standing at the station exit in the rain. Ask him who he is waiting for. (who / you / wait / for?)",
         "t": "Who are you waiting for?"
       },
       {
@@ -306,7 +306,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Use the base verb for **I/you/we/they** and add **-s / -es / -ies** for third-person singular subjects (**he/she/it**). Pay attention to forms like **goes, does, watches, studies, has**.",
         "examples": [
           "Most traditional markets in Indonesia open before sunrise.",
-          "Sinta takes the commuter train from Bogor every weekday.",
+          "Chloe takes the commuter train from Bogor every weekday.",
           "Sound travels much faster through water than through air."
         ]
       },
@@ -333,9 +333,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Positive he/she/it (+ -s/-es)",
-      "leftExample": "Dimas teaches digital illustration at a college in Bandung.",
+      "leftExample": "Ethan teaches digital illustration at a college in Bandung.",
       "rightLabel": "Negative & Question (does + base verb)",
-      "rightExample": "Dimas doesn't teach on Mondays. Where does he work on Mondays?",
+      "rightExample": "Ethan doesn't teach on Mondays. Where does he work on Mondays?",
       "noteId": "The ending -s/-es only attaches to positive verbs with he/she/it; when does or doesn't is present, the main verb must be without -s."
     },
     "pitfall": {
@@ -416,7 +416,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Speech act verbs like **I apologise** use the present simple, not the continuous."
       },
       {
-        "s": "Fajar ___ to Surabaya twice a month to inspect the warehouse.",
+        "s": "Ryan ___ to Surabaya twice a month to inspect the warehouse.",
         "a": "flies",
         "o": [
           "flys",
@@ -486,7 +486,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The subject **many international tourists** is plural and is followed by the base verb **visit**, so it starts with **Do**."
       },
       {
-        "s": "Tono ___ a motorbike, so he walks to the MRT station every morning.",
+        "s": "Oliver ___ a motorbike, so he walks to the MRT station every morning.",
         "a": "doesn't have",
         "o": [
           "don't have",
@@ -544,10 +544,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "t": "What time do you usually wake up?"
       },
       {
-        "sit": "Explain why Bima never orders espresso at cafés. (Bima / not / like / bitter coffee.)",
-        "t": "Bima doesn't like bitter coffee.",
+        "sit": "Explain why Liam never orders espresso at cafés. (Liam / not / like / bitter coffee.)",
+        "t": "Liam doesn't like bitter coffee.",
         "v": [
-          "Bima does not like bitter coffee."
+          "Liam does not like bitter coffee."
         ]
       },
       {
@@ -598,8 +598,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Temporary vs. permanent situations",
         "ruleId": "Use the **continuous** when a situation is only temporary for a limited time, and the **simple** when a condition is long-lasting.",
         "examples": [
-          "Putri is living with her aunt in Tebet until she finds a studio flat.",
-          "Putri's parents live in a quiet town near Malang.",
+          "Hannah is living with her aunt in Tebet until she finds a studio flat.",
+          "Hannah's parents live in a quiet town near Malang.",
           "I normally take the MRT, but I'm driving today because I have heavy samples to carry."
         ]
       },
@@ -610,7 +610,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "Reza always stretches for ten minutes before he goes jogging.",
           "I'm always forgetting my office access card! This is the third time this month.",
-          "Tono is always interrupting people during brainstorming sessions."
+          "Oliver is always interrupting people during brainstorming sessions."
         ]
       }
     ],
@@ -680,7 +680,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "An unintentional habit that happens too often is expressed with **is always leaving**."
       },
       {
-        "s": "Sinta ___ a glass of warm water every morning as soon as she wakes up.",
+        "s": "Chloe ___ a glass of warm water every morning as soon as she wakes up.",
         "a": "always drinks",
         "o": [
           "is always drinking",
@@ -771,13 +771,13 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
       },
       {
         "s": "Why ___ about everyone else's mistakes instead of fixing his own work?",
-        "a": "is Dimas always complaining",
+        "a": "is Ethan always complaining",
         "o": [
-          "does Dimas always complain",
-          "Dimas is always complaining",
-          "is Dimas complaining always"
+          "does Ethan always complain",
+          "Ethan is always complaining",
+          "is Ethan complaining always"
         ],
-        "c": "You are annoyed because Dimas complains far too often.",
+        "c": "You are annoyed because Ethan complains far too often.",
         "e": "Complaining about an overly frequent behavior uses the pattern **is + subject + always + -ing**."
       }
     ],
@@ -798,8 +798,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "A natural law that always applies uses the present simple **freezes**."
       },
       {
-        "w": "Nadia usually cycles to campus, but she's taking the bus this week.",
-        "r": "Nadia usually cycles to campus, but she's taking the bus this week.",
+        "w": "Emma usually cycles to campus, but she's taking the bus this week.",
+        "r": "Emma usually cycles to campus, but she's taking the bus this week.",
         "e": "Correct: **cycles** for a regular routine and **she's taking** for a temporary situation this week."
       },
       {
@@ -833,7 +833,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Compare Fajar's usual transport with today's choice. (he / usually / walk, / but / today / he / take / a taxi.)",
+        "sit": "Compare Ryan's usual transport with today's choice. (he / usually / walk, / but / today / he / take / a taxi.)",
         "t": "He usually walks, but today he's taking a taxi.",
         "v": [
           "He usually walks, but today he is taking a taxi."
@@ -858,8 +858,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "State Bima's regular Friday habit. (Bima / always / visit / his grandmother / on Fridays.)",
-        "t": "Bima always visits his grandmother on Fridays."
+        "sit": "State Liam's regular Friday habit. (Liam / always / visit / his grandmother / on Fridays.)",
+        "t": "Liam always visits his grandmother on Fridays."
       },
       {
         "sit": "You check the pot in the kitchen and see gentle bubbles rising right now. (the soup / still / simmer / on the stove.)",
@@ -885,7 +885,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "I'm thirsty right now. I need a tall glass of cold water.",
           "Do you recognise that actor standing near the ticket booth?",
-          "This blue helmet belongs to Reza, not Dimas."
+          "This blue helmet belongs to Reza, not Ethan."
         ]
       },
       {
@@ -894,7 +894,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Use **I think** when it means *having an opinion/being sure*, and **I'm thinking** when it means *considering/pondering something right now*. Verbs of the senses (**see, hear, smell, taste**) and **have** (= *to possess*) use the simple form, while **seeing** (= *meeting*) and **having lunch / a good time** use the continuous.",
         "examples": [
           "I think this batik pattern suits you really well.",
-          "Nadia is thinking about opening a small florist shop next year.",
+          "Emma is thinking about opening a small florist shop next year.",
           "This Soto broth tastes rich and savoury—what spices did you put in it?"
         ]
       },
@@ -933,7 +933,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Understand** is a *state verb* that does not take the **-ing** form, even when it happens while speaking."
       },
       {
-        "s": "Sinta looks very serious right now. What ___ about?",
+        "s": "Chloe looks very serious right now. What ___ about?",
         "a": "is she thinking",
         "o": [
           "does she think",
@@ -973,7 +973,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "To state the odor emitted by an object, use the present simple **smells**."
       },
       {
-        "s": "Bima is usually calm and helpful. I have no idea why he ___ so stubborn this afternoon.",
+        "s": "Liam is usually calm and helpful. I have no idea why he ___ so stubborn this afternoon.",
         "a": "is being",
         "o": [
           "is",
@@ -1172,7 +1172,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "Heavy rain flooded two main roads near Kemang yesterday afternoon.",
           "Lukas studied urban planning in Yogyakarta from 2017 to 2021.",
-          "Nadia caught the first morning train to Cirebon and arrived before nine."
+          "Emma caught the first morning train to Cirebon and arrived before nine."
         ]
       },
       {
@@ -1182,7 +1182,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "Did you unplug the iron before we left the house?",
           "We visited the batik gallery, but we didn't buy anything expensive.",
-          "Bima didn't do any exercise last week because he sprained his ankle."
+          "Liam didn't do any exercise last week because he sprained his ankle."
         ]
       },
       {
@@ -1210,7 +1210,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Sinta ___ off the stairs yesterday morning and bruised her knee.",
+        "s": "Chloe ___ off the stairs yesterday morning and bruised her knee.",
         "a": "fell",
         "o": [
           "falled",
@@ -1312,7 +1312,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "For the subject **you** with a place reference in the past, use **weren't you**."
       },
       {
-        "s": "Arif ___ to bring his swimming goggles, so he borrowed an extra pair from Dimas.",
+        "s": "Arif ___ to bring his swimming goggles, so he borrowed an extra pair from Ethan.",
         "a": "forgot",
         "o": [
           "forgetted",
@@ -1365,8 +1365,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "I didn't saw Tono at the badminton court last night.",
-        "r": "I didn't see Tono at the badminton court last night.",
+        "w": "I didn't saw Oliver at the badminton court last night.",
+        "r": "I didn't see Oliver at the badminton court last night.",
         "e": "After **didn't**, the verb must return to the base form **see**."
       },
       {
@@ -1400,8 +1400,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The negative of *was* is **wasn't**, never *didn't was*."
       },
       {
-        "w": "Putri put her passport in the safe as soon as she checked into the hotel.",
-        "r": "Putri put her passport in the safe as soon as she checked into the hotel.",
+        "w": "Hannah put her passport in the safe as soon as she checked into the hotel.",
+        "r": "Hannah put her passport in the safe as soon as she checked into the hotel.",
         "e": "Correct: the past form of **put** remains **put**."
       }
     ],
@@ -1418,16 +1418,16 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say that Lukas threw the ball and Bima caught it easily. (Lukas / throw / the ball / to Bima.)",
-        "t": "Lukas threw the ball to Bima."
+        "sit": "Say that Lukas threw the ball and Liam caught it easily. (Lukas / throw / the ball / to Liam.)",
+        "t": "Lukas threw the ball to Liam."
       },
       {
         "sit": "Ask whether the traffic on Sudirman Street was bad yesterday evening. (the traffic / be / bad / yesterday evening?)",
         "t": "Was the traffic bad yesterday evening?"
       },
       {
-        "sit": "Tell a colleague what Nadia did two days ago—she sent the signed contract. (Nadia / send / the signed contract / two days ago.)",
-        "t": "Nadia sent the signed contract two days ago."
+        "sit": "Tell a colleague what Emma did two days ago—she sent the signed contract. (Emma / send / the signed contract / two days ago.)",
+        "t": "Emma sent the signed contract two days ago."
       },
       {
         "sit": "Ask Arman how he spent his Sunday afternoon. (what / you / do / on Sunday afternoon?)",
@@ -1467,7 +1467,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "I was slicing red chillies when the knife slipped.",
           "Did anyone knock on the door while I was watering the plants in the backyard?",
-          "Bima saw an old school friend while he was queueing at the bank."
+          "Liam saw an old school friend while he was queueing at the bank."
         ]
       },
       {
@@ -1483,9 +1483,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "I was doing (already in progress at that time)",
-      "leftExample": "When the power went out, Sinta was saving her design file.",
+      "leftExample": "When the power went out, Chloe was saving her design file.",
       "rightLabel": "I did (happened afterwards / completed)",
-      "rightExample": "When the power went out, Sinta switched on her phone torch.",
+      "rightExample": "When the power went out, Chloe switched on her phone torch.",
       "noteId": "Was saving means the saving process was happening when the power went out; switched on happened right after the power went out as a subsequent action."
     },
     "pitfall": {
@@ -1546,7 +1546,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The plural subject **The children** who were in the middle of an activity in the past uses **were reading**."
       },
       {
-        "s": "Nadia didn't hear the doorbell because she ___ her hair in the bathroom.",
+        "s": "Emma didn't hear the doorbell because she ___ her hair in the bathroom.",
         "a": "was drying",
         "o": [
           "dried",
@@ -1576,7 +1576,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The speed happening right at the moment the camera took a picture is asked with **were you going**."
       },
       {
-        "s": "I waved at Tono across the street, but he ___ in my direction.",
+        "s": "I waved at Oliver across the street, but he ___ in my direction.",
         "a": "wasn't looking",
         "o": [
           "didn't look",
@@ -1607,7 +1607,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Finding an item is a short event in the middle of unpacking luggage (**found**)."
       },
       {
-        "s": "When Dimas got home last night, he took off his shoes and ___ a glass of cold water.",
+        "s": "When Ethan got home last night, he took off his shoes and ___ a glass of cold water.",
         "a": "poured",
         "o": [
           "was pouring",
@@ -1628,7 +1628,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "To describe what someone was wearing at the moment of meeting, use **was wearing**."
       },
       {
-        "s": "Even as a teenager, Putri ___ to run her own architecture studio.",
+        "s": "Even as a teenager, Hannah ___ to run her own architecture studio.",
         "a": "wanted",
         "o": [
           "was wanting",
@@ -1716,7 +1716,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "t": "When Clara saw the spider, she screamed."
       },
       {
-        "sit": "Say how you met Bima—you both waited at the clinic. (we / meet / while / we / wait / at the clinic.)",
+        "sit": "Say how you met Liam—you both waited at the clinic. (we / meet / while / we / wait / at the clinic.)",
         "t": "We met while we were waiting at the clinic."
       },
       {
@@ -1747,8 +1747,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Has gone to vs has been to",
         "ruleId": "**Has gone to** means someone has gone to a place and is **still there** (or on their way). **Has been to** means someone has visited a place and has **now returned**.",
         "examples": [
-          "Bu Rina isn't in the office today. She's gone to Palembang for an audit.",
-          "Bu Rina is back at her desk today. She's just been to Palembang for an audit.",
+          "Bu Sofia isn't in the office today. She's gone to Palembang for an audit.",
+          "Bu Sofia is back at her desk today. She's just been to Palembang for an audit.",
           "Look at all these fresh strawberries! Have you been to Ciwidey?"
         ]
       },
@@ -1758,7 +1758,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Place **just** (*baru saja*) and **already** (*already, sooner than expected*) before V3. Place **yet** (*not yet / already?*) at the end of **negative** sentences and **questions**.",
         "examples": [
           "Thanks for offering, but I've just had a big bowl of meatballs.",
-          "You don't need to remind Bima—he's already sent the invoice.",
+          "You don't need to remind Liam—he's already sent the invoice.",
           "Has the courier picked up the parcel yet? No, he hasn't arrived yet."
         ]
       }
@@ -1771,9 +1771,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
       "noteId": "Check the person's current location: if they are still at the destination, use gone to; if they have returned from there, use been to."
     },
     "pitfall": {
-      "wrong": "Where is Nadia? She has been to the pharmacy—she'll be back in ten minutes.",
-      "right": "Where is Nadia? She has gone to the pharmacy—she'll be back in ten minutes.",
-      "whyId": "Since Nadia hasn't returned yet (she's still at the pharmacy and won't be back for another 10 minutes), we must use **has gone to**, not *has been to*."
+      "wrong": "Where is Emma? She has been to the pharmacy—she'll be back in ten minutes.",
+      "right": "Where is Emma? She has gone to the pharmacy—she'll be back in ten minutes.",
+      "whyId": "Since Emma hasn't returned yet (she's still at the pharmacy and won't be back for another 10 minutes), we must use **has gone to**, not *has been to*."
     },
     "gaps": [
       {
@@ -1787,14 +1787,14 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The effect still applies now (cannot log into the app), and the V3 of *forget* is **forgotten**."
       },
       {
-        "s": "A: Is Dimas still in Yogyakarta? B: No, he's back in Jakarta now. He ___ to Yogyakarta for a conference.",
+        "s": "A: Is Ethan still in Yogyakarta? B: No, he's back in Jakarta now. He ___ to Yogyakarta for a conference.",
         "a": "has been",
         "o": [
           "has gone",
           "is going",
           "goes"
         ],
-        "e": "Since Dimas is now back in Jakarta, use **has been** (not *has gone*)."
+        "e": "Since Ethan is now back in Jakarta, use **has been** (not *has gone*)."
       },
       {
         "s": "Don't step into the hallway! The cleaner ___ mopped the tiles, so they're still wet.",
@@ -1838,7 +1838,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Already** shows something finished sooner than expected, placed between **have** and **finished**."
       },
       {
-        "s": "Putri bought a new novel last week, but she ___ started reading it yet.",
+        "s": "Hannah bought a new novel last week, but she ___ started reading it yet.",
         "a": "hasn't",
         "o": [
           "haven't",
@@ -1909,7 +1909,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The umbrella is not in its place now; the singular subject **someone** uses **has someone put**."
       },
       {
-        "s": "Tono's motorbike looks spotless! ___ it?",
+        "s": "Oliver's motorbike looks spotless! ___ it?",
         "a": "Has he washed",
         "o": [
           "Does he wash",
@@ -1919,7 +1919,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The result is visible now (the motorcycle is shiny), so ask with **Has he washed**."
       },
       {
-        "s": "Sinta ___ replied to the job offer yet because she wants to discuss it with her family tonight.",
+        "s": "Chloe ___ replied to the job offer yet because she wants to discuss it with her family tonight.",
         "a": "hasn't",
         "o": [
           "already",
@@ -1936,9 +1936,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "After **have**, you must use V3 (**eaten**), not V2 (*ate*)."
       },
       {
-        "w": "Fajar isn't in his room. He's gone to the convenience store across the street.",
-        "r": "Fajar isn't in his room. He's gone to the convenience store across the street.",
-        "e": "Correct: **He's gone to** (= *He has gone to*) is correct because Fajar has not returned to his room yet."
+        "w": "Ryan isn't in his room. He's gone to the convenience store across the street.",
+        "r": "Ryan isn't in his room. He's gone to the convenience store across the street.",
+        "e": "Correct: **He's gone to** (= *He has gone to*) is correct because Ryan has not returned to his room yet."
       },
       {
         "w": "We haven't decided where to spend Eid holiday already.",
@@ -1980,10 +1980,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Explain why Bima is not at home—he went to the barbershop and is still there. (Bima / go / to the barbershop.)",
-        "t": "Bima has gone to the barbershop.",
+        "sit": "Explain why Liam is not at home—he went to the barbershop and is still there. (Liam / go / to the barbershop.)",
+        "t": "Liam has gone to the barbershop.",
         "v": [
-          "Bima's gone to the barbershop."
+          "Liam's gone to the barbershop."
         ]
       },
       {
@@ -2053,7 +2053,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "It's the first time something has happened",
         "ruleId": "After the expression **It's the first time / This is the second time ...**, the following clause **must** use the present perfect (**have/has + V3**), not the present simple or continuous.",
         "examples": [
-          "Putri is excited because it's the first time she has spoken at an international forum.",
+          "Hannah is excited because it's the first time she has spoken at an international forum.",
           "This is the second time our printer has jammed this morning!",
           "Is this the first time you've tried Pempek directly in Palembang?"
         ]
@@ -2083,7 +2083,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Asking about the life experience of visiting a place uses **Have you ever been (to)**."
       },
       {
-        "s": "Dimas is a bit anxious right now because it's the first time he ___ a manual car in heavy traffic.",
+        "s": "Ethan is a bit anxious right now because it's the first time he ___ a manual car in heavy traffic.",
         "a": "has driven",
         "o": [
           "drives",
@@ -2153,7 +2153,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The word **recently** connects the recent past to the present (**Have you done**)."
       },
       {
-        "s": "Sinta ___ two cups of ginger tea this evening, and her throat feels much better now.",
+        "s": "Chloe ___ two cups of ginger tea this evening, and her throat feels much better now.",
         "a": "has drunk",
         "o": [
           "drinks",
@@ -2272,17 +2272,17 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "t": "Have you ever slept on an overnight train?"
       },
       {
-        "sit": "Bima is cooking Soto for the very first time today. Express this using \"It's the first time\". (it's / the first time / Bima / cook / Soto.)",
-        "t": "It's the first time Bima has cooked Soto.",
+        "sit": "Liam is cooking Soto for the very first time today. Express this using \"It's the first time\". (it's / the first time / Liam / cook / Soto.)",
+        "t": "It's the first time Liam has cooked Soto.",
         "v": [
-          "It is the first time Bima has cooked Soto."
+          "It is the first time Liam has cooked Soto."
         ]
       },
       {
-        "sit": "Say that Nadia has zero experience skiing in her life. (Nadia / never / try / skiing.)",
-        "t": "Nadia has never tried skiing.",
+        "sit": "Say that Emma has zero experience skiing in her life. (Emma / never / try / skiing.)",
+        "t": "Emma has never tried skiing.",
         "v": [
-          "Nadia's never tried skiing."
+          "Emma's never tried skiing."
         ]
       },
       {
@@ -2300,10 +2300,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say you haven't seen Tono at all during today's workday. (I / not / see / Tono / today.)",
-        "t": "I haven't seen Tono today.",
+        "sit": "Say you haven't seen Oliver at all during today's workday. (I / not / see / Oliver / today.)",
+        "t": "I haven't seen Oliver today.",
         "v": [
-          "I have not seen Tono today."
+          "I have not seen Oliver today."
         ]
       },
       {
@@ -2329,7 +2329,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Use **have/has been + -ing** when an activity has just stopped, but the effect or evidence is clearly visible now (such as being out of breath, soaking wet, or having dirty hands).",
         "examples": [
           "Your shirt is soaked with sweat! Have you been playing futsal?",
-          "Nadia's eyes are tired because she's been proofreading contracts all afternoon.",
+          "Emma's eyes are tired because she's been proofreading contracts all afternoon.",
           "The garden soil is dark and damp—it has been raining."
         ]
       },
@@ -2340,7 +2340,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "examples": [
           "It began drizzling at dawn, and it's still drizzling—it has been drizzling for five hours.",
           "How long have you been waiting for the shuttle bus?",
-          "Bima has been working on that architectural model since Monday."
+          "Liam has been working on that architectural model since Monday."
         ]
       },
       {
@@ -2348,8 +2348,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Repeated activities over a period of time up to the present",
         "ruleId": "The present perfect continuous is also used for routine activities done repeatedly from the past until now.",
         "examples": [
-          "Sinta plays the cello beautifully. She's been taking lessons since she was seven.",
-          "We've been buying fresh tofu from Pak Tono's cart for over ten years.",
+          "Chloe plays the cello beautifully. She's been taking lessons since she was seven.",
+          "We've been buying fresh tofu from Pak Oliver's cart for over ten years.",
           "Hendra has been going to the same physiotherapist every Friday since March."
         ]
       }
@@ -2428,7 +2428,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "A repeated habit for 15 years up to the present is expressed with **have been going**."
       },
       {
-        "s": "Putri's cheeks are red and she's out of breath. She ___ up the stairs.",
+        "s": "Hannah's cheeks are red and she's out of breath. She ___ up the stairs.",
         "a": "has been running",
         "o": [
           "is running",
@@ -2480,7 +2480,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The word **lately** (*recently* up to now) pairs with **haven't been sleeping**."
       },
       {
-        "s": "Fajar is an experienced barista. He ___ specialty coffee since 2019.",
+        "s": "Ryan is an experienced barista. He ___ specialty coffee since 2019.",
         "a": "has been brewing",
         "o": [
           "is brewing",
@@ -2542,8 +2542,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Correct: **has been raining** + **since** shows the rain started at two and is still falling."
       },
       {
-        "w": "Dimas has been play badminton every Tuesday since last year.",
-        "r": "Dimas has been playing badminton every Tuesday since last year.",
+        "w": "Ethan has been play badminton every Tuesday since last year.",
+        "r": "Ethan has been playing badminton every Tuesday since last year.",
         "e": "After **has been**, the verb must end in **-ing** (**playing**)."
       },
       {
@@ -2564,10 +2564,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Tono began studying at 1 p.m. It is 4 p.m. now and he is still at his desk. (Tono / study / for three hours.)",
-        "t": "Tono has been studying for three hours.",
+        "sit": "Oliver began studying at 1 p.m. It is 4 p.m. now and he is still at his desk. (Oliver / study / for three hours.)",
+        "t": "Oliver has been studying for three hours.",
         "v": [
-          "Tono's been studying for three hours."
+          "Oliver's been studying for three hours."
         ]
       },
       {
@@ -2621,8 +2621,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Focus on process vs focus on completed result",
         "ruleId": "**Have/has been + -ing** highlights an activity that is ongoing or was recently done (possibly not finished yet). **Have/has + V3** emphasizes that a task **is done** and the result is ready now.",
         "examples": [
-          "Bima's hands are dusty because he's been reorganising the storeroom.",
-          "Bima has reorganised the storeroom—look how tidy all the shelves are now!",
+          "Liam's hands are dusty because he's been reorganising the storeroom.",
+          "Liam has reorganised the storeroom—look how tidy all the shelves are now!",
           "I've been sewing the curtains, so they aren't ready to hang yet."
         ]
       },
@@ -2649,9 +2649,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "I have been doing (process / duration)",
-      "leftExample": "Nadia has been writing thank-you cards all afternoon.",
+      "leftExample": "Emma has been writing thank-you cards all afternoon.",
       "rightLabel": "I have done (completed / quantity)",
-      "rightExample": "Nadia has written thirty thank-you cards so far.",
+      "rightExample": "Emma has written thirty thank-you cards so far.",
       "noteId": "Use have been writing when focusing on the activity all afternoon, but you must switch to has written as soon as you mention the quantity of results (thirty thank-you cards) or a completed outcome."
     },
     "pitfall": {
@@ -2661,7 +2661,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Sinta ___ five chapters of her master's thesis so far this semester.",
+        "s": "Chloe ___ five chapters of her master's thesis so far this semester.",
         "a": "has written",
         "o": [
           "has been writing",
@@ -2722,7 +2722,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Have** in the sense of *possession* is a *state verb*, so use **has had**."
       },
       {
-        "s": "Putri is still in the kitchen wearing her apron. She ___ pineapple tarts all morning.",
+        "s": "Hannah is still in the kitchen wearing her apron. She ___ pineapple tarts all morning.",
         "a": "has been baking",
         "o": [
           "is baking",
@@ -2733,7 +2733,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The baking process all morning up to now uses **has been baking**."
       },
       {
-        "s": "Look at those four full jars on the table—Putri ___ a hundred pineapple tarts today!",
+        "s": "Look at those four full jars on the table—Hannah ___ a hundred pineapple tarts today!",
         "a": "has baked",
         "o": [
           "has been baking",
@@ -2826,8 +2826,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Correct: **has been painting** fits because the painting process is not yet finished."
       },
       {
-        "w": "How long have you been knowing Dimas and his brother?",
-        "r": "How long have you known Dimas and his brother?",
+        "w": "How long have you been knowing Ethan and his brother?",
+        "r": "How long have you known Ethan and his brother?",
         "e": "The verb **know** is a *state verb* and never takes the **-ing** form."
       },
       {
@@ -2851,8 +2851,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Have** (*possession*) is a *state verb*; use **has had**, not *has been having*."
       },
       {
-        "w": "Tono has washed the car—it looks brand new again!",
-        "r": "Tono has washed the car—it looks brand new again!",
+        "w": "Oliver has washed the car—it looks brand new again!",
+        "r": "Oliver has washed the car—it looks brand new again!",
         "e": "Correct: the focus is on the final completed result of the task (**has washed**)."
       }
     ],
@@ -2884,8 +2884,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "t": "How many times have you watched that show?"
       },
       {
-        "sit": "State that Bima bought his laptop three years ago and still owns it. (Bima / have / his laptop / for three years.)",
-        "t": "Bima has had his laptop for three years."
+        "sit": "State that Liam bought his laptop three years ago and still owns it. (Liam / have / his laptop / for three years.)",
+        "t": "Liam has had his laptop for three years."
       },
       {
         "sit": "Say how much distance the hikers have covered up to now—twelve kilometres. (they / walk / twelve kilometres / so far.)",
@@ -2895,10 +2895,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Explain why Nadia is tired—she has been in the pool swimming for an hour. (Nadia / swim / for an hour.)",
-        "t": "Nadia has been swimming for an hour.",
+        "sit": "Explain why Emma is tired—she has been in the pool swimming for an hour. (Emma / swim / for an hour.)",
+        "t": "Emma has been swimming for an hour.",
         "v": [
-          "Nadia's been swimming for an hour."
+          "Emma's been swimming for an hour."
         ]
       }
     ]
@@ -2913,7 +2913,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "ruleId": "Current conditions use the present (*They are married*), but as soon as we ask or mention the duration up to now (**how long / for / since**), the tense changes to the **present perfect** (**How long have they been married?**).",
         "examples": [
           "Are you waiting for Pak Hendra? How long have you been waiting?",
-          "Rina and Dimas have been married for ten years.",
+          "Sofia and Ethan have been married for ten years.",
           "Lukas is in Bali right now. He has been there since Thursday."
         ]
       },
@@ -2940,10 +2940,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Present point (Now)",
-      "leftExample": "Is Sinta in hospital? Do you know her doctor?",
+      "leftExample": "Is Chloe in hospital? Do you know her doctor?",
       "rightLabel": "Duration up to the present (Present Perfect)",
-      "rightExample": "How long has Sinta been in hospital? How long have you known her doctor?",
-      "noteId": "Do not say \"How long is Sinta in hospital?\" or \"How long do you know...?\"—for duration up to this exact second, you must use the Present Perfect."
+      "rightExample": "How long has Chloe been in hospital? How long have you known her doctor?",
+      "noteId": "Do not say \"How long is Chloe in hospital?\" or \"How long do you know...?\"—for duration up to this exact second, you must use the Present Perfect."
     },
     "pitfall": {
       "wrong": "How long do you live in South Jakarta?",
@@ -2962,7 +2962,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "They are still engaged now; the duration up to the present is asked with **have they been**."
       },
       {
-        "s": "Bima is a good friend of mine. I ___ him since we were in primary school.",
+        "s": "Liam is a good friend of mine. I ___ him since we were in primary school.",
         "a": "have known",
         "o": [
           "know",
@@ -3023,7 +3023,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The negative sentence \"haven't seen since...\" uses the present perfect **haven't seen**."
       },
       {
-        "s": "Putri speaks German quite well now. How long ___ it?",
+        "s": "Hannah speaks German quite well now. How long ___ it?",
         "a": "has she been learning",
         "o": [
           "is she learning",
@@ -3044,7 +3044,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Since it only asks about the fact of ownership at the present moment (**now**, without duration), use the present simple **do you have**."
       },
       {
-        "s": "Tono ___ a terrible toothache since yesterday evening, so he's going to the dentist at noon.",
+        "s": "Oliver ___ a terrible toothache since yesterday evening, so he's going to the dentist at noon.",
         "a": "has had",
         "o": [
           "has",
@@ -3055,14 +3055,14 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
       },
       {
         "s": "How long ___ as a flight attendant for Garuda Indonesia?",
-        "a": "has Nadia worked",
+        "a": "has Emma worked",
         "o": [
-          "does Nadia work",
-          "is Nadia working",
-          "did Nadia worked"
+          "does Emma work",
+          "is Emma working",
+          "did Emma worked"
         ],
         "c": "She is still a flight attendant there today.",
-        "e": "For a profession still being practiced now, use **has Nadia worked** (or *has Nadia been working*)."
+        "e": "For a profession still being practiced now, use **has Emma worked** (or *has Emma been working*)."
       },
       {
         "s": "We ___ to the cinema for ages—let's watch something this Saturday!",
@@ -3086,14 +3086,14 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
       },
       {
         "s": "A: ___ in Medan right now? B: Yes, he moved there six months ago.",
-        "a": "Does Fajar live",
+        "a": "Does Ryan live",
         "o": [
-          "Has Fajar lived",
-          "Is Fajar live",
-          "Have Fajar lived"
+          "Has Ryan lived",
+          "Is Ryan live",
+          "Have Ryan lived"
         ],
-        "c": "Speaker A is only asking where Fajar lives at present, without asking \"how long\".",
-        "e": "Questions about a current residence (**right now**, without *how long/for/since*) use the present simple **Does Fajar live**."
+        "c": "Speaker A is only asking where Ryan lives at present, without asking \"how long\".",
+        "e": "Questions about a current residence (**right now**, without *how long/for/since*) use the present simple **Does Ryan live**."
       },
       {
         "s": "My parents ___ each other for more than thirty-five years.",
@@ -3143,8 +3143,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "To ask how long you have had those glasses, use **How long have you had**."
       },
       {
-        "w": "Is Bima still at the gym? He has been there since five o'clock.",
-        "r": "Is Bima still at the gym? He has been there since five o'clock.",
+        "w": "Is Liam still at the gym? He has been there since five o'clock.",
+        "r": "Is Liam still at the gym? He has been there since five o'clock.",
         "e": "Correct: **Is** is for the present moment and **has been** is for the duration from five o'clock until now."
       }
     ],
@@ -3161,7 +3161,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Dimas owns a blue Vespa. Ask him how long he has owned it. (how long / you / have / your Vespa?)",
+        "sit": "Ethan owns a blue Vespa. Ask him how long he has owned it. (how long / you / have / your Vespa?)",
         "t": "How long have you had your Vespa?"
       },
       {
@@ -3172,10 +3172,10 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Nadia is at the library right now; she arrived at 10 a.m. (Nadia / be / at the library / since 10 a.m.)",
-        "t": "Nadia has been at the library since 10 a.m.",
+        "sit": "Emma is at the library right now; she arrived at 10 a.m. (Emma / be / at the library / since 10 a.m.)",
+        "t": "Emma has been at the library since 10 a.m.",
         "v": [
-          "Nadia's been at the library since 10 a.m."
+          "Emma's been at the library since 10 a.m."
         ]
       },
       {
@@ -3190,8 +3190,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Sinta is studying Arabic. Ask how long she has been doing this. (how long / Sinta / study / Arabic?)",
-        "t": "How long has Sinta been studying Arabic?"
+        "sit": "Chloe is studying Arabic. Ask how long she has been doing this. (how long / Chloe / study / Arabic?)",
+        "t": "How long has Chloe been studying Arabic?"
       }
     ]
   },
@@ -3214,9 +3214,9 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "Ago always uses the Past Simple",
         "ruleId": "**Ago** means *a certain amount of time in the past* counted backward from now, so it refers to a completed point in the past and **must** use the **past simple**.",
         "examples": [
-          "Putri started her new job in Kemang three weeks ago.",
+          "Hannah started her new job in Kemang three weeks ago.",
           "When did the meeting end? About ten minutes ago.",
-          "Putri started three weeks ago, so she has worked here for three weeks."
+          "Hannah started three weeks ago, so she has worked here for three weeks."
         ]
       },
       {
@@ -3224,8 +3224,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "headingId": "When ... ? vs How long ... ? & It's ... since ...",
         "ruleId": "Use **When + did ... ?** for a point in the past, and **How long + have/has ... ?** for a duration up to the present. In the pattern **It's (= It is / It has been) a long time since ...**, the clause after *since* uses the **past simple**.",
         "examples": [
-          "When did Bima move to Makassar? He moved there in 2022.",
-          "How long has Bima lived in Makassar? Since 2022.",
+          "When did Liam move to Makassar? He moved there in 2022.",
+          "How long has Liam lived in Makassar? Since 2022.",
           "It's been two years since we last climbed Mount Papandayan."
         ]
       }
@@ -3254,7 +3254,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Forty-five minutes** expresses a duration of time, so it is preceded by **for**."
       },
       {
-        "s": "Sinta hasn't eaten any fried snacks ___ the beginning of the month.",
+        "s": "Chloe hasn't eaten any fried snacks ___ the beginning of the month.",
         "a": "since",
         "o": [
           "for",
@@ -3306,7 +3306,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "Asking about the duration of ownership up to the present with the V3 **owned** uses **How long has**."
       },
       {
-        "s": "Nadia has been a close friend of ours ___ we volunteered together in Lombok.",
+        "s": "Emma has been a close friend of ours ___ we volunteered together in Lombok.",
         "a": "since",
         "o": [
           "for",
@@ -3386,7 +3386,7 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "The past simple **arrived** is followed by the duration + **ago** (*two weeks ago*)."
       },
       {
-        "s": "Dimas hasn't checked his personal email ___ Monday morning.",
+        "s": "Ethan hasn't checked his personal email ___ Monday morning.",
         "a": "since",
         "o": [
           "for",
@@ -3403,8 +3403,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "**Twenty minutes** is a duration of time, so it must use **for**, not *since*."
       },
       {
-        "w": "It's been three years since Bima graduated from ITB.",
-        "r": "It's been three years since Bima graduated from ITB.",
+        "w": "It's been three years since Liam graduated from ITB.",
+        "r": "It's been three years since Liam graduated from ITB.",
         "e": "Correct: **It's been ... since** is followed by a past simple clause (**graduated**)."
       },
       {
@@ -3433,8 +3433,8 @@ export const GIU_DATA_001_012: GiuUnitContent[] = [
         "e": "A specific hour (**eight o'clock**) is a starting point, so it uses **since**."
       },
       {
-        "w": "How long has Tono worked at the harbour?",
-        "r": "How long has Tono worked at the harbour?",
+        "w": "How long has Oliver worked at the harbour?",
+        "r": "How long has Oliver worked at the harbour?",
         "e": "Correct: questions about duration up to the present use **How long + present perfect**."
       }
     ],

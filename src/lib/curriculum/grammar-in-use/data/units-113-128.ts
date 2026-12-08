@@ -22,7 +22,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "examples": [
           "In spite of the heavy traffic on the toll road, we reached the airport early.",
           "She finished the marathon despite having a painful blister on her heel.",
-          "Rina accepted the job offer despite the fact that the salary was slightly lower."
+          "Sofia accepted the job offer despite the fact that the salary was slightly lower."
         ]
       },
       {
@@ -59,7 +59,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "___ the train was twenty minutes late, Dimas still made it to his interview.",
+        "s": "___ the train was twenty minutes late, Ethan still made it to his interview.",
         "a": "Although",
         "o": [
           "Despite",
@@ -79,7 +79,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "*The light drizzle* is a noun phrase without a verb, so it must take **in spite of**."
       },
       {
-        "s": "Sinta kept smiling ___ feeling nervous before her presentation.",
+        "s": "Chloe kept smiling ___ feeling nervous before her presentation.",
         "a": "despite",
         "o": [
           "although",
@@ -109,7 +109,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Only **though** can be placed at the end of a sentence with the meaning \"however / though\"."
       },
       {
-        "s": "Budi didn't wear a coat ___ the temperature had dropped below ten degrees.",
+        "s": "Lucas didn't wear a coat ___ the temperature had dropped below ten degrees.",
         "a": "although",
         "o": [
           "in spite of",
@@ -199,7 +199,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "At the very end of a sentence to mean \"though / however\", use **though**."
       },
       {
-        "s": "Nadia stayed calm ___ what the angry customer said to her.",
+        "s": "Emma stayed calm ___ what the angry customer said to her.",
         "a": "in spite of",
         "o": [
           "although",
@@ -211,8 +211,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "In spite of he studied all weekend, Raka found the physics test tough.",
-        "r": "Although he studied all weekend, Raka found the physics test tough.",
+        "w": "In spite of he studied all weekend, Daniel found the physics test tough.",
+        "r": "Although he studied all weekend, Daniel found the physics test tough.",
         "e": "Because it is followed by a subject + verb (*he studied*), change *In spite of* to **Although**."
       },
       {
@@ -267,10 +267,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Bima was very tired, yet he finished his report. (in spite of / feel / tired, / Bima / finish / his report)",
-        "t": "In spite of feeling tired, Bima finished his report.",
+        "sit": "Liam was very tired, yet he finished his report. (in spite of / feel / tired, / Liam / finish / his report)",
+        "t": "In spite of feeling tired, Liam finished his report.",
         "v": [
-          "Bima finished his report in spite of feeling tired."
+          "Liam finished his report in spite of feeling tired."
         ]
       },
       {
@@ -292,10 +292,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Dina had a map, yet she still got lost in the old town. (although / Dina / have / a map, / she / get / lost)",
-        "t": "Although Dina had a map, she got lost.",
+        "sit": "Maya had a map, yet she still got lost in the old town. (although / Maya / have / a map, / she / get / lost)",
+        "t": "Although Maya had a map, she got lost.",
         "v": [
-          "Dina got lost although she had a map."
+          "Maya got lost although she had a map."
         ]
       },
       {
@@ -336,7 +336,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "headingId": "in case for past actions & should",
         "ruleId": "Use **in case + past tense** to explain why someone took a preventive action in the past. Sometimes **should** is used after **in case** when the possibility is lower or more formal.",
         "examples": [
-          "Rina screenshotted the boarding pass in case she lost signal at the gate.",
+          "Sofia screenshotted the boarding pass in case she lost signal at the gate.",
           "I left my phone on the bedside table in case the hospital called during the night.",
           "Here is a spare key in case you should lock yourself out."
         ]
@@ -388,7 +388,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "For future possibilities after **in case**, use the present simple (**doesn't speak**), not *will/won't*."
       },
       {
-        "c": "Raka is checking his tyres and brakes today before Friday's road trip.",
+        "c": "Daniel is checking his tyres and brakes today before Friday's road trip.",
         "s": "He's having the car serviced ___ there's a problem on the highway.",
         "a": "in case",
         "o": [
@@ -451,7 +451,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Knocking on the door should only be done *when/if* there is an emergency (**if**), not just in case."
       },
       {
-        "c": "Dina cooked an extra portion of fried rice before dinner.",
+        "c": "Maya cooked an extra portion of fried rice before dinner.",
         "s": "She made plenty of food ___ her cousins dropped by unexpectedly.",
         "a": "in case",
         "o": [
@@ -459,7 +459,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
           "unless",
           "when"
         ],
-        "e": "Dina cooks extra portions before her cousin arrives just in case (**in case**)."
+        "e": "Maya cooks extra portions before her cousin arrives just in case (**in case**)."
       },
       {
         "s": "Keep your receipt safe ___ you need to exchange the shoes for another size.",
@@ -492,7 +492,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "After *in case* for the future, use the present form **can't** (*cannot*)."
       },
       {
-        "s": "Bima set a reminder on his phone ___ he forgot to pay the internet bill.",
+        "s": "Liam set a reminder on his phone ___ he forgot to pay the internet bill.",
         "a": "in case",
         "o": [
           "if",
@@ -519,8 +519,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Insurance is bought *before* traveling as a precaution, so use **in case** (not *if*)."
       },
       {
-        "w": "Tono backed up all his photos in case his old laptop crashed.",
-        "r": "Tono backed up all his photos in case his old laptop crashed.",
+        "w": "Oliver backed up all his photos in case his old laptop crashed.",
+        "r": "Oliver backed up all his photos in case his old laptop crashed.",
         "e": "The sentence is correct: **in case + past simple** is appropriate for past preventive actions."
       },
       {
@@ -565,7 +565,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Remind Raka to keep the receipt because the charger might be faulty. (keep / the receipt / in case / it's / faulty)",
+        "sit": "Remind Daniel to keep the receipt because the charger might be faulty. (keep / the receipt / in case / it's / faulty)",
         "t": "Keep the receipt in case it's faulty.",
         "v": [
           "Keep the receipt in case it is faulty."
@@ -697,8 +697,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Use the present form **attend** after *providing* for present/future rules."
       },
       {
-        "c": "Dina really hopes her brother will attend her graduation.",
-        "s": "Dina will be really upset ___ her brother doesn't come to the ceremony.",
+        "c": "Maya really hopes her brother will attend her graduation.",
+        "s": "Maya will be really upset ___ her brother doesn't come to the ceremony.",
         "a": "if",
         "o": [
           "unless",
@@ -768,14 +768,14 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Free shipping applies *provided* the total order is above Rp100,000 (**providing**)."
       },
       {
-        "s": "Bima never wears his glasses ___ he's driving at night.",
+        "s": "Liam never wears his glasses ___ he's driving at night.",
         "a": "unless",
         "o": [
           "as long as",
           "provided that",
           "despite"
         ],
-        "e": "Bima never wears glasses *unless* he is driving at night (**unless**)."
+        "e": "Liam never wears glasses *unless* he is driving at night (**unless**)."
       }
     ],
     "fixes": [
@@ -800,9 +800,9 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "The sentence is correct: **Provided that** is followed by the present simple *leaves* for a future plan."
       },
       {
-        "w": "Raka will be surprised unless he passes the interview — he barely prepared!",
-        "r": "Raka will be surprised if he passes the interview — he barely prepared!",
-        "e": "Because Raka barely studied, he would actually be surprised **if** (*if*) he passes, not *unless*."
+        "w": "Daniel will be surprised unless he passes the interview — he barely prepared!",
+        "r": "Daniel will be surprised if he passes the interview — he barely prepared!",
+        "e": "Because Daniel barely studied, he would actually be surprised **if** (*if*) he passes, not *unless*."
       },
       {
         "w": "The museum is free to enter unless you want to see the special exhibition.",
@@ -822,7 +822,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Tell Raka he can borrow your car only if he buys petrol. (you / can / borrow / it / as long as / you / buy / petrol)",
+        "sit": "Tell Daniel he can borrow your car only if he buys petrol. (you / can / borrow / it / as long as / you / buy / petrol)",
         "t": "You can borrow it as long as you buy petrol."
       },
       {
@@ -897,7 +897,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "ruleId": "Use **(just) as** when a short event happens right in the middle of another event. However, for sequential events one after another or general periods of life, use **when** (not **as**).",
         "examples": [
           "The lights went out just as the referee blew the final whistle.",
-          "Raka slipped on the wet tiles as he was running to catch the lift.",
+          "Daniel slipped on the wet tiles as he was running to catch the lift.",
           "When we got back to the hotel, we ordered warm ginger tea."
         ]
       },
@@ -908,7 +908,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "examples": [
           "As tomorrow is a national holiday, most government offices will close early today.",
           "We decided to take a taxi as none of us knew the bus route.",
-          "Since Dina had already seen the film, she waited for us at the bookstore."
+          "Since Maya had already seen the film, she waited for us at the bookstore."
         ]
       }
     ],
@@ -1038,7 +1038,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "The second clause gives the reason why we could not rent bicycles (**as** = because)."
       },
       {
-        "s": "Tono burned his hand ___ he was taking the tray out of the oven.",
+        "s": "Oliver burned his hand ___ he was taking the tray out of the oven.",
         "a": "as",
         "o": [
           "during",
@@ -1081,8 +1081,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "The sentence is correct: **just as** emphasizes the rain starting right as we stepped outside."
       },
       {
-        "w": "As Bima got home last night, he made some noodles and went straight to bed.",
-        "r": "When Bima got home last night, he made some noodles and went straight to bed.",
+        "w": "As Liam got home last night, he made some noodles and went straight to bed.",
+        "r": "When Liam got home last night, he made some noodles and went straight to bed.",
         "e": "For a sequence of events (arrive home → cook noodles → sleep), use **When**."
       },
       {
@@ -1128,17 +1128,17 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "As the day went on, it got hotter."
       },
       {
-        "sit": "Dina spilled tea in the middle of carrying the tray. (Dina / spill / tea / as / she / carry / the tray)",
-        "t": "Dina spilled tea as she carried the tray.",
+        "sit": "Maya spilled tea in the middle of carrying the tray. (Maya / spill / tea / as / she / carry / the tray)",
+        "t": "Maya spilled tea as she carried the tray.",
         "v": [
-          "Dina spilled tea as she was carrying the tray."
+          "Maya spilled tea as she was carrying the tray."
         ]
       },
       {
-        "sit": "Because the bank was shut, Raka used the ATM. (as / the bank / be / shut, / Raka / use / the ATM)",
-        "t": "As the bank was shut, Raka used the ATM.",
+        "sit": "Because the bank was shut, Daniel used the ATM. (as / the bank / be / shut, / Daniel / use / the ATM)",
+        "t": "As the bank was shut, Daniel used the ATM.",
         "v": [
-          "Raka used the ATM as the bank was shut."
+          "Daniel used the ATM as the bank was shut."
         ]
       },
       {
@@ -1200,7 +1200,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
       "leftLabel": "like (similar to / comparison)",
       "leftExample": "Rudi speaks like a lawyer, though he studies fine art.",
       "rightLabel": "as (actual role / + S + V)",
-      "rightExample": "Sinta works as a corporate lawyer in Central Jakarta.",
+      "rightExample": "Chloe works as a corporate lawyer in Central Jakarta.",
       "noteId": "**Like a lawyer** means their style is only *like* a lawyer (even though they are not one). **As a lawyer** means that is truly their *actual profession*."
     },
     "pitfall": {
@@ -1310,7 +1310,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Before the **-ing** form (*looking*) for a comparison, use **like**."
       },
       {
-        "s": "Dina is widely regarded ___ one of the finest young architects in Bandung.",
+        "s": "Maya is widely regarded ___ one of the finest young architects in Bandung.",
         "a": "as",
         "o": [
           "like",
@@ -1377,8 +1377,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "His living room is not a real hotel lobby, but rather *like* a hotel lobby (**like**)."
       },
       {
-        "w": "As promised, Raka returned the borrowed books before Monday.",
-        "r": "As promised, Raka returned the borrowed books before Monday.",
+        "w": "As promised, Daniel returned the borrowed books before Monday.",
+        "r": "As promised, Daniel returned the borrowed books before Monday.",
         "e": "The sentence is already correct: **As promised** means \"as promised\"."
       },
       {
@@ -1387,22 +1387,22 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Before an *-ing* verb (*flying*) for similarity, use **like**, not *as*."
       },
       {
-        "w": "Nadia started her career as a radio newsreader in Surabaya.",
-        "r": "Nadia started her career as a radio newsreader in Surabaya.",
+        "w": "Emma started her career as a radio newsreader in Surabaya.",
+        "r": "Emma started her career as a radio newsreader in Surabaya.",
         "e": "The sentence is already correct: **as a radio newsreader** states the actual job."
       }
     ],
     "builds": [
       {
-        "sit": "Say that Dina's real profession is a dentist. (Dina / work / as / a dentist)",
-        "t": "Dina works as a dentist."
+        "sit": "Say that Maya's real profession is a dentist. (Maya / work / as / a dentist)",
+        "t": "Maya works as a dentist."
       },
       {
         "sit": "Compare the cold water in the pool to ice. (the water / feel / like / ice)",
         "t": "The water feels like ice."
       },
       {
-        "sit": "Tell Raka to leave the documents untouched in their current state. (leave / the documents / as / they / be)",
+        "sit": "Tell Daniel to leave the documents untouched in their current state. (leave / the documents / as / they / be)",
         "t": "Leave the documents as they are."
       },
       {
@@ -1410,8 +1410,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "We used a dictionary as a doorstop."
       },
       {
-        "sit": "Say that Bima sings in a way that resembles a professional. (Bima / sing / like / a professional)",
-        "t": "Bima sings like a professional."
+        "sit": "Say that Liam sings in a way that resembles a professional. (Liam / sing / like / a professional)",
+        "t": "Liam sings like a professional."
       },
       {
         "sit": "Just as happens every time, the bus arrived late. (as / usual, / the bus / arrive / late)",
@@ -1444,7 +1444,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "ruleId": "After sensory verbs like **look**, **sound**, **feel**, **smell**, or **taste**, use **as if / as though + subject + verb** to describe an impression. In casual spoken English, **like** is also frequently used.",
         "examples": [
           "That mango looks as if it's ripe enough to eat now.",
-          "Bima sounded on the phone as though he had just woken up.",
+          "Liam sounded on the phone as though he had just woken up.",
           "My legs feel like they're made of lead after climbing those stairs."
         ]
       },
@@ -1472,7 +1472,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "headingId": "Past tense after as if / as though for unreal situations",
         "ruleId": "When the situation after **as if / as though** is clearly **unreal** (contrary to current reality), use the **past simple** (or **were** for all subjects).",
         "examples": [
-          "Raka talks about Bali as if he lived there, though he only visited once.",
+          "Daniel talks about Bali as if he lived there, though he only visited once.",
           "She orders everyone around the office as though she owned the company.",
           "Don't treat me as if I were a five-year-old child!"
         ]
@@ -1480,10 +1480,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "as if + present (real possibility)",
-      "leftExample": "Look at Nadia's eyes — she looks as if she needs some sleep.",
+      "leftExample": "Look at Emma's eyes — she looks as if she needs some sleep.",
       "rightLabel": "as if + past (unreal / imaginary)",
       "rightExample": "Ardi spends money as if he were a billionaire, even though he's broke.",
-      "noteId": "Nadia truly looks like she lacks sleep (**needs**). Conversely, Ardi is clearly *not* a billionaire, so the imaginary past form (**were**) is used."
+      "noteId": "Emma truly looks like she lacks sleep (**needs**). Conversely, Ardi is clearly *not* a billionaire, so the imaginary past form (**were**) is used."
     },
     "pitfall": {
       "wrong": "He gives medical advice to everyone as if he is a qualified doctor, but he's an accountant.",
@@ -1502,15 +1502,15 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "**It looks as if + clause** expresses a conclusion drawn from the long queue in sight."
       },
       {
-        "c": "Tono has never even been inside a cockpit, yet he keeps lecturing the pilot.",
-        "s": "Tono talks about aviation as if he ___ how to fly a jet.",
+        "c": "Oliver has never even been inside a cockpit, yet he keeps lecturing the pilot.",
+        "s": "Oliver talks about aviation as if he ___ how to fly a jet.",
         "a": "knew",
         "o": [
           "knows",
           "will know",
           "has known"
         ],
-        "e": "The fact is Tono does not know how to fly a jet, so use the imaginary past simple **knew**."
+        "e": "The fact is Oliver does not know how to fly a jet, so use the imaginary past simple **knew**."
       },
       {
         "s": "Can you smell something burning? It smells as ___ someone left toast in the grill.",
@@ -1523,7 +1523,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "After the word **as**, the correct pair is **though** (*as though* = *as if*)."
       },
       {
-        "c": "Sinta is sneezing and holding a tissue.",
+        "c": "Chloe is sneezing and holding a tissue.",
         "s": "You sound as if you ___ catching a cold.",
         "a": "are",
         "o": [
@@ -1641,9 +1641,9 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Dina knows nothing about engines, yet she talks as if she is a mechanic.",
-        "r": "Dina knows nothing about engines, yet she talks as if she were a mechanic.",
-        "e": "Since Dina is clearly not a mechanic, use the unreal form **were** after *as if*."
+        "w": "Maya knows nothing about engines, yet she talks as if she is a mechanic.",
+        "r": "Maya knows nothing about engines, yet she talks as if she were a mechanic.",
+        "e": "Since Maya is clearly not a mechanic, use the unreal form **were** after *as if*."
       },
       {
         "w": "The soup tastes as though it needs a pinch more salt.",
@@ -1666,9 +1666,9 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Replace *despite* with **as if** to express the impression (\"it looks as if everyone has gone home\")."
       },
       {
-        "w": "Why does Raka always act as though the rules didn't apply to him?",
-        "r": "Why does Raka always act as though the rules didn't apply to him?",
-        "e": "The sentence is correct: the fact is the rule still applies to Raka, so **didn't apply** is correct."
+        "w": "Why does Daniel always act as though the rules didn't apply to him?",
+        "r": "Why does Daniel always act as though the rules didn't apply to him?",
+        "e": "The sentence is correct: the fact is the rule still applies to Daniel, so **didn't apply** is correct."
       },
       {
         "w": "You're shivering! You look as if freezing.",
@@ -1690,10 +1690,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Bima isn't rich, yet he spends money that way. (Bima / spend / money / as if / he / be / rich)",
-        "t": "Bima spends money as if he were rich.",
+        "sit": "Liam isn't rich, yet he spends money that way. (Liam / spend / money / as if / he / be / rich)",
+        "t": "Liam spends money as if he were rich.",
         "v": [
-          "Bima spends money as if he was rich."
+          "Liam spends money as if he was rich."
         ]
       },
       {
@@ -1834,14 +1834,14 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "For future events after **while**, use the present simple (**checks**), not *will check*."
       },
       {
-        "s": "Bima worked as a barista in Melbourne ___ two summers.",
+        "s": "Liam worked as a barista in Melbourne ___ two summers.",
         "a": "for",
         "o": [
           "during",
           "while",
           "in"
         ],
-        "e": "*Two summers* states the duration of time Bima worked there (**for**)."
+        "e": "*Two summers* states the duration of time Liam worked there (**for**)."
       },
       {
         "s": "___ we were having dinner on the rooftop, fireworks lit up the harbour.",
@@ -1894,14 +1894,14 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "There is a subject + verb (*the soufflé is baking*), so use **while**."
       },
       {
-        "s": "Tono was so exhausted that he slept ___ eleven hours straight.",
+        "s": "Oliver was so exhausted that he slept ___ eleven hours straight.",
         "a": "for",
         "o": [
           "during",
           "while",
           "until"
         ],
-        "e": "*Eleven hours* is Tono's sleep duration, so it uses **for**."
+        "e": "*Eleven hours* is Oliver's sleep duration, so it uses **for**."
       },
       {
         "s": "Someone knocked on the front door ___ I was drying my hair.",
@@ -1926,8 +1926,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Rina stayed with her grandparents in Semarang during two weeks.",
-        "r": "Rina stayed with her grandparents in Semarang for two weeks.",
+        "w": "Sofia stayed with her grandparents in Semarang during two weeks.",
+        "r": "Sofia stayed with her grandparents in Semarang for two weeks.",
         "e": "For a time duration (*two weeks*), use **for**, not *during*."
       },
       {
@@ -1968,8 +1968,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Say that Raka fell asleep in the middle of the flight. (Raka / fall / asleep / during / the flight)",
-        "t": "Raka fell asleep during the flight."
+        "sit": "Say that Daniel fell asleep in the middle of the flight. (Daniel / fall / asleep / during / the flight)",
+        "t": "Daniel fell asleep during the flight."
       },
       {
         "sit": "Say how long it rained yesterday: three hours. (it / rain / for / three hours / yesterday)",
@@ -1998,10 +1998,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "Nobody spoke during the presentation."
       },
       {
-        "sit": "Bima read a novel while he waited for the train. (Bima / read / a novel / while / he / wait)",
-        "t": "Bima read a novel while he waited.",
+        "sit": "Liam read a novel while he waited for the train. (Liam / read / a novel / while / he / wait)",
+        "t": "Liam read a novel while he waited.",
         "v": [
-          "While he waited, Bima read a novel."
+          "While he waited, Liam read a novel."
         ]
       },
       {
@@ -2024,7 +2024,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "examples": [
           "All scholarship applications must arrive by 31 March.",
           "If we leave now, we should be in Bandung by lunchtime.",
-          "Where is Dina? She promised she'd be here by seven o'clock."
+          "Where is Maya? She promised she'd be here by seven o'clock."
         ]
       },
       {
@@ -2142,7 +2142,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Giving a confirmation update no later than Wednesday uses **by**."
       },
       {
-        "s": "Bima studied in the campus library from two o'clock ___ seven.",
+        "s": "Liam studied in the campus library from two o'clock ___ seven.",
         "a": "until",
         "o": [
           "by",
@@ -2182,7 +2182,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "We stayed at the beach *until* the sun set (**until**)."
       },
       {
-        "s": "By the time Raka ___ thirty, he wants to have opened his own coffee roastery.",
+        "s": "By the time Daniel ___ thirty, he wants to have opened his own coffee roastery.",
         "a": "turns",
         "o": [
           "will turn",
@@ -2246,7 +2246,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Tell Raka the deadline to return your drill is Sunday. (please / return / my drill / by / Sunday)",
+        "sit": "Tell Daniel the deadline to return your drill is Sunday. (please / return / my drill / by / Sunday)",
         "t": "Please return my drill by Sunday."
       },
       {
@@ -2264,10 +2264,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say that Dina did not wake up before ten o'clock. (Dina / didn't / wake / up / until / ten)",
-        "t": "Dina didn't wake up until ten.",
+        "sit": "Say that Maya did not wake up before ten o'clock. (Maya / didn't / wake / up / until / ten)",
+        "t": "Maya didn't wake up until ten.",
         "v": [
-          "Dina did not wake up until ten."
+          "Maya did not wake up until ten."
         ]
       },
       {
@@ -2282,10 +2282,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "Wait inside until the storm passes."
       },
       {
-        "sit": "When Bima arrives, the film will already be over. (the film / will / have / ended / by the time / Bima / arrive)",
-        "t": "The film will have ended by the time Bima arrives.",
+        "sit": "When Liam arrives, the film will already be over. (the film / will / have / ended / by the time / Liam / arrive)",
+        "t": "The film will have ended by the time Liam arrives.",
         "v": [
-          "By the time Bima arrives, the film will have ended."
+          "By the time Liam arrives, the film will have ended."
         ]
       },
       {
@@ -2335,7 +2335,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "examples": [
           "We're visiting our relatives in Padang next month.",
           "Hurry up — boarding starts in fifteen minutes!",
-          "Bima finished the whole crossword puzzle in five minutes."
+          "Liam finished the whole crossword puzzle in five minutes."
         ]
       }
     ],
@@ -2393,7 +2393,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "The common expression for \"at night\" is **at night**."
       },
       {
-        "s": "We're having a farewell lunch for Pak Budi ___ Friday afternoon.",
+        "s": "We're having a farewell lunch for Pak Lucas ___ Friday afternoon.",
         "a": "on",
         "o": [
           "in",
@@ -2463,7 +2463,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "*New Year's Eve* refers to a single day/night on December 31st, so use **on**."
       },
       {
-        "s": "Raka learned to play basic guitar chords ___ just two weeks.",
+        "s": "Daniel learned to play basic guitar chords ___ just two weeks.",
         "a": "in",
         "o": [
           "at",
@@ -2493,7 +2493,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Before the word **every**, do not add the prepositions *on*, *at*, or *in*."
       },
       {
-        "s": "Dina's flight to Tokyo departs ___ midnight tonight.",
+        "s": "Maya's flight to Tokyo departs ___ midnight tonight.",
         "a": "at",
         "o": [
           "in",
@@ -2581,10 +2581,10 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "The concert is on 12 May."
       },
       {
-        "sit": "Say Bima is busy right now (use \"at the moment\"). (Bima / be / busy / at / the moment)",
-        "t": "Bima is busy at the moment.",
+        "sit": "Say Liam is busy right now (use \"at the moment\"). (Liam / be / busy / at / the moment)",
+        "t": "Liam is busy at the moment.",
         "v": [
-          "At the moment Bima is busy."
+          "At the moment Liam is busy."
         ]
       }
     ]
@@ -2678,7 +2678,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "For the meaning \"finally / ultimately\" after several attempts, use **in the end**."
       },
       {
-        "s": "Bima slammed on the brakes ___ in time to avoid hitting the cat.",
+        "s": "Liam slammed on the brakes ___ in time to avoid hitting the cat.",
         "a": "just",
         "o": [
           "right",
@@ -2719,7 +2719,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Followed by *to buy...* (\"early enough to manage to buy\"), so use **in time**."
       },
       {
-        "s": "At first Dina disliked spicy food, but ___ the end she grew to love sambal.",
+        "s": "At first Maya disliked spicy food, but ___ the end she grew to love sambal.",
         "a": "in",
         "o": [
           "at",
@@ -2749,7 +2749,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Drying early enough to be worn for tonight's match uses **in time for**."
       },
       {
-        "s": "Why can't Raka ever show up ___ time? We always end up waiting for him.",
+        "s": "Why can't Daniel ever show up ___ time? We always end up waiting for him.",
         "a": "on",
         "o": [
           "at",
@@ -2984,7 +2984,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "The drink is inside the cup container (**in my cup**)."
       },
       {
-        "s": "Raka stood ___ the bedroom window watching the rain fall.",
+        "s": "Daniel stood ___ the bedroom window watching the rain fall.",
         "a": "at",
         "o": [
           "on",
@@ -3034,7 +3034,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "A sticker is attached to the surface of a jacket sleeve (**on your jacket sleeve**)."
       },
       {
-        "s": "Bima was waiting patiently ___ the bus stop with his umbrella.",
+        "s": "Liam was waiting patiently ___ the bus stop with his umbrella.",
         "a": "at",
         "o": [
           "in",
@@ -3123,7 +3123,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "Is there any milk in the jug?"
       },
       {
-        "sit": "Tell Raka to sign at the top part of the page. (sign / at / the top / of / the page)",
+        "sit": "Tell Daniel to sign at the top part of the page. (sign / at / the top / of / the page)",
         "t": "Sign at the top of the page."
       },
       {
@@ -3302,7 +3302,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Being on the journey to a place is expressed with **on the way (to...)**."
       },
       {
-        "s": "Dina grew up ___ a dairy farm in West Java.",
+        "s": "Maya grew up ___ a dairy farm in West Java.",
         "a": "on",
         "o": [
           "in",
@@ -3390,8 +3390,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "My flat is on the third floor."
       },
       {
-        "sit": "Say Bima sat in the rear seats of the car. (Bima / sit / in / the back / of / the car)",
-        "t": "Bima sat in the back of the car."
+        "sit": "Say Liam sat in the rear seats of the car. (Liam / sit / in / the back / of / the car)",
+        "t": "Liam sat in the back of the car."
       },
       {
         "sit": "Tell Sari to write her name on the reverse side of the card. (write / your name / on / the back / of / the card)",
@@ -3432,7 +3432,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "ruleId": "Use **in bed**, **in hospital**, **in prison** for conditions of being treated or confined inside them, while **at home**, **at work**, **at school**, **at university** are used for routine activities at those places.",
         "examples": [
           "Grandfather is still in hospital, but he feels much better.",
-          "Nadia wasn't at work yesterday because she stayed in bed.",
+          "Emma wasn't at work yesterday because she stayed in bed.",
           "Are the children at school or at home today?"
         ]
       },
@@ -3441,7 +3441,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "headingId": "Events and social gatherings: at a party / at a concert",
         "ruleId": "For events attended by many people, use **at**: **at a party**, **at a concert**, **at a conference**, **at a wedding**, **at a football match**.",
         "examples": [
-          "We met Raka at a wedding in Bandung last month.",
+          "We met Daniel at a wedding in Bandung last month.",
           "There were hundreds of people at the concert."
         ]
       },
@@ -3470,7 +3470,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Dina had a fever, so she stayed ___ bed all morning.",
+        "s": "Maya had a fever, so she stayed ___ bed all morning.",
         "a": "in",
         "o": [
           "at",
@@ -3515,7 +3515,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Airplanes use the preposition **on the plane**."
       },
       {
-        "s": "Bima's uncle has been ___ hospital since Tuesday.",
+        "s": "Liam's uncle has been ___ hospital since Tuesday.",
         "a": "in",
         "o": [
           "at",
@@ -3580,7 +3580,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Ships use **on the ship / on a ferry**."
       },
       {
-        "s": "Tono isn't ___ work today; it's his day off.",
+        "s": "Oliver isn't ___ work today; it's his day off.",
         "a": "at",
         "o": [
           "in",
@@ -3781,7 +3781,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Movement from outside to inside a room uses **into**."
       },
       {
-        "s": "Rina got ___ the car and fastened her seatbelt.",
+        "s": "Sofia got ___ the car and fastened her seatbelt.",
         "a": "into",
         "o": [
           "on",
@@ -3898,7 +3898,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Ask Dewi if she has ever visited Makassar. (have / you / ever / been / to / Makassar)",
+        "sit": "Ask Grace if she has ever visited Makassar. (have / you / ever / been / to / Makassar)",
         "t": "Have you ever been to Makassar?"
       },
       {
@@ -3910,12 +3910,12 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "t": "I got home after midnight."
       },
       {
-        "sit": "Say Bagas arrived at the airport early. (Bagas / arrive / at / the airport / early)",
-        "t": "Bagas arrived at the airport early."
+        "sit": "Say Noah arrived at the airport early. (Noah / arrive / at / the airport / early)",
+        "t": "Noah arrived at the airport early."
       },
       {
-        "sit": "Say Nadia stepped out of the car. (Nadia / get / out / of / the car)",
-        "t": "Nadia got out of the car."
+        "sit": "Say Emma stepped out of the car. (Emma / get / out / of / the car)",
+        "t": "Emma got out of the car."
       },
       {
         "sit": "Ask what time we will reach the hotel. (what time / will / we / get / to / the hotel)",
@@ -3950,7 +3950,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "headingId": "Fixed expressions with on",
         "ruleId": "Use **on** for media (**on TV, on the radio, on the phone, on the internet**), travel (**on holiday, on business, on a trip**), and special conditions (**on fire, on purpose, on strike, on a diet**).",
         "examples": [
-          "Sinta isn't here this week; she's away on business.",
+          "Chloe isn't here this week; she's away on business.",
           "I didn't spill your coffee on purpose—it was an accident!",
           "She spent twenty minutes on the phone with her client."
         ]
@@ -4206,7 +4206,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "ruleId": "Use **by + vehicle** WITHOUT *a/the/my* (**by car, by train, by plane, by bike**). If there is an article or possessive word (*my/a/the*), DO NOT use *by*: use **in my car** or **on the train**. Specifically for walking, use **on foot**.",
         "examples": [
           "Do you usually go to campus by bus or on foot?",
-          "We travelled by train, not in Dimas's car."
+          "We travelled by train, not in Ethan's car."
         ]
       },
       {
@@ -4261,13 +4261,13 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Without a determiner (*a/the*), modes of transport use **by train**."
       },
       {
-        "s": "We didn't take the bus; we went ___ Raka's car.",
+        "s": "We didn't take the bus; we went ___ Daniel's car.",
         "a": "in",
         "o": [
           "by",
           "on"
         ],
-        "e": "Because of the possessive *Raka's*, use **in Raka's car**, not *by*."
+        "e": "Because of the possessive *Daniel's*, use **in Daniel's car**, not *by*."
       },
       {
         "s": "All handmade batik scarves in this shop are dyed ___ hand.",
@@ -4353,7 +4353,7 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
         "e": "Accidentally uses **by accident**."
       },
       {
-        "s": "I love reading short stories ___ Budi Darma.",
+        "s": "I love reading short stories ___ Lucas Darma.",
         "a": "by",
         "o": [
           "of",
@@ -4406,8 +4406,8 @@ export const GIU_DATA_113_128: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Say you took Rina's pen unintentionally. (I / take / Rina's pen / by / mistake)",
-        "t": "I took Rina's pen by mistake."
+        "sit": "Say you took Sofia's pen unintentionally. (I / take / Sofia's pen / by / mistake)",
+        "t": "I took Sofia's pen by mistake."
       },
       {
         "sit": "Say Leo goes to school walking every day. (Leo / go / to / school / on / foot)",

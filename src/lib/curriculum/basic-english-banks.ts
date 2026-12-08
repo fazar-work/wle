@@ -37,8 +37,8 @@ export const SUBJECT_POOL = [
   { pron: 'it', cap: 'It', id: 'Itu / Benda ini', bePres: 'is', bePast: 'was', havePres: 'has', doPres: 'does', poss: 'its', contrBe: "It's", contrHave: "It's", contrWill: "It'll", contrHad: "It'd" },
   { pron: 'we', cap: 'We', id: 'Kami', bePres: 'are', bePast: 'were', havePres: 'have', doPres: 'do', poss: 'our', contrBe: "We're", contrHave: "We've", contrWill: "We'll", contrHad: "We'd" },
   { pron: 'they', cap: 'They', id: 'Mereka', bePres: 'are', bePast: 'were', havePres: 'have', doPres: 'do', poss: 'their', contrBe: "They're", contrHave: "They've", contrWill: "They'll", contrHad: "They'd" },
-  { pron: 'Nadia', cap: 'Nadia', id: 'Nadia', bePres: 'is', bePast: 'was', havePres: 'has', doPres: 'does', poss: 'her', contrBe: "Nadia's", contrHave: "Nadia's", contrWill: "Nadia will", contrHad: "Nadia had" },
-  { pron: 'Bagas', cap: 'Bagas', id: 'Bagas', bePres: 'is', bePast: 'was', havePres: 'has', doPres: 'does', poss: 'his', contrBe: "Bagas's", contrHave: "Bagas's", contrWill: "Bagas will", contrHad: "Bagas had" },
+  { pron: 'Dian', cap: 'Dian', id: 'Dian', bePres: 'is', bePast: 'was', havePres: 'has', doPres: 'does', poss: 'her', contrBe: "Dian's", contrHave: "Dian's", contrWill: "Dian will", contrHad: "Dian had" },
+  { pron: 'Fazar', cap: 'Fazar', id: 'Fazar', bePres: 'is', bePast: 'was', havePres: 'has', doPres: 'does', poss: 'his', contrBe: "Fazar's", contrHave: "Fazar's", contrWill: "Fazar will", contrHad: "Fazar had" },
   { pron: 'my friends', cap: 'My friends', id: 'Teman-temanku', bePres: 'are', bePast: 'were', havePres: 'have', doPres: 'do', poss: 'their', contrBe: 'My friends are', contrHave: 'My friends have', contrWill: 'My friends will', contrHad: 'My friends had' },
 ] as const;
 
@@ -181,8 +181,8 @@ export const IN_ON_ITEMS = [
   { prep: 'in', phrase: '2025', sentence: 'They opened their bakery ___ 2025.', id: 'tahun memakai in' },
   { prep: 'on', phrase: 'the second floor', sentence: 'The dental clinic is ___ the second floor.', id: 'lantai gedung memakai on' },
   { prep: 'in', phrase: 'the morning', sentence: 'I always drink water ___ the morning.', id: 'bagian hari (morning/afternoon/evening) memakai in' },
-  { prep: 'on', phrase: 'the phone', sentence: 'Nadia is talking ___ the phone right now.', id: 'alat komunikasi (on the phone / on TV) memakai on' },
-  { prep: 'in', phrase: 'Jakarta', sentence: 'Bagas works ___ Jakarta.', id: 'kota atau negara memakai in' },
+  { prep: 'on', phrase: 'the phone', sentence: 'Dian is talking ___ the phone right now.', id: 'alat komunikasi (on the phone / on TV) memakai on' },
+  { prep: 'in', phrase: 'Jakarta', sentence: 'Fazar works ___ Jakarta.', id: 'kota atau negara memakai in' },
   { prep: 'on', phrase: 'the wall', sentence: 'There is a world map ___ the wall.', id: 'menempel di permukaan dinding memakai on' },
   { prep: 'on', phrase: 'the bus', sentence: 'I read my notes ___ the bus every morning.', id: 'kendaraan besar yang bisa dinaiki sambil berdiri memakai on' },
   { prep: 'in', phrase: 'my pocket', sentence: 'The coin is ___ my jacket pocket.', id: 'di dalam kantong memakai in' },
@@ -205,7 +205,7 @@ export const TO_AT_ITEMS = [
   { prep: 'to', phrase: 'the receptionist', sentence: 'Please give this form ___ the receptionist.', id: 'give something to someone memakai to' },
   { prep: 'at', phrase: 'the front door', sentence: 'Someone is knocking ___ the front door.', id: 'titik spesifik pintu memakai at' },
   { prep: 'to', phrase: 'bed', sentence: 'I usually go ___ bed before eleven.', id: 'go to bed memakai to' },
-  { prep: 'at', phrase: 'work', sentence: 'Bagas is still ___ work right now.', id: 'berada di tempat kerja memakai at work' },
+  { prep: 'at', phrase: 'work', sentence: 'Fazar is still ___ work right now.', id: 'berada di tempat kerja memakai at work' },
   { prep: 'to', phrase: 'the dentist', sentence: 'He went ___ the dentist this morning.', id: 'pergi menuju dokter gigi memakai to' },
   { prep: 'at', phrase: 'noon', sentence: 'Lunch starts ___ noon sharp.', id: 'tengah hari tepat memakai at noon' },
   { prep: 'to', phrase: 'me', sentence: 'Please explain the rule ___ me.', id: 'explain something to someone memakai to' },
@@ -232,7 +232,7 @@ export const FROM_OF_ITEMS = [
 
 export const ARTICLE_A_AN_ITEMS = [
   { art: 'an', phrase: 'hour', sentence: 'The class lasts for ___ hour.', id: 'Huruf h pada hour bisu, bunyi awalnya vokal /aʊ/ -> an hour' },
-  { art: 'a', phrase: 'university', sentence: 'Nadia studies at ___ university in Depok.', id: 'University diawali bunyi konsonan /juː/ (seperti kata you) -> a university' },
+  { art: 'a', phrase: 'university', sentence: 'Dian studies at ___ university in Depok.', id: 'University diawali bunyi konsonan /juː/ (seperti kata you) -> a university' },
   { art: 'an', phrase: 'honest answer', sentence: 'Thank you for giving ___ honest answer.', id: 'Huruf h pada honest bisu, bunyi awalnya vokal -> an honest' },
   { art: 'a', phrase: 'uniform', sentence: 'Every pilot wears ___ uniform.', id: 'Uniform diawali bunyi /juː/ -> a uniform' },
   { art: 'an', phrase: 'umbrella', sentence: 'Take ___ umbrella because it is cloudy.', id: 'Umbrella diawali bunyi vokal /ʌ/ -> an umbrella' },
@@ -245,7 +245,7 @@ export const ARTICLE_A_AN_ITEMS = [
   { art: 'a', phrase: 'hospital', sentence: 'My uncle works at ___ hospital.', id: 'Huruf h pada hospital dibaca jelas /h/ -> a hospital' },
   { art: 'an', phrase: 'empty cup', sentence: 'There is ___ empty cup on the tray.', id: 'Empty diawali bunyi vokal /e/ -> an empty' },
   { art: 'a', phrase: 'union', sentence: 'The workers formed ___ union.', id: 'Union diawali bunyi konsonan /juː/ -> a union' },
-  { art: 'an', phrase: 'uncle', sentence: 'Bagas has ___ uncle in Semarang.', id: 'Uncle diawali bunyi vokal /ʌ/ -> an uncle' },
+  { art: 'an', phrase: 'uncle', sentence: 'Fazar has ___ uncle in Semarang.', id: 'Uncle diawali bunyi vokal /ʌ/ -> an uncle' },
   { art: 'a', phrase: 'useful tool', sentence: 'A dictionary is ___ useful tool.', id: 'Useful diawali bunyi konsonan /juː/ -> a useful' },
 ];
 
@@ -266,7 +266,7 @@ export const CONFUSING_WORDS_BANK = [
   { prompt: '___ going to finish the project tonight.', answer: "They're", wrong: ['Their', 'There', 'Theirs'], why: "They're = singkatan They are. Their untuk kepemilikan, There untuk tempat/keberadaan." },
   { prompt: 'The students put ___ bags under the desk.', answer: 'their', wrong: ['there', "they're", 'them'], why: 'Their adalah kata sifat kepemilikan sebelum kata benda bags.' },
   { prompt: 'Please wait over ___ near the reception desk.', answer: 'there', wrong: ['their', "they're", 'where'], why: 'Over there menunjukkan lokasi (di sebelah sana).' },
-  { prompt: 'Do you know ___ Bagas put the car keys?', answer: 'where', wrong: ['wear', 'were', 'we are'], why: 'Where menanyakan tempat, sedangkan wear berarti memakai pakaian.' },
+  { prompt: 'Do you know ___ Fazar put the car keys?', answer: 'where', wrong: ['wear', 'were', 'we are'], why: 'Where menanyakan tempat, sedangkan wear berarti memakai pakaian.' },
   { prompt: 'You should ___ a warm sweater tonight.', answer: 'wear', wrong: ['where', 'were', 'wore'], why: 'Setelah modal should gunakan kata kerja dasar wear (memakai).' },
   { prompt: 'The ___ in Bandung feels cool this week.', answer: 'weather', wrong: ['whether', 'where', 'water'], why: 'Weather = cuaca; whether = apakah.' },
   { prompt: 'Can you ___ me your pen for a minute?', answer: 'lend', wrong: ['borrow', 'rent', 'listening'], why: 'Lend = meminjamkan kepada seseorang (lend me); borrow = meminjam dari seseorang.' },
@@ -317,8 +317,8 @@ export const PRONUNCIATION_CLUSTERS: PronunciationCluster[] = [
     focusTitle: 'Akhiran -s & -es pada Kata Benda Jamak dan Kata Kerja',
     ruleNoteId: 'Setelah bunyi desis (sh, ch, s, x, z), akhiran -es berbunyi /ɪz/ seperti suku kata tambahan.',
     items: [
-      { sentence: 'Nadia washes the dishes and watches the news.', focusWords: ['washes', 'dishes', 'watches'], meaningId: 'Nadia mencuci piring dan menonton berita.' },
-      { sentence: 'Bagas fixes two boxes before lunch.', focusWords: ['fixes', 'boxes'], meaningId: 'Bagas memperbaiki dua kotak sebelum makan siang.' },
+      { sentence: 'Dian washes the dishes and watches the news.', focusWords: ['washes', 'dishes', 'watches'], meaningId: 'Dian mencuci piring dan menonton berita.' },
+      { sentence: 'Fazar fixes two boxes before lunch.', focusWords: ['fixes', 'boxes'], meaningId: 'Fazar memperbaiki dua kotak sebelum makan siang.' },
       { sentence: 'She studies every night and carries her notes.', focusWords: ['studies', 'carries'], meaningId: 'Dia belajar setiap malam dan membawa catatannya.' },
       { sentence: 'Those brown horses run fast across the fields.', focusWords: ['horses', 'fields'], meaningId: 'Kuda-kuda cokelat itu berlari cepat melintasi ladang.' },
     ],

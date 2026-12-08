@@ -20,7 +20,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "headingId": "Do not use would in the if-clause",
         "ruleId": "In this type of conditional, the *if* clause uses the **past simple** (*if I knew, if they didn't*), while **would / wouldn't** only appears in the main clause. Do not put *would* directly in the *if* part.",
         "examples": [
-          "If Raka took the express train, he wouldn't get stuck on the toll road.",
+          "If Daniel took the express train, he wouldn't get stuck on the toll road.",
           "They'd be quite upset if we cancelled the dinner at the last minute.",
           "If you didn't drink coffee at night, you'd sleep much more soundly."
         ]
@@ -60,8 +60,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Dark, cloudy weather indicates a real possibility, so the main clause uses **will wait**."
       },
       {
-        "c": "Dimas rarely enters contests and does not expect to win.",
-        "s": "If Dimas ___ a brand-new electric car, he'd sell his old scooter.",
+        "c": "Ethan rarely enters contests and does not expect to win.",
+        "s": "If Ethan ___ a brand-new electric car, he'd sell his old scooter.",
         "a": "won",
         "o": [
           "wins",
@@ -71,7 +71,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The main clause uses *he'd sell* (*would sell*) and the situation is unexpected, so use **won**."
       },
       {
-        "s": "I'd be really surprised if Nadia ___ up without telling anyone.",
+        "s": "I'd be really surprised if Emma ___ up without telling anyone.",
         "a": "showed",
         "o": [
           "shows",
@@ -112,7 +112,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The presence of *might exercise* in the conditional means the *if* clause must use the past simple **had**."
       },
       {
-        "c": "Sinta is studying hard for Friday's certification test and feels confident.",
+        "c": "Chloe is studying hard for Friday's certification test and feels confident.",
         "s": "She'll get a salary bonus if she ___ the exam this Friday.",
         "a": "passes",
         "o": [
@@ -250,10 +250,10 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "What would you do if you found a diamond ring?"
       },
       {
-        "sit": "Fajar never exercises, though it could boost his energy. (if / Fajar / jog / regularly, / he / feel / healthier)",
-        "t": "If Fajar jogged regularly, he'd feel healthier.",
+        "sit": "Ryan never exercises, though it could boost his energy. (if / Ryan / jog / regularly, / he / feel / healthier)",
+        "t": "If Ryan jogged regularly, he'd feel healthier.",
         "v": [
-          "If Fajar jogged regularly, he would feel healthier."
+          "If Ryan jogged regularly, he would feel healthier."
         ]
       },
       {
@@ -355,8 +355,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Regretting a current inability after *wish* must use the past form **spoke**."
       },
       {
-        "c": "Bima lives on a noisy main road and hates the constant honking.",
-        "s": "Bima often says he wishes his flat ___ on a quieter street.",
+        "c": "Liam lives on a noisy main road and hates the constant honking.",
+        "s": "Liam often says he wishes his flat ___ on a quieter street.",
         "a": "were",
         "o": [
           "is",
@@ -419,7 +419,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The camera is actually expensive now, so the *if* clause uses the past form **weren't**."
       },
       {
-        "s": "Tono has a terrible toothache. He wishes he ___ a dentist appointment today.",
+        "s": "Oliver has a terrible toothache. He wishes he ___ a dentist appointment today.",
         "a": "had",
         "o": [
           "has",
@@ -503,8 +503,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The sentence is already correct using *If I were ...* and *I'd ask*."
       },
       {
-        "w": "Putri wishes she can play the guitar as well as her brother.",
-        "r": "Putri wishes she could play the guitar as well as her brother.",
+        "w": "Hannah wishes she can play the guitar as well as her brother.",
+        "r": "Hannah wishes she could play the guitar as well as her brother.",
         "e": "Use **could**, not *can*, after *wishes* for an ability desired now."
       },
       {
@@ -566,10 +566,10 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Nadia works night shifts, so she feels tired every afternoon. (if / Nadia / not / work / nights, / she / feel / rested)",
-        "t": "If Nadia didn't work nights, she'd feel rested.",
+        "sit": "Emma works night shifts, so she feels tired every afternoon. (if / Emma / not / work / nights, / she / feel / rested)",
+        "t": "If Emma didn't work nights, she'd feel rested.",
         "v": [
-          "If Nadia didn't work nights, she would feel rested."
+          "If Emma didn't work nights, she would feel rested."
         ]
       },
       {
@@ -653,14 +653,14 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Regretting past hiking preparation by using **wish + had + V3** (**had packed**)."
       },
       {
-        "s": "If Bagas hadn't set two alarms, he ___ through his morning flight.",
+        "s": "If Noah hadn't set two alarms, he ___ through his morning flight.",
         "a": "would have slept",
         "o": [
           "would sleep",
           "will sleep",
           "had slept"
         ],
-        "e": "The matching pair for *If Bagas hadn't set* for a past event is **would have slept**."
+        "e": "The matching pair for *If Noah hadn't set* for a past event is **would have slept**."
       },
       {
         "c": "Maya spoke sharply to her younger sister yesterday and feels guilty now.",
@@ -790,8 +790,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The sentence is already correct in using *wish + hadn't + V3* for last month's regret."
       },
       {
-        "w": "If Rina didn't catch that grab bike, she would have missed her interview yesterday.",
-        "r": "If Rina hadn't caught that grab bike, she would have missed her interview yesterday.",
+        "w": "If Sofia didn't catch that grab bike, she would have missed her interview yesterday.",
+        "r": "If Sofia hadn't caught that grab bike, she would have missed her interview yesterday.",
         "e": "Yesterday's event (*yesterday*) with *would have missed* requires the past perfect **hadn't caught** in the *if* clause."
       },
       {
@@ -838,7 +838,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Dina forgot sunscreen and got sunburnt at Kuta Beach. (she / wish / she / wear / sunscreen)",
+        "sit": "Maya forgot sunscreen and got sunburnt at Kuta Beach. (she / wish / she / wear / sunscreen)",
         "t": "She wishes she had worn sunscreen.",
         "v": [
           "She wishes she'd worn sunscreen."
@@ -913,15 +913,15 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "ruleId": "Do not use *wish ... would* for permanent states that are not actions (*I wish Bali were closer*, not *would be closer*), and do not use it for yourself (*I wish I had more energy*, not *I wish I would...*).",
         "examples": [
           "I wish I knew how to bake sourdough bread. (bukan *I wish I would know*)",
-          "Fajar wishes his office had more natural light. (bukan *would have*)"
+          "Ryan wishes his office had more natural light. (bukan *would have*)"
         ]
       }
     ],
     "contrast": {
       "leftLabel": "I hope ... (realistic hope)",
-      "leftExample": "I hope Nadia gets the scholarship next month.",
+      "leftExample": "I hope Emma gets the scholarship next month.",
       "rightLabel": "I wish ... (regret / complaint)",
-      "rightExample": "I wish Nadia wouldn't doubt herself so much.",
+      "rightExample": "I wish Emma wouldn't doubt herself so much.",
       "noteId": "Use **hope + present/will** if the thing can reasonably come true; use **wish + past / would** if we regret reality or are complaining about behavior."
     },
     "pitfall": {
@@ -1144,8 +1144,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "We wish you a safe flight."
       },
       {
-        "sit": "You want your friend to reply to your text soon because you are impatient. (I / wish / Raka / would / reply / soon)",
-        "t": "I wish Raka would reply soon."
+        "sit": "You want your friend to reply to your text soon because you are impatient. (I / wish / Daniel / would / reply / soon)",
+        "t": "I wish Daniel would reply soon."
       },
       {
         "sit": "Express hope that the rain stops before the match tonight. (I / hope / it / stop / raining / soon)",
@@ -1242,8 +1242,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Present passive questions with the plural subject *languages* use **are spoken**."
       },
       {
-        "c": "You check why your friend wasn't at Rina's engagement party last Sunday.",
-        "s": "___ to Rina's engagement dinner last Sunday?",
+        "c": "You check why your friend wasn't at Sofia's engagement party last Sunday.",
+        "s": "___ to Sofia's engagement dinner last Sunday?",
         "a": "Were you invited",
         "o": [
           "Did you invite",
@@ -1708,14 +1708,14 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
   },
   {
     "unit": 44,
-    "summaryId": "Verbs with two objects like *give, offer, tell, send,* and *show* sound most natural in the passive when making **the person** the subject (*Dina was offered the position*). Additionally, the passive appears in the **being + V3** pattern after verbs/prepositions, the fixed expression **was/were born** for birth, and **get + V3** in spoken English for things that happen to the subject.",
+    "summaryId": "Verbs with two objects like *give, offer, tell, send,* and *show* sound most natural in the passive when making **the person** the subject (*Maya was offered the position*). Additionally, the passive appears in the **being + V3** pattern after verbs/prepositions, the fixed expression **was/were born** for birth, and **get + V3** in spoken English for things that happen to the subject.",
     "points": [
       {
         "label": "A",
         "headingId": "Verbs with two objects: I was offered ...",
         "ruleId": "Verbs like *give, ask, offer, pay, show, teach, tell, send* can have two objects (*somebody* and *something*). In the passive voice, we usually make **the person** the subject.",
         "examples": [
-          "Fajar was offered a transfer to the Singapore branch.",
+          "Ryan was offered a transfer to the Singapore branch.",
           "Have you been shown how to operate the espresso machine?",
           "We were given ten minutes to check our answers at the end."
         ]
@@ -1941,8 +1941,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "After the preposition *without*, use the *-ing* form **being**, not *been*."
       },
       {
-        "w": "Bima got invited to speak at a tech conference in Kuala Lumpur.",
-        "r": "Bima got invited to speak at a tech conference in Kuala Lumpur.",
+        "w": "Liam got invited to speak at a tech conference in Kuala Lumpur.",
+        "r": "Liam got invited to speak at a tech conference in Kuala Lumpur.",
         "e": "The sentence correctly uses *got + V3* for the event of receiving an invitation."
       }
     ],
@@ -1952,8 +1952,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "Where were you born?"
       },
       {
-        "sit": "The company gave Rina two weeks to decide. Start with Rina. (Rina / give / two weeks / to decide)",
-        "t": "Rina was given two weeks to decide."
+        "sit": "The company gave Sofia two weeks to decide. Start with Sofia. (Sofia / give / two weeks / to decide)",
+        "t": "Sofia was given two weeks to decide."
       },
       {
         "sit": "Say that nobody likes being lied to. (nobody / like / lie / to)",
@@ -2264,9 +2264,9 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
       {
         "label": "A",
         "headingId": "Doing it yourself vs. having someone else do it: have + object + V3",
-        "ruleId": "Compare *Raka washed his car* (he washed it himself) with **Raka had his car washed** (he took it to a car wash). The object always comes **before the V3**.",
+        "ruleId": "Compare *Daniel washed his car* (he washed it himself) with **Daniel had his car washed** (he took it to a car wash). The object always comes **before the V3**.",
         "examples": [
-          "Dina didn't sew the kebaya herself—she had it made by a tailor in Solo.",
+          "Maya didn't sew the kebaya herself—she had it made by a tailor in Solo.",
           "We usually have our air conditioners cleaned every four months.",
           "You should have those wisdom teeth checked by a dentist."
         ]
@@ -2325,8 +2325,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "After the modal *should*, use the base form **have** + object (*my eyes*) + V3 (*tested*)."
       },
       {
-        "c": "Painters are working on Pak Budi's fence right now.",
-        "s": "Pak Budi ___ his front fence repainted at the moment.",
+        "c": "Painters are working on Pak Lucas's fence right now.",
+        "s": "Pak Lucas ___ his front fence repainted at the moment.",
         "a": "is having",
         "o": [
           "has had",
@@ -2336,7 +2336,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The work is being done right now (*at the moment*), so it uses the present continuous **is having**."
       },
       {
-        "s": "Nadia doesn't cut her own fringe; she always ___ at a salon in Senopati.",
+        "s": "Emma doesn't cut her own fringe; she always ___ at a salon in Senopati.",
         "a": "has it trimmed",
         "o": [
           "has trimmed it",
@@ -2469,8 +2469,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The sentence is correct in using *had + object + V3* for a misfortune happening to someone's property."
       },
       {
-        "w": "Sinta wants to have her graduation kebaya make before June.",
-        "r": "Sinta wants to have her graduation kebaya made before June.",
+        "w": "Chloe wants to have her graduation kebaya make before June.",
+        "r": "Chloe wants to have her graduation kebaya made before June.",
         "e": "After the object *her graduation kebaya*, use the third form **made**, not the base verb *make*."
       },
       {
@@ -2499,10 +2499,10 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "Where did you have your hair cut?"
       },
       {
-        "sit": "Workers are painting Rina's flat this week. Use have something done. (Rina / have / her flat / paint / this week)",
-        "t": "Rina is having her flat painted this week.",
+        "sit": "Workers are painting Sofia's flat this week. Use have something done. (Sofia / have / her flat / paint / this week)",
+        "t": "Sofia is having her flat painted this week.",
         "v": [
-          "Rina's having her flat painted this week."
+          "Sofia's having her flat painted this week."
         ]
       },
       {
@@ -2537,7 +2537,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "ruleId": "If the reporting verb is in the past (**said**), the present tense in direct quotes usually shifts to the past: **am/is → was**, **are → were**, **do/does → did**, and **V1 → V2**.",
         "examples": [
           "Aris said, 'I'm stuck in Kemang.' -> Aris said (that) he was stuck in Kemang.",
-          "Nadia said, 'My parents live in Malang.' -> Nadia said her parents lived in Malang.",
+          "Emma said, 'My parents live in Malang.' -> Emma said her parents lived in Malang.",
           "They said, 'We don't need an extra chair.' -> They said they didn't need an extra chair."
         ]
       },
@@ -2547,7 +2547,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "ruleId": "Auxiliary verbs also shift to the past: **have/has → had**, **will → would**, **can → could**, and **may → might**.",
         "examples": [
           "Citra said, 'I've already emailed the invoice.' -> Citra said she had already emailed the invoice.",
-          "Bima said, 'I'll pick you up at seven.' -> Bima said he would pick me up at seven.",
+          "Liam said, 'I'll pick you up at seven.' -> Liam said he would pick me up at seven.",
           "Sari said, 'I can't open the attachment.' -> Sari said she couldn't open the attachment."
         ]
       },
@@ -2556,7 +2556,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "headingId": "Reporting past simple sentences (did / had done)",
         "ruleId": "If the original speech already uses the *past simple* (*'I woke up late'*), we can either keep it as **past simple** (*woke up*) or change it to the **past perfect** (**had woken up**).",
         "examples": [
-          "Fajar said, 'I bought the tickets online.' -> Fajar said he bought / had bought the tickets online.",
+          "Ryan said, 'I bought the tickets online.' -> Ryan said he bought / had bought the tickets online.",
           "Dita said she didn't hear / hadn't heard the doorbell."
         ]
       }
@@ -2569,8 +2569,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
       "noteId": "In indirect speech, the quotation marks disappear, the pronoun *I* changes to *he*, and **will** shifts back to **would**."
     },
     "pitfall": {
-      "wrong": "Yesterday Tono said that he will bring his guitar, yet he forgot.",
-      "right": "Yesterday Tono said that he would bring his guitar, yet he forgot.",
+      "wrong": "Yesterday Oliver said that he will bring his guitar, yet he forgot.",
+      "right": "Yesterday Oliver said that he would bring his guitar, yet he forgot.",
       "whyId": "When reporting a past promise after **said**, change **will** to its past form, which is **would**."
     },
     "gaps": [
@@ -2597,8 +2597,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The past promise *will pay* reported after *said* changes to **would pay**."
       },
       {
-        "c": "You invited Putri to go skating yesterday, and she replied: \"I can't skate.\" Then she actually skated very well!",
-        "s": "Putri claimed she ___ skate, yet she glided effortlessly across the ice!",
+        "c": "You invited Hannah to go skating yesterday, and she replied: \"I can't skate.\" Then she actually skated very well!",
+        "s": "Hannah claimed she ___ skate, yet she glided effortlessly across the ice!",
         "a": "couldn't",
         "o": [
           "can't",
@@ -2619,8 +2619,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "*Have left* in direct speech shifts to the past perfect **had left** after *said*."
       },
       {
-        "c": "At noon Bagas said: \"I'm not hungry.\" Ten minutes later he ate two bowls of bakso.",
-        "s": "Bagas said he ___ hungry, and then he finished two bowls of bakso!",
+        "c": "At noon Noah said: \"I'm not hungry.\" Ten minutes later he ate two bowls of bakso.",
+        "s": "Noah said he ___ hungry, and then he finished two bowls of bakso!",
         "a": "wasn't",
         "o": [
           "isn't",
@@ -2662,8 +2662,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "*Don't feel* from last night's event shifts to **didn't feel**."
       },
       {
-        "c": "Before the meeting, Dina said: \"We are going to launch the app in May.\" Later the plan was scrapped.",
-        "s": "Originally, Dina said they ___ to launch the app in May.",
+        "c": "Before the meeting, Maya said: \"We are going to launch the app in May.\" Later the plan was scrapped.",
+        "s": "Originally, Maya said they ___ to launch the app in May.",
         "a": "were going",
         "o": [
           "are going",
@@ -2733,14 +2733,14 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Last Friday's promise after *said* requires shifting *will* to **would**."
       },
       {
-        "w": "Nadia said she had lost her boarding pass at the coffee shop.",
-        "r": "Nadia said she had lost her boarding pass at the coffee shop.",
+        "w": "Emma said she had lost her boarding pass at the coffee shop.",
+        "r": "Emma said she had lost her boarding pass at the coffee shop.",
         "e": "The indirect sentence correctly uses *had lost* after *said*."
       },
       {
-        "w": "When I called at eight, Fajar said he is still on the commuter train.",
-        "r": "When I called at eight, Fajar said he was still on the commuter train.",
-        "e": "Fajar's position at eight o'clock has already passed, so change *is* to **was**."
+        "w": "When I called at eight, Ryan said he is still on the commuter train.",
+        "r": "When I called at eight, Ryan said he was still on the commuter train.",
+        "e": "Ryan's position at eight o'clock has already passed, so change *is* to **was**."
       },
       {
         "w": "My aunt said she woke up at four to prepare the Eid dishes.",
@@ -2753,8 +2753,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Yesterday's event (*yesterday*) after *said* requires changing *can't* to **couldn't**."
       },
       {
-        "w": "Bima said that he hadn't received the verification code yet.",
-        "r": "Bima said that he hadn't received the verification code yet.",
+        "w": "Liam said that he hadn't received the verification code yet.",
+        "r": "Liam said that he hadn't received the verification code yet.",
         "e": "The sentence correctly shifts *haven't received* to *hadn't received*."
       },
       {
@@ -2770,10 +2770,10 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Earlier, Rina said, \"I am very busy.\" Report this later. (Rina / say / she / be / very busy)",
-        "t": "Rina said she was very busy.",
+        "sit": "Earlier, Sofia said, \"I am very busy.\" Report this later. (Sofia / say / she / be / very busy)",
+        "t": "Sofia said she was very busy.",
         "v": [
-          "Rina said that she was very busy."
+          "Sofia said that she was very busy."
         ]
       },
       {
@@ -2784,11 +2784,11 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Sinta said, \"I can't find my glasses.\" Report what she said. (Sinta / say / she / could not / find / her glasses)",
-        "t": "Sinta said she couldn't find her glasses.",
+        "sit": "Chloe said, \"I can't find my glasses.\" Report what she said. (Chloe / say / she / could not / find / her glasses)",
+        "t": "Chloe said she couldn't find her glasses.",
         "v": [
-          "Sinta said she could not find her glasses.",
-          "Sinta said that she couldn't find her glasses."
+          "Chloe said she could not find her glasses.",
+          "Chloe said that she couldn't find her glasses."
         ]
       },
       {
@@ -2833,15 +2833,15 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
   },
   {
     "unit": 48,
-    "summaryId": "In indirect speech, verbs can remain in the *present* tense if the statement is still true today—but they **must** be in the past tense if reality differs from what was said. Also, note the difference between **say** (without a direct personal object) and **tell** (must be followed by a personal object: *tell me / tell Rina*). To report commands or requests, use **tell / ask + someone + (not) to + V1**.",
+    "summaryId": "In indirect speech, verbs can remain in the *present* tense if the statement is still true today—but they **must** be in the past tense if reality differs from what was said. Also, note the difference between **say** (without a direct personal object) and **tell** (must be followed by a personal object: *tell me / tell Sofia*). To report commands or requests, use **tell / ask + someone + (not) to + V1**.",
     "points": [
       {
         "label": "A",
         "headingId": "When verbs can stay present vs. must be past",
-        "ruleId": "If the situation still applies now, we can use either present or past (*Dina said she wants / wanted to move*). However, if there is a contradiction between the statement and reality, you **must** use the past tense!",
+        "ruleId": "If the situation still applies now, we can use either present or past (*Maya said she wants / wanted to move*). However, if there is a contradiction between the statement and reality, you **must** use the past tense!",
         "examples": [
           "Pak Hadi said the museum is / was closed on Mondays. (masih berlaku setiap Senin)",
-          "Oh, you're still here! Raka said you had already gone home. (bukan *have gone*)"
+          "Oh, you're still here! Daniel said you had already gone home. (bukan *have gone*)"
         ]
       },
       {
@@ -2970,7 +2970,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The pattern for telling someone to do something (*somebody to do something*) uses **tell**."
       },
       {
-        "s": "Bima looked upset, so I asked him ___ wait for me downstairs.",
+        "s": "Liam looked upset, so I asked him ___ wait for me downstairs.",
         "a": "to",
         "o": [
           "for",
@@ -3038,8 +3038,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Do not use *said me*; because there is a personal object **me**, use **told me**."
       },
       {
-        "w": "Putri said her brother works as a marine biologist in Ambon.",
-        "r": "Putri said her brother works as a marine biologist in Ambon.",
+        "w": "Hannah said her brother works as a marine biologist in Ambon.",
+        "r": "Hannah said her brother works as a marine biologist in Ambon.",
         "e": "The sentence is already correct: *works* can remain in the present tense because the fact still applies today."
       },
       {
@@ -3058,8 +3058,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Change the direct prohibition *don't leave* into the negative infinitive **not to leave**."
       },
       {
-        "w": "Did Nadia say anything to you about the budget meeting?",
-        "r": "Did Nadia say anything to you about the budget meeting?",
+        "w": "Did Emma say anything to you about the budget meeting?",
+        "r": "Did Emma say anything to you about the budget meeting?",
         "e": "The sentence is already correct using *say + something + to + person*."
       }
     ],
@@ -3069,14 +3069,14 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "The doctor told me to drink plenty of water."
       },
       {
-        "sit": "Rina said to us, \"Please don't be late.\" Report her request. (Rina / ask / us / not / be / late)",
-        "t": "Rina asked us not to be late."
+        "sit": "Sofia said to us, \"Please don't be late.\" Report her request. (Sofia / ask / us / not / be / late)",
+        "t": "Sofia asked us not to be late."
       },
       {
-        "sit": "Report to a friend that Bima informed you the train was full. Use told. (Bima / tell / me / the train / be / full)",
-        "t": "Bima told me the train was full.",
+        "sit": "Report to a friend that Liam informed you the train was full. Use told. (Liam / tell / me / the train / be / full)",
+        "t": "Liam told me the train was full.",
         "v": [
-          "Bima told me that the train was full."
+          "Liam told me that the train was full."
         ]
       },
       {
@@ -3099,10 +3099,10 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "Alya asked Bayu to hold the door."
       },
       {
-        "sit": "Fajar still lives in Depok. Report his statement keeping the present tense. (Fajar / say / he / live / in Depok)",
-        "t": "Fajar said he lives in Depok.",
+        "sit": "Ryan still lives in Depok. Report his statement keeping the present tense. (Ryan / say / he / live / in Depok)",
+        "t": "Ryan said he lives in Depok.",
         "v": [
-          "Fajar said that he lives in Depok."
+          "Ryan said that he lives in Depok."
         ]
       }
     ]
@@ -3175,15 +3175,15 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "**Who** is the subject doer who made the brownies, so directly use the V2 **made** without *did*."
       },
       {
-        "c": "Rina waved at someone across the street, and you want to know that person.",
+        "c": "Sofia waved at someone across the street, and you want to know that person.",
         "s": "Who ___ at across the street just now?",
-        "a": "did Rina wave",
+        "a": "did Sofia wave",
         "o": [
-          "waved Rina",
-          "Rina waved",
-          "did wave Rina"
+          "waved Sofia",
+          "Sofia waved",
+          "did wave Sofia"
         ],
-        "e": "Rina is the subject and *Who* is the object, so it requires the inversion **did Rina wave**."
+        "e": "Sofia is the subject and *Who* is the object, so it requires the inversion **did Sofia wave**."
       },
       {
         "s": "What ___ that loud bang outside a minute ago?",
@@ -3247,15 +3247,15 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The correct negative question order is **didn't + subject (*anyone*) + V1 (*tell*)**."
       },
       {
-        "c": "Compare carefully: Fajar voted for someone in the student election.",
+        "c": "Compare carefully: Ryan voted for someone in the student election.",
         "s": "Which candidate ___ for in yesterday's election?",
-        "a": "did Fajar vote",
+        "a": "did Ryan vote",
         "o": [
-          "voted Fajar",
-          "Fajar voted",
-          "was Fajar vote"
+          "voted Ryan",
+          "Ryan voted",
+          "was Ryan vote"
         ],
-        "e": "*Fajar* is the subject and *Which candidate* is the object, so use **did Fajar vote**."
+        "e": "*Ryan* is the subject and *Which candidate* is the object, so use **did Ryan vote**."
       },
       {
         "c": "Compare carefully: One of the three teams won the trophy.",
@@ -3290,13 +3290,13 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
       },
       {
         "s": "What kind of music ___ listen to while coding?",
-        "a": "does Bagas",
+        "a": "does Noah",
         "o": [
-          "Bagas does",
-          "is Bagas",
-          "Bagas"
+          "Noah does",
+          "is Noah",
+          "Noah"
         ],
-        "e": "The subject is *Bagas* with V1 *listen*, so it requires the auxiliary **does Bagas**."
+        "e": "The subject is *Noah* with V1 *listen*, so it requires the auxiliary **does Noah**."
       },
       {
         "s": "This curry tastes rich and smoky! What is the paste made ___?",
@@ -3377,8 +3377,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "Haven't you eaten lunch yet?"
       },
       {
-        "sit": "Ask why Rina didn't join the trip. (why / Rina / not / join / the trip)",
-        "t": "Why didn't Rina join the trip?"
+        "sit": "Ask why Sofia didn't join the trip. (why / Sofia / not / join / the trip)",
+        "t": "Why didn't Sofia join the trip?"
       },
       {
         "sit": "Ask which bus goes to Kota Tua. (which bus / go / to Kota Tua)",
@@ -3406,7 +3406,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "ruleId": "If the original question does not have a question word (*what, who, where, how*), use **if** or **whether** followed by the **subject + verb** word order.",
         "examples": [
           "Do you know if there is a pharmacy open near here?",
-          "I'm not sure whether Nadia has signed the attendance sheet."
+          "I'm not sure whether Emma has signed the attendance sheet."
         ]
       },
       {
@@ -3476,13 +3476,13 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
       },
       {
         "s": "Nobody in the office knows why ___ today.",
-        "a": "Bima is absent",
+        "a": "Liam is absent",
         "o": [
-          "is Bima absent",
-          "does Bima absent",
-          "absent is Bima"
+          "is Liam absent",
+          "does Liam absent",
+          "absent is Liam"
         ],
-        "e": "After *knows why*, use the statement sentence structure **Bima is absent**."
+        "e": "After *knows why*, use the statement sentence structure **Liam is absent**."
       },
       {
         "c": "A tourist stopped you and asked: \"Can I pay by card on the MRT?\"",
@@ -3599,8 +3599,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The sentence is already correct using *whether* + subject + verb word order."
       },
       {
-        "w": "Nadia asked me that did I enjoy the jazz festival.",
-        "r": "Nadia asked me if I enjoyed the jazz festival.",
+        "w": "Emma asked me that did I enjoy the jazz festival.",
+        "r": "Emma asked me if I enjoyed the jazz festival.",
         "e": "Do not use *that* or the *did I* inversion; use **if** (or *whether*) followed by **I enjoyed**."
       },
       {
@@ -3629,8 +3629,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "Do you know what time the bank opens?"
       },
       {
-        "sit": "Sinta asked you, \"Are you tired?\" Report her question with if. (Sinta / ask / me / if / I / be / tired)",
-        "t": "Sinta asked me if I was tired."
+        "sit": "Chloe asked you, \"Are you tired?\" Report her question with if. (Chloe / ask / me / if / I / be / tired)",
+        "t": "Chloe asked me if I was tired."
       },
       {
         "sit": "Say that you don't know why Reza left early. (I / not / know / why / Reza / leave / early)",
@@ -3758,7 +3758,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Specifically for the verb *hope*, the negative form is always **I hope not** (not *I don't hope so*)."
       },
       {
-        "s": "Raka wanted to try paragliding in Puncak, though none of his friends ___.",
+        "s": "Daniel wanted to try paragliding in Puncak, though none of his friends ___.",
         "a": "did",
         "o": [
           "were",
@@ -3808,7 +3808,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The first sentence uses *I've* (*I have* + V3), so it is agreed with using **So have I**."
       },
       {
-        "s": "Putri isn't keen on horror films, and her husband isn't ___.",
+        "s": "Hannah isn't keen on horror films, and her husband isn't ___.",
         "a": "either",
         "o": [
           "too",
@@ -3828,7 +3828,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The response question for the *past simple* (*left*) is **Did you?**."
       },
       {
-        "s": "We thought Fajar wouldn't accept the job, whereas Sari predicted all along that he ___.",
+        "s": "We thought Ryan wouldn't accept the job, whereas Sari predicted all along that he ___.",
         "a": "would",
         "o": [
           "did",
@@ -3848,7 +3848,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "Like *think*, *expect* is commonly made negative as **I don't expect so** (or *I expect not*)."
       },
       {
-        "s": "'Bima passed his barista exam with top marks.' — 'And ___ Citra!'",
+        "s": "'Liam passed his barista exam with top marks.' — 'And ___ Citra!'",
         "a": "so did",
         "o": [
           "so was",
@@ -3933,8 +3933,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "t": "So do I."
       },
       {
-        "sit": "Nadia can't ride a motorbike, and Rina can't either. Start with Nadia can't ride, and neither. (Nadia / can't / ride, / and / neither / can / Rina)",
-        "t": "Nadia can't ride, and neither can Rina."
+        "sit": "Emma can't ride a motorbike, and Sofia can't either. Start with Emma can't ride, and neither. (Emma / can't / ride, / and / neither / can / Sofia)",
+        "t": "Emma can't ride, and neither can Sofia."
       }
     ]
   },
@@ -3957,7 +3957,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "headingId": "Matching the auxiliary verb and intonation meaning",
         "ruleId": "Repeat the auxiliary verb from the sentence (*is, have, will, can, should*), or use **don't/doesn't/didn't** for *present/past simple*. Falling intonation asks for agreement, while rising intonation checks uncertain facts.",
         "examples": [
-          "Sinta speaks Sundanese at home, doesn't she?",
+          "Chloe speaks Sundanese at home, doesn't she?",
           "They locked the back door before leaving, didn't they?",
           "You couldn't lend me a pen for a second, could you?"
         ]
@@ -4068,7 +4068,7 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "**Nobody** has a negative meaning (taking a positive tag), and its pronoun in the tag is **they**: **did they?**."
       },
       {
-        "s": "Rina and Bayu were at the same high school in Bandung, ___?",
+        "s": "Sofia and Bayu were at the same high school in Bandung, ___?",
         "a": "weren't they",
         "o": [
           "were they",
@@ -4145,8 +4145,8 @@ export const GIU_DATA_038_052: GiuUnitContent[] = [
         "e": "The form *amn't I* is not used in standard English; use **aren't I?**."
       },
       {
-        "w": "Bima never forgets a colleague's birthday, does he?",
-        "r": "Bima never forgets a colleague's birthday, does he?",
+        "w": "Liam never forgets a colleague's birthday, does he?",
+        "r": "Liam never forgets a colleague's birthday, does he?",
         "e": "The sentence is correct: *never* makes the sentence negative, so the tag is positive (*does he?*)."
       },
       {

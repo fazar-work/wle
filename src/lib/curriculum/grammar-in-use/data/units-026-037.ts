@@ -10,7 +10,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "headingId": "can vs (be) able to in various tenses",
         "ruleId": "Use **can + V1** (negative: **can't / cannot**) to express present ability or possibility. Since *can* lacks an infinitive, present perfect, or other modal combination forms, use **(be) able to** in structures like **to be able to**, **have been able to**, or **might be able to**.",
         "examples": [
-          "Rina can speak Japanese fluently because she studied in Osaka.",
+          "Sofia can speak Japanese fluently because she studied in Osaka.",
           "I haven't been able to sleep well over the past few nights.",
           "Applicants must be able to work calmly under pressure."
         ]
@@ -90,7 +90,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "With verbs of the senses like *hear* in the past, we commonly use **could**."
       },
       {
-        "s": "Bima tried resetting the router twice yesterday, but he ___ fix the internet connection.",
+        "s": "Liam tried resetting the router twice yesterday, but he ___ fix the internet connection.",
         "a": "couldn't",
         "o": [
           "can't",
@@ -207,8 +207,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Correct! **Could** is appropriately used for general past ability."
       },
       {
-        "w": "The printer jammed ten minutes before the meeting, but Dewi could fix it in time.",
-        "r": "The printer jammed ten minutes before the meeting, but Dewi was able to fix it in time.",
+        "w": "The printer jammed ten minutes before the meeting, but Grace could fix it in time.",
+        "r": "The printer jammed ten minutes before the meeting, but Grace was able to fix it in time.",
         "e": "Fixing the printer in a specific single event (an affirmative sentence) cannot use *could*; use **was able to** (or *managed to*)."
       },
       {
@@ -244,7 +244,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Dina started learning Mandarin two years ago. Now she speaks it well. (she / can / speak / Mandarin / well)",
+        "sit": "Maya started learning Mandarin two years ago. Now she speaks it well. (she / can / speak / Mandarin / well)",
         "t": "She can speak Mandarin well."
       },
       {
@@ -270,7 +270,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "The driver was able to get through safely."
       },
       {
-        "sit": "Raka's schedule is full today, but maybe he has time to join us tomorrow. (he / might / be able to / join / us / tomorrow)",
+        "sit": "Daniel's schedule is full today, but maybe he has time to join us tomorrow. (he / might / be able to / join / us / tomorrow)",
         "t": "He might be able to join us tomorrow."
       },
       {
@@ -323,8 +323,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "Use **couldn't have + V3** to state that something was completely **impossible** to happen or be done in the past, even if we had wanted to.",
         "examples": [
           "Everything went smoothly at our wedding in Yogyakarta. It couldn't have been better.",
-          "Nadia couldn't have finished the project on time without her team's support.",
-          "Tono was in Makassar on Tuesday, so he couldn't have attended the Jakarta seminar."
+          "Emma couldn't have finished the project on time without her team's support.",
+          "Oliver was in Makassar on Tuesday, so he couldn't have attended the Jakarta seminar."
         ]
       }
     ],
@@ -402,7 +402,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Warnings about present/future possibilities are expressed with **could + V1**."
       },
       {
-        "s": "A: Where is Dimas? The film started ten minutes ago. B: He ___ been delayed at the office.",
+        "s": "A: Where is Ethan? The film started ten minutes ago. B: He ___ been delayed at the office.",
         "a": "could have",
         "o": [
           "could",
@@ -514,9 +514,9 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "To comment on an unchosen past option (*Why did you walk?*), use **could have waited**."
       },
       {
-        "w": "Putri left the office at 4 p.m., so she couldn't hear the 5 p.m. announcement.",
-        "r": "Putri left the office at 4 p.m., so she couldn't have heard the 5 p.m. announcement.",
-        "e": "To conclude that it was impossible for Putri to hear the announcement yesterday/earlier, use **couldn't have heard** (or if it's about past ability directly, *couldn't hear*, but in logical past deduction **couldn't have heard** is correct)."
+        "w": "Hannah left the office at 4 p.m., so she couldn't hear the 5 p.m. announcement.",
+        "r": "Hannah left the office at 4 p.m., so she couldn't have heard the 5 p.m. announcement.",
+        "e": "To conclude that it was impossible for Hannah to hear the announcement yesterday/earlier, use **couldn't have heard** (or if it's about past ability directly, *couldn't hear*, but in logical past deduction **couldn't have heard** is correct)."
       },
       {
         "w": "I'm so hungry right now that I could eat two plates of nasi padang.",
@@ -544,14 +544,14 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "I could sleep for a whole day."
       },
       {
-        "sit": "Nadia paid full price for the laptop, not knowing there was a student discount yesterday. (she / could / use / a student discount)",
+        "sit": "Emma paid full price for the laptop, not knowing there was a student discount yesterday. (she / could / use / a student discount)",
         "t": "She could have used a student discount.",
         "v": [
           "She could've used a student discount."
         ]
       },
       {
-        "sit": "Bima cycled without a helmet on a busy road yesterday. Fortunately, nothing happened. (he / could / hurt / himself / badly)",
+        "sit": "Liam cycled without a helmet on a busy road yesterday. Fortunately, nothing happened. (he / could / hurt / himself / badly)",
         "t": "He could have hurt himself badly.",
         "v": [
           "He could've hurt himself badly."
@@ -572,14 +572,14 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Tono didn't apply for the job last month, even though he had all the qualifications. (he / could / apply / for the job)",
+        "sit": "Oliver didn't apply for the job last month, even though he had all the qualifications. (he / could / apply / for the job)",
         "t": "He could have applied for the job.",
         "v": [
           "He could've applied for the job."
         ]
       },
       {
-        "sit": "Dewi was in Tokyo all last week, so it was impossible for her to attend Friday's meeting. (she / could / not / attend / Friday's meeting)",
+        "sit": "Grace was in Tokyo all last week, so it was impossible for her to attend Friday's meeting. (she / could / not / attend / Friday's meeting)",
         "t": "She couldn't have attended Friday's meeting.",
         "v": [
           "She could not have attended Friday's meeting."
@@ -598,7 +598,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "examples": [
           "You've been driving since dawn. You must be exhausted.",
           "Pak Eko owns three bakeries in Surabaya — business must be going well.",
-          "Rina just had a big bowl of bakso ten minutes ago. She can't be hungry already!"
+          "Sofia just had a big bowl of bakso ten minutes ago. She can't be hungry already!"
         ]
       },
       {
@@ -607,7 +607,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "To make logical conclusions about past events, use **must have + V3** (certainly happened) and **can't have + V3** (certainly didn't happen). Use **must/can't have been -ing** if the action was ongoing at that time.",
         "examples": [
           "Nobody answered the doorbell. They must have gone to the market.",
-          "Fajar walked right past me without saying hello. He can't have seen me.",
+          "Ryan walked right past me without saying hello. He can't have seen me.",
           "Your jacket is soaking wet — you must have been walking without an umbrella."
         ]
       },
@@ -616,7 +616,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "headingId": "couldn't have (done) as an alternative to can't have (done)",
         "ruleId": "For negative past deductions, **couldn't have + V3** can be used instead of **can't have + V3** with the exact same meaning (\"couldn't possibly have done/happened\").",
         "examples": [
-          "Fajar couldn't have seen me — he was looking down at his phone.",
+          "Ryan couldn't have seen me — he was looking down at his phone.",
           "The safe was locked with a biometric scan, so an outsider couldn't have opened it.",
           "Mira couldn't have written this rude comment; it's not her style at all."
         ]
@@ -666,18 +666,18 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "The puddles this morning are strong evidence that it must have rained heavily last night (**must have + V3**)."
       },
       {
-        "s": "Raka was with us in Medan all day yesterday, so you ___ seen him at Grand Indonesia.",
+        "s": "Daniel was with us in Medan all day yesterday, so you ___ seen him at Grand Indonesia.",
         "a": "can't have",
         "o": [
           "must have",
           "mustn't have",
           "can't"
         ],
-        "e": "Since Raka was in Medan yesterday, it's impossible that you saw him in Jakarta (**can't have seen**)."
+        "e": "Since Daniel was in Medan yesterday, it's impossible that you saw him in Jakarta (**can't have seen**)."
       },
       {
-        "c": "You see Nadia through the glass wall of the boardroom talking to clients.",
-        "s": "Nadia isn't at her desk right now — she ___ having a meeting with the clients.",
+        "c": "You see Emma through the glass wall of the boardroom talking to clients.",
+        "s": "Emma isn't at her desk right now — she ___ having a meeting with the clients.",
         "a": "must be",
         "o": [
           "can't be",
@@ -697,7 +697,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "We are sure his age can't possibly be sixty, so use **can't**."
       },
       {
-        "s": "Sinta passed the advanced Mandarin exam on her first try. She ___ studied really hard.",
+        "s": "Chloe passed the advanced Mandarin exam on her first try. She ___ studied really hard.",
         "a": "must have",
         "o": [
           "can't have",
@@ -748,7 +748,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "An item only two days old can't possibly be broken already; use **can't**."
       },
       {
-        "s": "Tono looked completely blank when you made that pun. He ___ understood the joke.",
+        "s": "Oliver looked completely blank when you made that pun. He ___ understood the joke.",
         "a": "can't have",
         "o": [
           "must have",
@@ -800,13 +800,13 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "To say \"that can't be Anton\", use **can't be**, not *mustn't be*."
       },
       {
-        "w": "Dina didn't reply to the group chat last night. She must fell asleep early.",
-        "r": "Dina didn't reply to the group chat last night. She must have fallen asleep early.",
+        "w": "Maya didn't reply to the group chat last night. She must fell asleep early.",
+        "r": "Maya didn't reply to the group chat last night. She must have fallen asleep early.",
         "e": "Deductions about the past (*last night*) must use the **must have + V3** pattern (*must have fallen*)."
       },
       {
-        "w": "Budi can't have forgotten the meeting — I reminded him just half an hour ago.",
-        "r": "Budi can't have forgotten the meeting — I reminded him just half an hour ago.",
+        "w": "Lucas can't have forgotten the meeting — I reminded him just half an hour ago.",
+        "r": "Lucas can't have forgotten the meeting — I reminded him just half an hour ago.",
         "e": "Correct! **Can't have + V3** is correct for expressing past impossibility."
       },
       {
@@ -850,7 +850,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Lina waved right in front of Bagas, but he walked past without reacting. (he / can't / see / her)",
+        "sit": "Lina waved right in front of Noah, but he walked past without reacting. (he / can't / see / her)",
         "t": "He can't have seen her.",
         "v": [
           "He cannot have seen her.",
@@ -866,7 +866,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "Their coffee must be really good."
       },
       {
-        "sit": "Putri left her phone on silent, so it was impossible for her to hear your call earlier. (she / could / not / hear / your call)",
+        "sit": "Hannah left her phone on silent, so it was impossible for her to hear your call earlier. (she / could / not / hear / your call)",
         "t": "She couldn't have heard your call.",
         "v": [
           "She could not have heard your call.",
@@ -890,7 +890,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "examples": [
           "Ask Pak Danu — he might know the Wi-Fi password for the guest network.",
           "Don't ring the bell; the baby may be sleeping right now.",
-          "Maybe Rina is stuck in traffic. (= Rina may be stuck in traffic.)"
+          "Maybe Sofia is stuck in traffic. (= Sofia may be stuck in traffic.)"
         ]
       },
       {
@@ -916,14 +916,14 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "might not / may not (perhaps not)",
-      "leftExample": "Bagas might not have read your message yet — he's been busy all morning.",
+      "leftExample": "Noah might not have read your message yet — he's been busy all morning.",
       "rightLabel": "couldn't (completely impossible)",
-      "rightExample": "Bagas couldn't have read your message — his phone broke yesterday.",
+      "rightExample": "Noah couldn't have read your message — his phone broke yesterday.",
       "noteId": "**Might not / may not** expresses uncertainty (\"could be not yet / not\"), while **couldn't** expresses complete certainty that something is impossible."
     },
     "pitfall": {
-      "wrong": "Don't disturb Fajar — he maybe having an online interview right now.",
-      "right": "Don't disturb Fajar — he may be having an online interview right now.",
+      "wrong": "Don't disturb Ryan — he maybe having an online interview right now.",
+      "right": "Don't disturb Ryan — he may be having an online interview right now.",
       "whyId": "*Maybe* (one word) is an adverb and cannot be the main verb. After the subject *he*, use the modal + verb **may be** (two words)."
     },
     "gaps": [
@@ -938,7 +938,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Before *waiting*, a modal + *be* is needed, which is **may be** (two words, not *maybe*)."
       },
       {
-        "s": "___ Dina is working from a coffee shop today because her apartment Wi-Fi is down.",
+        "s": "___ Maya is working from a coffee shop today because her apartment Wi-Fi is down.",
         "a": "Maybe",
         "o": [
           "May be",
@@ -1037,7 +1037,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
       },
       {
         "c": "The parcel hasn't arrived yet; perhaps the courier gave it to your neighbour.",
-        "s": "Let's ask Bu Dewi next door — the courier ___ left the parcel with her.",
+        "s": "Let's ask Bu Grace next door — the courier ___ left the parcel with her.",
         "a": "might have",
         "o": [
           "might",
@@ -1112,8 +1112,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Correct! **May have + V3** is used for possibilities that happened in the past."
       },
       {
-        "w": "Tono wasn't in class yesterday — he might be ill yesterday.",
-        "r": "Tono wasn't in class yesterday — he might have been ill yesterday.",
+        "w": "Oliver wasn't in class yesterday — he might be ill yesterday.",
+        "r": "Oliver wasn't in class yesterday — he might have been ill yesterday.",
         "e": "Since the time is yesterday (*yesterday*), use the past form **might have been**, not *might be*."
       },
       {
@@ -1134,14 +1134,14 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "You don't know where Fajar is right now. Perhaps he is having lunch downstairs. (he / might / be / having lunch / downstairs)",
+        "sit": "You don't know where Ryan is right now. Perhaps he is having lunch downstairs. (he / might / be / having lunch / downstairs)",
         "t": "He might be having lunch downstairs.",
         "v": [
           "He may be having lunch downstairs."
         ]
       },
       {
-        "sit": "Sinta hasn't replied to your message yet. Perhaps she hasn't seen it. (she / might / not / see / your message / yet)",
+        "sit": "Chloe hasn't replied to your message yet. Perhaps she hasn't seen it. (she / might / not / see / your message / yet)",
         "t": "She might not have seen your message yet.",
         "v": [
           "She may not have seen your message yet."
@@ -1211,7 +1211,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "Use **may/might be + -ing** for future activities or plans that are just possibilities (compare this with *I'm doing* for fixed plans).",
         "examples": [
           "I'm flying to Makassar on Monday (sudah pasti), and I might be extending my stay until Saturday (belum pasti).",
-          "Don't call Raka at 8 p.m. tomorrow — he may be playing futsal with his colleagues."
+          "Don't call Daniel at 8 p.m. tomorrow — he may be playing futsal with his colleagues."
         ]
       },
       {
@@ -1279,8 +1279,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "For a negative future possibility (\"might not arrive before 8 o'clock\"), use **might not**."
       },
       {
-        "c": "Nadia hopes to travel next week, though her leave request hasn't been approved yet.",
-        "s": "Nadia ___ flying to Lombok next Wednesday if her manager signs her leave form.",
+        "c": "Emma hopes to travel next week, though her leave request hasn't been approved yet.",
+        "s": "Emma ___ flying to Lombok next Wednesday if her manager signs her leave form.",
         "a": "might be",
         "o": [
           "is",
@@ -1351,7 +1351,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "The possibility of a medical procedure next year is expressed with **may + base verb**."
       },
       {
-        "c": "Pak Budi's lunch schedule tomorrow isn't confirmed yet, just a possibility.",
+        "c": "Pak Lucas's lunch schedule tomorrow isn't confirmed yet, just a possibility.",
         "s": "Try calling before noon tomorrow — between 12 and 1 p.m. he ___ having lunch with clients.",
         "a": "might be",
         "o": [
@@ -1440,8 +1440,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "The expression **might as well** is followed directly by the base verb (**come**) without *to*."
       },
       {
-        "w": "Sinta may not join the badminton session tomorrow if her knee still hurts.",
-        "r": "Sinta may not join the badminton session tomorrow if her knee still hurts.",
+        "w": "Chloe may not join the badminton session tomorrow if her knee still hurts.",
+        "r": "Chloe may not join the badminton session tomorrow if her knee still hurts.",
         "e": "That's right! This is a real condition for tomorrow (*if her knee still hurts*), so **may not join** is correct."
       }
     ],
@@ -1649,7 +1649,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Enthusiastic recommendations stemming from a speaker's personal feelings naturally use **must**."
       },
       {
-        "s": "Fajar works as an early-morning radio host, so he ___ wake up at 4 a.m. on weekdays.",
+        "s": "Ryan works as an early-morning radio host, so he ___ wake up at 4 a.m. on weekdays.",
         "a": "has to",
         "o": [
           "have to",
@@ -1726,8 +1726,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Free shipping means \"don't have to pay\" (**don't have to**), not forbidden to pay (*mustn't*)."
       },
       {
-        "w": "Does Bima have to work shifts at the hospital every weekend?",
-        "r": "Does Bima have to work shifts at the hospital every weekend?",
+        "w": "Does Liam have to work shifts at the hospital every weekend?",
+        "r": "Does Liam have to work shifts at the hospital every weekend?",
         "e": "That's correct! Third-person singular questions with *have to* use **Does ... have to + V1?**"
       },
       {
@@ -1783,7 +1783,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "Drivers will have to take a detour."
       },
       {
-        "sit": "Ask Rina how long waiting at the clinic was necessary yesterday. (how long / did / you / have to / wait / yesterday)",
+        "sit": "Ask Sofia how long waiting at the clinic was necessary yesterday. (how long / did / you / have to / wait / yesterday)",
         "t": "How long did you have to wait yesterday?"
       },
       {
@@ -1817,7 +1817,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "examples": [
           "We've got plenty of time before check-in — we needn't rush.",
           "We don't need to rush because boarding starts in an hour.",
-          "Dina needn't bring a towel; the swimming club provides clean ones."
+          "Maya needn't bring a towel; the swimming club provides clean ones."
         ]
       },
       {
@@ -1825,7 +1825,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "headingId": "needn't have (done): done unnecessarily, resulting in a waste of effort",
         "ruleId": "Use **needn't have + V3** when someone **already did** something in the past, but later realized it was actually unnecessary.",
         "examples": [
-          "Raka brought a thick winter coat to Bali — he needn't have packed it!",
+          "Daniel brought a thick winter coat to Bali — he needn't have packed it!",
           "I ran all the way to the platform, only to find the train delayed by half an hour. I needn't have run."
         ]
       },
@@ -1835,7 +1835,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "**Didn't need to + V1** states that something was not necessary in the past (and usually we knew this from the start, so **we didn't do it**). Conversely, **needn't have + V3** emphasizes that the action **was already done** pointlessly.",
         "examples": [
           "Everything was included in the tour package, so we didn't need to pay extra. (Kami tidak membayar ekstra.)",
-          "Bima paid for travel insurance twice by mistake — he needn't have bought the second policy! (Ia terlanjur membelinya.)"
+          "Liam paid for travel insurance twice by mistake — he needn't have bought the second policy! (Ia terlanjur membelinya.)"
         ]
       }
     ],
@@ -1903,14 +1903,14 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "No need to wash the pans tonight because they will be washed tomorrow morning (**don't need to**)."
       },
       {
-        "s": "Sinta reserved a table two weeks early, yet the restaurant was nearly empty — she ___ bothered.",
+        "s": "Chloe reserved a table two weeks early, yet the restaurant was nearly empty — she ___ bothered.",
         "a": "needn't have",
         "o": [
           "didn't need to",
           "mustn't have",
           "don't need to"
         ],
-        "e": "Sinta went to the trouble of booking far in advance even though it was empty (**needn't have bothered**)."
+        "e": "Chloe went to the trouble of booking far in advance even though it was empty (**needn't have bothered**)."
       },
       {
         "s": "My uncle met us at Juanda Airport, so we ___ take an airport taxi to town.",
@@ -2030,8 +2030,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Parking in the ambulance lane is strictly prohibited; use **mustn't**, not *needn't*."
       },
       {
-        "w": "Tono bought extra chairs for the party, though half the guests stood in the garden — he needn't have bought them.",
-        "r": "Tono bought extra chairs for the party, though half the guests stood in the garden — he needn't have bought them.",
+        "w": "Oliver bought extra chairs for the party, though half the guests stood in the garden — he needn't have bought them.",
+        "r": "Oliver bought extra chairs for the party, though half the guests stood in the garden — he needn't have bought them.",
         "e": "Correct! **Needn't have bought** is right for an item that was bought but turned out to be unused."
       },
       {
@@ -2062,7 +2062,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Dina cooked dinner for six people, and then three guests cancelled. (she / needn't / cook / so much food)",
+        "sit": "Maya cooked dinner for six people, and then three guests cancelled. (she / needn't / cook / so much food)",
         "t": "She needn't have cooked so much food."
       },
       {
@@ -2073,7 +2073,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Bima watered the garden for half an hour, and ten minutes later heavy rain started pouring. (he / needn't / water / the garden)",
+        "sit": "Liam watered the garden for half an hour, and ten minutes later heavy rain started pouring. (he / needn't / water / the garden)",
         "t": "He needn't have watered the garden."
       },
       {
@@ -2085,7 +2085,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Raka brought his umbrella to Surabaya, and it was sunny all week. (he / needn't / bring / his umbrella)",
+        "sit": "Daniel brought his umbrella to Surabaya, and it was sunny all week. (he / needn't / bring / his umbrella)",
         "t": "He needn't have brought his umbrella."
       },
       {
@@ -2107,7 +2107,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "Use **should + V1** (negative: **shouldn't + V1**) to say that something is a good or wise thing to do (not as strong as *must*). In natural English, use **I don't think ... should ...** (more common than *I think ... shouldn't*) and **Do you think I should ...?**",
         "examples": [
           "You've been staring at your monitor for hours — you should rest your eyes.",
-          "I don't think Bagas should buy that second-hand car without a mechanic checking it.",
+          "I don't think Noah should buy that second-hand car without a mechanic checking it.",
           "Do you think I should wear formal batik to the dinner reception?"
         ]
       },
@@ -2275,7 +2275,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "General advice about what shouldn't be done uses **shouldn't + V1**."
       },
       {
-        "s": "That joke embarrassed Budi. You really ___ to have said that in front of the clients.",
+        "s": "That joke embarrassed Lucas. You really ___ to have said that in front of the clients.",
         "a": "ought not",
         "o": [
           "shouldn't",
@@ -2285,7 +2285,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Because it is followed by **to have said**, the correct negative form is **ought not** (*ought not to have said*)."
       },
       {
-        "s": "Dina has rehearsed her presentation thoroughly, so tomorrow's pitch ___ go very smoothly.",
+        "s": "Maya has rehearsed her presentation thoroughly, so tomorrow's pitch ___ go very smoothly.",
         "a": "should",
         "o": [
           "should have",
@@ -2337,8 +2337,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "Correct! **Should have + V3** accurately expresses regret for something forgotten to be done."
       },
       {
-        "w": "Raka missed his flight this morning. He should have woke up earlier.",
-        "r": "Raka missed his flight this morning. He should have woken up earlier.",
+        "w": "Daniel missed his flight this morning. He should have woke up earlier.",
+        "r": "Daniel missed his flight this morning. He should have woken up earlier.",
         "e": "After **should have**, use the correct *past participle* (**V3**), which is **woken** (not the V2 *woke*)."
       },
       {
@@ -2382,7 +2382,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "The courier should be here soon."
       },
       {
-        "sit": "Nadia has trained hard for months, so passing the test will probably be easy. (she / should / pass / the test / easily)",
+        "sit": "Emma has trained hard for months, so passing the test will probably be easy. (she / should / pass / the test / easily)",
         "t": "She should pass the test easily."
       },
       {
@@ -2401,7 +2401,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "After **suggest, insist, recommend, demand, propose**, use the clause **that + subject + (should) + base verb** (*insisted that he should apologise* / *insisted that he apologise*). Remember the golden rule for **suggest**: we can use **suggest + -ing** or **suggest that ...**, but **NEVER** *suggest somebody to do*.",
         "examples": [
           "The doctor insisted that Pak Eko should cut down on sugary drinks.",
-          "Rina suggested taking the MRT instead of ordering a taxi. (BUKAN suggested us to take)",
+          "Sofia suggested taking the MRT instead of ordering a taxi. (BUKAN suggested us to take)",
           "Our mentor recommended that we apply for the startup incubator."
         ]
       },
@@ -2435,9 +2435,9 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "suggest that ... (should) do / suggest -ing",
-      "leftExample": "Bima suggested that we should meet at 9 a.m. / Bima suggested meeting at 9 a.m.",
+      "leftExample": "Liam suggested that we should meet at 9 a.m. / Liam suggested meeting at 9 a.m.",
       "rightLabel": "advise / ask / tell somebody to do",
-      "rightExample": "Bima advised us to meet at 9 a.m.",
+      "rightExample": "Liam advised us to meet at 9 a.m.",
       "noteId": "The verbs *advise/tell/ask* can be followed by **object + to V1**, but **suggest** and **insist** CANNOT — use **that + subject + (should) V1** or **-ing** instead."
     },
     "pitfall": {
@@ -2447,7 +2447,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Since the seafood restaurant was full, Fajar suggested ___ grilled fish at the night market instead.",
+        "s": "Since the seafood restaurant was full, Ryan suggested ___ grilled fish at the night market instead.",
         "a": "eating",
         "o": [
           "to eat",
@@ -2599,8 +2599,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Sinta suggested going to the art exhibition on Sunday morning.",
-        "r": "Sinta suggested going to the art exhibition on Sunday morning.",
+        "w": "Chloe suggested going to the art exhibition on Sunday morning.",
+        "r": "Chloe suggested going to the art exhibition on Sunday morning.",
         "e": "Correct! **Suggest + -ing** is a standard and natural structure."
       },
       {
@@ -2634,8 +2634,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "In the standard clause pattern from Murphy Unit 34, use **recommended that we should take** (avoid *recommended us to*)."
       },
       {
-        "w": "If Raka should drop by this afternoon, tell him his parcel is on the kitchen table.",
-        "r": "If Raka should drop by this afternoon, tell him his parcel is on the kitchen table.",
+        "w": "If Daniel should drop by this afternoon, tell him his parcel is on the kitchen table.",
+        "r": "If Daniel should drop by this afternoon, tell him his parcel is on the kitchen table.",
         "e": "Correct! **If ... should + base verb** expresses a possibility that may or may not happen."
       }
     ],
@@ -2648,8 +2648,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Rina proposed going by commuter train. Use \"suggested + -ing\". (Rina / suggest / take / the commuter train)",
-        "t": "Rina suggested taking the commuter train."
+        "sit": "Sofia proposed going by commuter train. Use \"suggested + -ing\". (Sofia / suggest / take / the commuter train)",
+        "t": "Sofia suggested taking the commuter train."
       },
       {
         "sit": "Your mentor proposed that you apply for the grant. Use \"suggested that ... should\". (she / suggest / that / I / should / apply / for the grant)",
@@ -2678,8 +2678,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "If Bima happens to phone, ask your sister to take a message. Use \"if ... should\". (if / Bima / should / phone, / please / take / a message)",
-        "t": "If Bima should phone, please take a message."
+        "sit": "If Liam happens to phone, ask your sister to take a message. Use \"if ... should\". (if / Liam / should / phone, / please / take / a message)",
+        "t": "If Liam should phone, please take a message."
       },
       {
         "sit": "Advise your friend not to walk alone there at night using \"I shouldn't\". (I / shouldn't / walk / alone / there / at night)",
@@ -2869,7 +2869,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "The **It's time for somebody ...** pattern is always followed by **to + V1** (*to return*)."
       },
       {
-        "s": "Bima is twenty-seven and has a good salary — it's about time he ___ paying his own bills.",
+        "s": "Liam is twenty-seven and has a good salary — it's about time he ___ paying his own bills.",
         "a": "started",
         "o": [
           "starts",
@@ -3009,7 +3009,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "ruleId": "Use **would have + V3** (**wouldn't have + V3**) when imagining what would have happened in the past if things had been different (even though they didn't actually happen).",
         "examples": [
           "Why didn't you call me from the station? I would have picked you up!",
-          "Nadia helped us organise everything — the event wouldn't have succeeded without her."
+          "Emma helped us organise everything — the event wouldn't have succeeded without her."
         ]
       },
       {
@@ -3017,8 +3017,8 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "headingId": "would as the past of will & wouldn't (= to refuse)",
         "ruleId": "**Would** is the past form of *will* in reported speech (*She said she would call*). Also, **wouldn't + V1** means someone (or something) **refused / was unwilling** to do something in the past.",
         "examples": [
-          "Tono promised he would send the revised design before five o'clock.",
-          "I tried to calm Fajar down, but he wouldn't listen to anyone.",
+          "Oliver promised he would send the revised design before five o'clock.",
+          "I tried to calm Ryan down, but he wouldn't listen to anyone.",
           "The car door was jammed and simply wouldn't open."
         ]
       },
@@ -3034,9 +3034,9 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "would do (present hypothetical)",
-      "leftExample": "I don't have Pak Budi's number; otherwise, I would call him right now.",
+      "leftExample": "I don't have Pak Lucas's number; otherwise, I would call him right now.",
       "rightLabel": "would have done (past hypothetical)",
-      "rightExample": "I didn't have Pak Budi's number yesterday; otherwise, I would have called him.",
+      "rightExample": "I didn't have Pak Lucas's number yesterday; otherwise, I would have called him.",
       "noteId": "Use **would + V1** for present/future hypothetical scenarios, and **would have + V3** for past hypothetical scenarios that have already passed."
     },
     "pitfall": {
@@ -3157,7 +3157,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "e": "A past conditional (*If I'd known*) pairs with **wouldn't have + V3**."
       },
       {
-        "s": "Nadia assured the client yesterday that the rain ___ delay Friday's delivery.",
+        "s": "Emma assured the client yesterday that the rain ___ delay Friday's delivery.",
         "a": "wouldn't",
         "o": [
           "won't",
@@ -3262,7 +3262,7 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Raka gave his brother advice, and his brother refused to listen to him. (his brother / would / not / listen / to him)",
+        "sit": "Daniel gave his brother advice, and his brother refused to listen to him. (his brother / would / not / listen / to him)",
         "t": "His brother wouldn't listen to him.",
         "v": [
           "His brother would not listen to him."
@@ -3284,10 +3284,10 @@ export const GIU_DATA_026_037: GiuUnitContent[] = [
         "t": "We used to live in Semarang."
       },
       {
-        "sit": "Nobody told you it was Dimas's birthday last week; otherwise, calling him was certain. (I / would / call / Dimas / on his birthday)",
-        "t": "I would have called Dimas on his birthday.",
+        "sit": "Nobody told you it was Ethan's birthday last week; otherwise, calling him was certain. (I / would / call / Ethan / on his birthday)",
+        "t": "I would have called Ethan on his birthday.",
         "v": [
-          "I'd have called Dimas on his birthday."
+          "I'd have called Ethan on his birthday."
         ]
       }
     ]

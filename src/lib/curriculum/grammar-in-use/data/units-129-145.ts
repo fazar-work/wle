@@ -22,7 +22,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "examples": [
           "Engineers are still investigating the exact cause of the power outage.",
           "One big advantage of living near the commuter line is saving travel time.",
-          "Raka framed an old photograph of his grandparents' shop in Malang."
+          "Daniel framed an old photograph of his grandparents' shop in Malang."
         ]
       },
       {
@@ -221,8 +221,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "The sentence is correct: a decrease in is followed by the thing that decreases."
       },
       {
-        "w": "Tono has a friendly relationship between all his colleagues.",
-        "r": "Tono has a friendly relationship with all his colleagues.",
+        "w": "Oliver has a friendly relationship between all his colleagues.",
+        "r": "Oliver has a friendly relationship with all his colleagues.",
         "e": "A person's relationship with another party uses relationship with, not between."
       },
       {
@@ -299,7 +299,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "ruleId": "Use **angry / annoyed / upset about something** for situations, but **with somebody (for doing something)** for people. Use **excited / worried / nervous about** for things on your mind, and **pleased / satisfied / delighted / disappointed with** for results or items received.",
         "examples": [
           "Commuters were annoyed about the twenty-minute signal delay.",
-          "Nadia was upset with her brother for borrowing her helmet without asking.",
+          "Emma was upset with her brother for borrowing her helmet without asking.",
           "Are you happy with the colour of the new curtains?"
         ]
       },
@@ -338,14 +338,14 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "It was very thoughtful ___ Ayu to bring ginger tea when I had a sore throat.",
+        "s": "It was very thoughtful ___ Lily to bring ginger tea when I had a sore throat.",
         "a": "of",
         "o": [
           "to",
           "with",
           "for"
         ],
-        "e": "The pattern It was + adjective + of somebody to do something evaluates the kindness of Ayu's action."
+        "e": "The pattern It was + adjective + of somebody to do something evaluates the kindness of Lily's action."
       },
       {
         "s": "Front-desk officers must stay polite ___ visitors even during busy hours.",
@@ -439,8 +439,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Satisfied with service or results uses satisfied with."
       },
       {
-        "c": "Poor Bagas caught the flu right before his holiday to Lombok.",
-        "s": "We all felt really sorry ___ Bagas when he had to cancel his trip.",
+        "c": "Poor Noah caught the flu right before his holiday to Lombok.",
+        "s": "We all felt really sorry ___ Noah when he had to cancel his trip.",
         "a": "for",
         "o": [
           "about",
@@ -562,8 +562,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say that Dina was mad at Edo yesterday. (Dina / be / angry / Edo / yesterday)",
-        "t": "Dina was angry with Edo yesterday."
+        "sit": "Say that Maya was mad at Edo yesterday. (Maya / be / angry / Edo / yesterday)",
+        "t": "Maya was angry with Edo yesterday."
       }
     ]
   },
@@ -597,7 +597,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "ruleId": "For skill levels, use **good / bad / brilliant / hopeless at ...**. For marriage and similarity, use **married / engaged to** (not *with*), **similar to**, and **different from** (or **to**).",
         "examples": [
           "Yoga is surprisingly good at calming crying toddlers.",
-          "Putri is engaged to a marine biologist from Ambon.",
+          "Hannah is engaged to a marine biologist from Ambon.",
           "Spoken Indonesian in Jakarta is quite different from formal textbook style."
         ]
       },
@@ -833,18 +833,18 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say that Bima handles customer complaints. (Bima / be / responsible / customer complaints)",
-        "t": "Bima is responsible for customer complaints."
+        "sit": "Say that Liam handles customer complaints. (Liam / be / responsible / customer complaints)",
+        "t": "Liam is responsible for customer complaints."
       },
       {
         "sit": "Say your tablet looks almost like hers. (my tablet / be / very similar / hers)",
         "t": "My tablet is very similar to hers."
       },
       {
-        "sit": "Say that Nadia is not fond of horror movies. (Nadia / be / not keen / horror movies)",
-        "t": "Nadia isn't keen on horror movies.",
+        "sit": "Say that Emma is not fond of horror movies. (Emma / be / not keen / horror movies)",
+        "t": "Emma isn't keen on horror movies.",
         "v": [
-          "Nadia is not keen on horror movies."
+          "Emma is not keen on horror movies."
         ]
       }
     ]
@@ -1115,12 +1115,12 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Pass the marker so Dina can catch it. (throw / the marker / Dina)",
-        "t": "Throw the marker to Dina."
+        "sit": "Pass the marker so Maya can catch it. (throw / the marker / Maya)",
+        "t": "Throw the marker to Maya."
       },
       {
-        "sit": "Say that Raka said sorry to his neighbour. (Raka / apologise / his neighbour)",
-        "t": "Raka apologised to his neighbour."
+        "sit": "Say that Daniel said sorry to his neighbour. (Daniel / apologise / his neighbour)",
+        "t": "Daniel apologised to his neighbour."
       },
       {
         "sit": "Tell someone not to yell angrily at the waiter. (do not / shout / the waiter)",
@@ -1181,9 +1181,9 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "look for",
-      "leftExample": "Rina is looking for an affordable flat near her office.",
+      "leftExample": "Sofia is looking for an affordable flat near her office.",
       "rightLabel": "look after",
-      "rightExample": "Rina looks after her baby nephew every Saturday afternoon.",
+      "rightExample": "Sofia looks after her baby nephew every Saturday afternoon.",
       "noteId": "Look for means to search for something you haven't found yet, while look after means to take care of or look after someone."
     },
     "pitfall": {
@@ -1203,7 +1203,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Taking action to solve a problem uses do something about something."
       },
       {
-        "s": "Bima only cares ___ winning the tournament, not enjoying the game.",
+        "s": "Liam only cares ___ winning the tournament, not enjoying the game.",
         "a": "about",
         "o": [
           "for",
@@ -1325,7 +1325,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Unlike the verb discuss, the noun a discussion is followed by about."
       },
       {
-        "s": "Nadia quit her corporate job to care ___ her recovering father at home.",
+        "s": "Emma quit her corporate job to care ___ her recovering father at home.",
         "a": "for",
         "o": [
           "about",
@@ -1471,8 +1471,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
       "noteId": "Remind about keeps a task or schedule from being forgotten, while remind of evokes memories or shows similarity."
     },
     "pitfall": {
-      "wrong": "I haven't heard about Fajar all week — maybe his phone is broken.",
-      "right": "I haven't heard from Fajar all week — maybe his phone is broken.",
+      "wrong": "I haven't heard about Ryan all week — maybe his phone is broken.",
+      "right": "I haven't heard from Ryan all week — maybe his phone is broken.",
       "whyId": "If you mean receiving a direct message or phone call from the person, use hear from somebody, not hear about."
     },
     "gaps": [
@@ -1488,8 +1488,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Knowing about the existence or name of a figure uses hear of."
       },
       {
-        "c": "Nadia moved to Osaka two months ago and texts us every Sunday.",
-        "s": "We last heard ___ Nadia on Sunday evening.",
+        "c": "Emma moved to Osaka two months ago and texts us every Sunday.",
+        "s": "We last heard ___ Emma on Sunday evening.",
         "a": "from",
         "o": [
           "of",
@@ -1673,8 +1673,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "What did you think of the new café?"
       },
       {
-        "sit": "Say that you received a message from Sinta yesterday. (I / hear / Sinta / yesterday)",
-        "t": "I heard from Sinta yesterday."
+        "sit": "Say that you received a message from Chloe yesterday. (I / hear / Chloe / yesterday)",
+        "t": "I heard from Chloe yesterday."
       },
       {
         "sit": "Say this melody makes you remember your childhood. (this melody / remind / me / my childhood)",
@@ -1749,7 +1749,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "headingId": "Verb + on (depend, rely, live, congratulate)",
         "ruleId": "Use **on** after **depend / rely**, **live on** (surviving on a certain amount of money or basic food types), as well as **congratulate / compliment somebody on ...**.",
         "examples": [
-          "You can always rely on Mbak Dewi to finish reports ahead of schedule.",
+          "You can always rely on Mbak Grace to finish reports ahead of schedule.",
           "When he was an intern, he practically lived on rice and fried eggs.",
           "We all congratulated Hendra on his promotion to branch manager."
         ]
@@ -1969,12 +1969,12 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "You can rely on Dito in emergencies."
       },
       {
-        "sit": "Say Pak Budi has frequent asthma attacks. (Pak Budi / suffer / asthma)",
-        "t": "Pak Budi suffers from asthma."
+        "sit": "Say Pak Lucas has frequent asthma attacks. (Pak Lucas / suffer / asthma)",
+        "t": "Pak Lucas suffers from asthma."
       },
       {
-        "sit": "Say nobody held Rina responsible for the mistake. (nobody / blame / Rina / the mistake)",
-        "t": "Nobody blamed Rina for the mistake."
+        "sit": "Say nobody held Sofia responsible for the mistake. (nobody / blame / Sofia / the mistake)",
+        "t": "Nobody blamed Sofia for the mistake."
       },
       {
         "sit": "Remind yourself to settle the water bill today. (I / must / pay / the water bill / today)",
@@ -2026,7 +2026,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "examples": [
           "What happened to the mango tree that used to stand here?",
           "Most of my coworkers prefer brewed coffee to instant sachets.",
-          "Ibu Sinta insisted on wrapping leftover food for us to take home."
+          "Ibu Chloe insisted on wrapping leftover food for us to take home."
         ]
       }
     ],
@@ -2034,7 +2034,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
       "leftLabel": "believe in",
       "leftExample": "Do you believe in ghosts and urban legends?",
       "rightLabel": "believe (without in)",
-      "rightExample": "I believe Raka — he has never lied to us.",
+      "rightExample": "I believe Daniel — he has never lied to us.",
       "noteId": "Believe in expresses belief in the existence or value of something, whereas believe directly means trusting that someone's words are honest/true."
     },
     "pitfall": {
@@ -2237,8 +2237,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "I prefer tea to coffee."
       },
       {
-        "sit": "Ask what occurred to Dimas's glasses. (what / happen / Dimas's glasses)",
-        "t": "What happened to Dimas's glasses?"
+        "sit": "Ask what occurred to Ethan's glasses. (what / happen / Ethan's glasses)",
+        "t": "What happened to Ethan's glasses?"
       },
       {
         "sit": "Say Lara finally managed to fix the printer. (Lara / succeed / fixing the printer)",
@@ -2249,8 +2249,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "Fill the jug with cold water."
       },
       {
-        "sit": "Say Bima refused to rest and kept driving. (Bima / insist / driving / alone)",
-        "t": "Bima insisted on driving alone."
+        "sit": "Say Liam refused to rest and kept driving. (Liam / insist / driving / alone)",
+        "t": "Liam insisted on driving alone."
       },
       {
         "sit": "Say the teacher divided the class into pairs. (the teacher / split / the class / pairs)",
@@ -2304,7 +2304,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "ruleId": "With three-word phrasal verbs like **look forward to**, **keep up with**, **get on with**, and **run out of**, the object (including pronouns!) is always placed **at the very end** after the preposition.",
         "examples": [
           "We're really looking forward to our long weekend in Belitung.",
-          "Dina walks so briskly that I can barely keep up with her."
+          "Maya walks so briskly that I can barely keep up with her."
         ]
       }
     ],
@@ -2494,8 +2494,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "The sentence is correct and natural."
       },
       {
-        "w": "Rina runs so fast that her brother can't keep with her up.",
-        "r": "Rina runs so fast that her brother can't keep up with her.",
+        "w": "Sofia runs so fast that her brother can't keep with her up.",
+        "r": "Sofia runs so fast that her brother can't keep up with her.",
         "e": "In the three-word phrasal verb keep up with, the word order must not be separated by a pronoun."
       },
       {
@@ -2637,7 +2637,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Being locked outside so you cannot get in uses lock oneself out."
       },
       {
-        "s": "Everyone else was singing around the campfire, so Bagas shyly joined ___.",
+        "s": "Everyone else was singing around the campfire, so Noah shyly joined ___.",
         "a": "in",
         "o": [
           "on",
@@ -2749,8 +2749,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "The sentence is correct: check out of a hotel/resort."
       },
       {
-        "w": "Fajar tried to get away of doing his share of the dishes.",
-        "r": "Fajar tried to get out of doing his share of the dishes.",
+        "w": "Ryan tried to get away of doing his share of the dishes.",
+        "r": "Ryan tried to get out of doing his share of the dishes.",
         "e": "Avoiding a task uses get out of doing something."
       },
       {
@@ -2850,7 +2850,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "headingId": "Three main meanings of work out",
         "ruleId": "**Work out** can mean (1) to do physical exercise, (2) to end or go well (**hope things work out**), or (3) to calculate an amount or find a solution to a problem (**work out the cost**).",
         "examples": [
-          "Dimas works out at the neighbourhood gym three mornings a week.",
+          "Ethan works out at the neighbourhood gym three mornings a week.",
           "Have you worked out how much each person owes for dinner?",
           "Moving to a new city was scary at first, but everything worked out fine."
         ]
@@ -2861,7 +2861,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "ruleId": "**Carry out** to conduct research, instructions, or investigations; **fall out (with somebody)** to argue until a relationship becomes strained; **find out** to get information; **give / hand out** to distribute; and **point out** to show a fact so that people notice it.",
         "examples": [
           "Researchers carried out a survey of five hundred commuter-line users.",
-          "Nadia pointed out a small calculation error on page four.",
+          "Emma pointed out a small calculation error on page four.",
           "Did you ever find out who sent those anonymous flowers?"
         ]
       },
@@ -2930,7 +2930,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Carry out is used to conduct exercises, surveys, or experiments."
       },
       {
-        "s": "Tono and his business partner fell ___ over how to split the profits.",
+        "s": "Oliver and his business partner fell ___ over how to split the profits.",
         "a": "out",
         "o": [
           "off",
@@ -3108,8 +3108,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say Raka exercises at home every Tuesday. (Raka / work / out / at home / every Tuesday)",
-        "t": "Raka works out at home every Tuesday."
+        "sit": "Say Daniel exercises at home every Tuesday. (Daniel / work / out / at home / every Tuesday)",
+        "t": "Daniel works out at home every Tuesday."
       },
       {
         "sit": "Say Maya noticed a typo on the poster. (Maya / point / out / a typo)",
@@ -3390,8 +3390,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "We set off before sunrise."
       },
       {
-        "sit": "Say Sari went to the airport to wave goodbye to Raka. (Sari / see / Raka / off / at the airport)",
-        "t": "Sari saw Raka off at the airport."
+        "sit": "Say Sari went to the airport to wave goodbye to Daniel. (Sari / see / Daniel / off / at the airport)",
+        "t": "Sari saw Daniel off at the airport."
       },
       {
         "sit": "Tell someone not to delay replying to the client. (do not / put / off / replying)",
@@ -3439,7 +3439,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "get on with somebody",
-      "leftExample": "Bima gets on well with everyone in the studio.",
+      "leftExample": "Liam gets on well with everyone in the studio.",
       "rightLabel": "get on with something",
       "rightExample": "Stop chatting and get on with your lab report.",
       "noteId": "Followed by a person, get on with means to have a good relationship; followed by a task, get on with means to focus on continuing the work."
@@ -3664,8 +3664,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "I must get on with my thesis."
       },
       {
-        "sit": "Say Mother scolded Raka for lying. (Mother / tell / Raka / off / for lying)",
-        "t": "Mother told Raka off for lying."
+        "sit": "Say Mother scolded Daniel for lying. (Mother / tell / Daniel / off / for lying)",
+        "t": "Mother told Daniel off for lying."
       }
     ]
   },
@@ -3728,7 +3728,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Taking down decorations or posters from a wall or ceiling uses take something down."
       },
       {
-        "s": "Rina bent ___ and picked up the coin that had rolled under the bench.",
+        "s": "Sofia bent ___ and picked up the coin that had rolled under the bench.",
         "a": "down",
         "o": [
           "up",
@@ -3749,7 +3749,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
       },
       {
         "c": "The salary offered was lower than what he currently earns.",
-        "s": "After thinking it over, Dimas decided to ___ the job offer.",
+        "s": "After thinking it over, Ethan decided to ___ the job offer.",
         "a": "turn down",
         "o": [
           "let down",
@@ -3760,7 +3760,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
       },
       {
         "c": "Her teammates trusted her to attend the final rehearsal, and she kept her word.",
-        "s": "Nadia worked hard because she didn't want to ___ her team.",
+        "s": "Emma worked hard because she didn't want to ___ her team.",
         "a": "let down",
         "o": [
           "turn down",
@@ -3770,7 +3770,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "e": "Disappointing someone who relies on us uses let somebody down (here the base form after to: let down — or let her team down)."
       },
       {
-        "s": "To save money for a laptop, Fajar is cutting down ___ impulse online shopping.",
+        "s": "To save money for a laptop, Ryan is cutting down ___ impulse online shopping.",
         "a": "on",
         "o": [
           "of",
@@ -3979,7 +3979,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "headingId": "grow up vs bring up; clean / clear / tidy up",
         "ruleId": "**Grow up** means to mature into an adult (no object). Conversely, **bring up a child** means to raise and educate a child (often in the passive voice: **be brought up**). To clean until neat, use **clean / clear / tidy up** (weather **clear up** = to become bright).",
         "examples": [
-          "Bima was born in Kupang, but he grew up in Yogyakarta.",
+          "Liam was born in Kupang, but he grew up in Yogyakarta.",
           "She was brought up by her grandparents to value honesty above all.",
           "Hopefully the sky will clear up before our afternoon boat tour."
         ]
@@ -4195,8 +4195,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Say Rina started learning pottery last month. (Rina / take / up / pottery / last month)",
-        "t": "Rina took up pottery last month."
+        "sit": "Say Sofia started learning pottery last month. (Sofia / take / up / pottery / last month)",
+        "t": "Sofia took up pottery last month."
       },
       {
         "sit": "Say they founded a charity in 2019. (they / set / up / a charity / in 2019)",
@@ -4501,8 +4501,8 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "t": "The flight was held up by fog."
       },
       {
-        "sit": "Say Bagas is setting aside money for a motorbike. (Bagas / be / saving / up / for a motorbike)",
-        "t": "Bagas is saving up for a motorbike."
+        "sit": "Say Noah is setting aside money for a motorbike. (Noah / be / saving / up / for a motorbike)",
+        "t": "Noah is saving up for a motorbike."
       },
       {
         "sit": "Tell someone not to mention that awkward topic. (do not / bring / up / that awkward topic)",
@@ -4527,7 +4527,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "headingId": "Direction of moving away vs returning: away and back",
         "ruleId": "Use **away** for leaving home or someone (**go away**, **be away on business**, **drive / walk / run away**). Use **back** for returning to the original place (**come back**, **go back**, **get back** = arrive back home, **be back**).",
         "examples": [
-          "Ibu Dina is away at a conference in Batam until Thursday.",
+          "Ibu Maya is away at a conference in Batam until Thursday.",
           "What time did you get back from the wedding reception last night?"
         ]
       },
@@ -4547,7 +4547,7 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         "ruleId": "Use **back** for reciprocating an action (**smile / wave / call back**) and **get back to somebody** (contacting someone again later once you have an answer). Use **look back (on ...)** to reminisce about the past, **pay (somebody) back** to repay a debt, **give back** to return something to its owner, and **take back** to return an item to a store (or retract a harsh statement).",
         "examples": [
           "Let me check the warehouse stock and get back to you this afternoon.",
-          "Have you paid Raka back the fifty thousand rupiah you borrowed?",
+          "Have you paid Daniel back the fifty thousand rupiah you borrowed?",
           "This shirt has a torn seam, so I'm taking it back to the shop."
         ]
       }
@@ -4784,15 +4784,15 @@ export const GIU_DATA_129_145: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Say Dina donated her old bicycle for free. (Dina / give / away / her old bicycle)",
-        "t": "Dina gave away her old bicycle.",
+        "sit": "Say Maya donated her old bicycle for free. (Maya / give / away / her old bicycle)",
+        "t": "Maya gave away her old bicycle.",
         "v": [
-          "Dina gave her old bicycle away."
+          "Maya gave her old bicycle away."
         ]
       },
       {
-        "sit": "Ask when Raka arrived home last night. (when / did / Raka / get / back / last night)",
-        "t": "When did Raka get back last night?"
+        "sit": "Ask when Daniel arrived home last night. (when / did / Daniel / get / back / last night)",
+        "t": "When did Daniel get back last night?"
       },
       {
         "sit": "Say he escaped punishment for arriving late. (he / get / away / with arriving late)",

@@ -38,9 +38,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "I have done (connected to the present)",
-      "leftExample": "Budi has lost his office badge, so security won't let him upstairs.",
+      "leftExample": "Lucas has lost his office badge, so security won't let him upstairs.",
       "rightLabel": "I did (finished in the past)",
-      "rightExample": "Budi lost his office badge, but the receptionist found it under a chair.",
+      "rightExample": "Lucas lost his office badge, but the receptionist found it under a chair.",
       "noteId": "The present perfect shows the ID card is still missing now; the past simple shows the loss is already resolved in the past."
     },
     "pitfall": {
@@ -60,7 +60,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The coffee is still spilled on the table now (present result), so use the present perfect **has spilt**."
       },
       {
-        "s": "Rina ___ her glasses, but thankfully she found them inside her handbag.",
+        "s": "Sofia ___ her glasses, but thankfully she found them inside her handbag.",
         "a": "lost",
         "o": [
           "has lost",
@@ -70,7 +70,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The glasses are found now, so the loss is finished in the past (**lost**)."
       },
       {
-        "s": "Have you heard the good news? Sinta ___ her driving test!",
+        "s": "Have you heard the good news? Chloe ___ her driving test!",
         "a": "has passed",
         "o": [
           "passes",
@@ -81,7 +81,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
       },
       {
         "s": "Oh, really? How ___ in the parking test? Was the examiner strict?",
-        "c": "Fajar has just told you that Sinta has passed her driving test.",
+        "c": "Ryan has just told you that Chloe has passed her driving test.",
         "a": "did she do",
         "o": [
           "has she done",
@@ -143,7 +143,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Asking about historical origins uses the past simple (**invented**)."
       },
       {
-        "s": "Dimas isn't coming on our cycling trip tomorrow because he ___ his bicycle.",
+        "s": "Ethan isn't coming on our cycling trip tomorrow because he ___ his bicycle.",
         "a": "has sold",
         "o": [
           "sells",
@@ -173,7 +173,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The rain just started and is falling now (connected to the present), so use **has started**."
       },
       {
-        "s": "Putri ___ four marathons so far, and she's training for her fifth one now.",
+        "s": "Hannah ___ four marathons so far, and she's training for her fifth one now.",
         "a": "has run",
         "o": [
           "ran",
@@ -220,8 +220,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Birth is always stated in the past simple passive: **Where were you born?**"
       },
       {
-        "w": "I've forgotten Nadia's surname, so I don't know how to address the envelope.",
-        "r": "I've forgotten Nadia's surname, so I don't know how to address the envelope.",
+        "w": "I've forgotten Emma's surname, so I don't know how to address the envelope.",
+        "r": "I've forgotten Emma's surname, so I don't know how to address the envelope.",
         "e": "Spot on! Because you still forget now, the present perfect **I've forgotten** is very fitting."
       },
       {
@@ -258,11 +258,11 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "Clara lost her umbrella, but she found it."
       },
       {
-        "sit": "Share fresh news that Fajar and Putri got married recently. (Fajar and Putri / get / married)",
-        "t": "Fajar and Putri have got married.",
+        "sit": "Share fresh news that Ryan and Hannah got married recently. (Ryan and Hannah / get / married)",
+        "t": "Ryan and Hannah have got married.",
         "v": [
-          "Fajar and Putri've got married.",
-          "Fajar and Putri have gotten married."
+          "Ryan and Hannah've got married.",
+          "Ryan and Hannah have gotten married."
         ]
       },
       {
@@ -300,7 +300,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "ruleId": "Use the **past simple** with finished past time expressions (**yesterday, ten minutes ago, last Tuesday, in 2021, when I was a child**). Never use the present perfect with these time markers.",
         "examples": [
           "We moved to South Jakarta in 2021.",
-          "Dimas called the supplier fifteen minutes ago.",
+          "Ethan called the supplier fifteen minutes ago.",
           "Did you watch the badminton final last Sunday night?"
         ]
       },
@@ -309,7 +309,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "Questions with When ... ? and What time ... ?",
         "ruleId": "Always use the **past simple** after **When ... ?** and **What time ... ?** because these questions ask for a specific past time point.",
         "examples": [
-          "When did Rina graduate from university?",
+          "When did Sofia graduate from university?",
           "What time did your flight land at Soekarno-Hatta last night?",
           "When did you first try gudeg in Yogyakarta?"
         ]
@@ -378,7 +378,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The time period **this week** is not finished yet and the ground is dry now, so use **haven't had**."
       },
       {
-        "s": "Nadia ___ her driving licence three weeks ago.",
+        "s": "Emma ___ her driving licence three weeks ago.",
         "a": "got",
         "o": [
           "has got",
@@ -398,7 +398,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "After the question word **When ... ?** for past events, always use the past simple (**did they announce**)."
       },
       {
-        "s": "___ Tono at the office this morning?",
+        "s": "___ Oliver at the office this morning?",
         "c": "It is 10.30 a.m. now.",
         "a": "Have you seen",
         "o": [
@@ -409,7 +409,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Since it is still 10:30 AM, **this morning** is not finished yet, so use the present perfect (**Have you seen**)."
       },
       {
-        "s": "___ Tono at the office this morning?",
+        "s": "___ Oliver at the office this morning?",
         "c": "It is 4.30 p.m. now.",
         "a": "Did you see",
         "o": [
@@ -522,8 +522,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Correct! **What time ... ?** and **last night** use the past simple."
       },
       {
-        "w": "Budi has arrived at the office twenty minutes ago.",
-        "r": "Budi arrived at the office twenty minutes ago.",
+        "w": "Lucas has arrived at the office twenty minutes ago.",
+        "r": "Lucas arrived at the office twenty minutes ago.",
         "e": "The expression **twenty minutes ago** marks a finished past time, so use **arrived**."
       },
       {
@@ -548,8 +548,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "What time did you wake up today?"
       },
       {
-        "sit": "Tell your colleague that Raka phoned five minutes ago. (Raka / phone / five minutes ago)",
-        "t": "Raka phoned five minutes ago."
+        "sit": "Tell your colleague that Daniel phoned five minutes ago. (Daniel / phone / five minutes ago)",
+        "t": "Daniel phoned five minutes ago."
       },
       {
         "sit": "Today is still going on, and you have not eaten rice yet. (I / not / eat / any rice / today)",
@@ -574,10 +574,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "Did Ardi work at a hotel in 2017?"
       },
       {
-        "sit": "This month is not over yet, and Sinta has read three books. (Sinta / read / three books / this month)",
-        "t": "Sinta has read three books this month.",
+        "sit": "This month is not over yet, and Chloe has read three books. (Chloe / read / three books / this month)",
+        "t": "Chloe has read three books this month.",
         "v": [
-          "Sinta's read three books this month."
+          "Chloe's read three books this month."
         ]
       },
       {
@@ -596,7 +596,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "ruleId": "Use **had + V3** (**had gone, had finished, hadn't seen**) when talking about a past moment and referring to an event that happened before it.",
         "examples": [
           "When we reached Gambir Station, our train had already departed.",
-          "Tono wasn't hungry at 8 p.m. because he had just eaten a plate of nasi goreng.",
+          "Oliver wasn't hungry at 8 p.m. because he had just eaten a plate of nasi goreng.",
           "The office was completely dark when I arrived; everyone had gone home."
         ]
       },
@@ -622,10 +622,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "Past simple (happened in sequence)",
-      "leftExample": "When Fajar got home, Rina made tea for both of them.",
+      "leftExample": "When Ryan got home, Sofia made tea for both of them.",
       "rightLabel": "Past perfect (finished earlier)",
-      "rightExample": "When Fajar got home, Rina had already gone to sleep.",
-      "noteId": "In the left sentence, Rina made tea after Fajar arrived; in the right sentence, Rina had already gone to sleep before Fajar got home."
+      "rightExample": "When Ryan got home, Sofia had already gone to sleep.",
+      "noteId": "In the left sentence, Sofia made tea after Ryan arrived; in the right sentence, Sofia had already gone to sleep before Ryan got home."
     },
     "pitfall": {
       "wrong": "When I checked my pocket at the gate, I realised I have left my ticket on the desk.",
@@ -737,7 +737,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The city's transformation happened before Maya visited and saw it in the past (*looked*), so use **had changed**."
       },
       {
-        "s": "As soon as Dimas read the text message, he ___ his sister back.",
+        "s": "As soon as Ethan read the text message, he ___ his sister back.",
         "c": "First he read the message; next he called her.",
         "a": "called",
         "o": [
@@ -748,7 +748,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "She called right after reading the message (standard forward sequence), so use the past simple **called**."
       },
       {
-        "s": "Putri offered me some martabak, ___ a big dinner, so I politely declined.",
+        "s": "Hannah offered me some martabak, ___ a big dinner, so I politely declined.",
         "c": "Complete with \"but I ...\".",
         "a": "but I'd just had",
         "o": [
@@ -756,7 +756,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
           "but I just have",
           "but I'm just having"
         ],
-        "e": "The heavy dinner was finished right before Putri offered martabak (**but I'd just had** = *I had just had*)."
+        "e": "The heavy dinner was finished right before Hannah offered martabak (**but I'd just had** = *I had just had*)."
       },
       {
         "s": "When I switched on the TV, the match ___ — the score was still 0–0 in the first minute.",
@@ -797,9 +797,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The time point is in the past (*got*), so the bread already selling out beforehand uses the past perfect **had sold**."
       },
       {
-        "w": "Budi wasn't at his desk when I stopped by; he'd gone to the warehouse.",
-        "r": "Budi wasn't at his desk when I stopped by; he'd gone to the warehouse.",
-        "e": "Correct! **He'd gone** (*he had gone*) shows Budi had already left before the speaker dropped by."
+        "w": "Lucas wasn't at his desk when I stopped by; he'd gone to the warehouse.",
+        "r": "Lucas wasn't at his desk when I stopped by; he'd gone to the warehouse.",
+        "e": "Correct! **He'd gone** (*he had gone*) shows Lucas had already left before the speaker dropped by."
       },
       {
         "w": "Elena was thrilled because she has never won a raffle prize before that night.",
@@ -822,13 +822,13 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The plants were already dead when seen in the past (*were dead*), so the previous cause must use **had watered**."
       },
       {
-        "w": "Raka couldn't board the flight because his passport has expired.",
-        "r": "Raka couldn't board the flight because his passport had expired.",
+        "w": "Daniel couldn't board the flight because his passport has expired.",
+        "r": "Daniel couldn't board the flight because his passport had expired.",
         "e": "Failing to board the plane happened in the past (*couldn't*), so the passport expiring beforehand uses **had expired**."
       },
       {
-        "w": "Sinta wasn't nervous during the interview because she had prepared thoroughly.",
-        "r": "Sinta wasn't nervous during the interview because she had prepared thoroughly.",
+        "w": "Chloe wasn't nervous during the interview because she had prepared thoroughly.",
+        "r": "Chloe wasn't nervous during the interview because she had prepared thoroughly.",
         "e": "Correct! The preparation was done before the interview took place in the past (**had prepared**)."
       }
     ],
@@ -841,7 +841,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Tono declined dessert last night because he ate a huge meal earlier. (he / eat / a huge meal)",
+        "sit": "Oliver declined dessert last night because he ate a huge meal earlier. (he / eat / a huge meal)",
         "t": "He had eaten a huge meal.",
         "v": [
           "He'd eaten a huge meal."
@@ -863,8 +863,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "When Clara arrived, we cut the cake."
       },
       {
-        "sit": "Ask if Rina completed her slides before the manager walked in. (Rina / finish / her slides)",
-        "t": "Had Rina finished her slides?"
+        "sit": "Ask if Sofia completed her slides before the manager walked in. (Sofia / finish / her slides)",
+        "t": "Had Sofia finished her slides?"
       },
       {
         "sit": "Maya could not pay in cash yesterday because her wallet was left at home. (she / forget / her wallet)",
@@ -874,7 +874,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Putri was not home when you rang the bell yesterday; she left moments earlier. (she / just / go / out)",
+        "sit": "Hannah was not home when you rang the bell yesterday; she left moments earlier. (she / just / go / out)",
         "t": "She had just gone out.",
         "v": [
           "She'd just gone out."
@@ -893,7 +893,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "examples": [
           "When I opened the curtains this morning, the courtyard was wet. It had been raining.",
           "Arman was out of breath when he sat down. He had been running up the stairs.",
-          "Nadia's eyes were watery because she had been slicing shallots."
+          "Emma's eyes were watery because she had been slicing shallots."
         ]
       },
       {
@@ -912,7 +912,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "ruleId": "**Was doing** means it was happening right at that second, while **had been doing** happened beforehand. Remember that state verbs (**know, have, be, like**) do not take the **-ing** form, but use **had + V3** instead.",
         "examples": [
           "It wasn't raining when we stepped outside, though it had been raining heavily earlier.",
-          "Sari and Putri were close friends; they had known each other since primary school."
+          "Sari and Hannah were close friends; they had known each other since primary school."
         ]
       }
     ],
@@ -924,8 +924,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
       "noteId": "Had been cooking highlights the process of cooking all afternoon before the guests arrived; was arranging means right when the guests arrived, that activity was in progress."
     },
     "pitfall": {
-      "wrong": "Putri and Lukas had been knowing each other for six years before they got married.",
-      "right": "Putri and Lukas had known each other for six years before they got married.",
+      "wrong": "Hannah and Lukas had been knowing each other for six years before they got married.",
+      "right": "Hannah and Lukas had known each other for six years before they got married.",
       "whyId": "A state verb like know cannot be made continuous (-ing); use the regular past perfect (had known)."
     },
     "gaps": [
@@ -940,7 +940,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "It had been raining all night before the garden chairs looked wet yesterday morning (**had been raining**)."
       },
       {
-        "s": "Fajar's T-shirt was soaked with sweat when I met him. He ___ badminton for two hours.",
+        "s": "Ryan's T-shirt was soaked with sweat when I met him. He ___ badminton for two hours.",
         "a": "had been playing",
         "o": [
           "has been playing",
@@ -960,7 +960,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The waiting duration of half an hour happened before the bus arrived in the past (**had been standing**)."
       },
       {
-        "s": "Rina's hands were covered in flour when the doorbell rang because she ___ bread.",
+        "s": "Sofia's hands were covered in flour when the doorbell rang because she ___ bread.",
         "a": "had been kneading",
         "o": [
           "has been kneading",
@@ -970,7 +970,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The dough-kneading activity took place before the bell rang and left flour on her hands (**had been kneading**)."
       },
       {
-        "s": "Tono and Budi were old neighbours. They ___ each other for over fifteen years.",
+        "s": "Oliver and Lucas were old neighbours. They ___ each other for over fifteen years.",
         "a": "had known",
         "o": [
           "had been knowing",
@@ -1000,7 +1000,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Asking about the waiting duration up to a past point when the waiter apologized (**had you been waiting**)."
       },
       {
-        "s": "Dimas rubbed his eyes wearily; he ___ spreadsheets since nine in the morning.",
+        "s": "Ethan rubbed his eyes wearily; he ___ spreadsheets since nine in the morning.",
         "a": "had been checking",
         "o": [
           "has been checking",
@@ -1093,8 +1093,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "**Know** is a state verb and cannot be in continuous form; use **had known**."
       },
       {
-        "w": "Tono's eyes were red last night because he has been reading tiny print for hours.",
-        "r": "Tono's eyes were red last night because he had been reading tiny print for hours.",
+        "w": "Oliver's eyes were red last night because he has been reading tiny print for hours.",
+        "r": "Oliver's eyes were red last night because he had been reading tiny print for hours.",
         "e": "Because the time marker is *last night* (*were red*), use the past perfect continuous **had been reading**."
       },
       {
@@ -1146,8 +1146,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Ask how long Rina drove before stopping for fuel. (how long / Rina / drive)",
-        "t": "How long had Rina been driving?"
+        "sit": "Ask how long Sofia drove before stopping for fuel. (how long / Sofia / drive)",
+        "t": "How long had Sofia been driving?"
       },
       {
         "sit": "Clara and Leo were old friends before the wedding; use state verb \"know\". (they / know / each other / for years)",
@@ -1157,14 +1157,14 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Sinta's fingers had blue paint on them yesterday evening. (she / paint / her bedroom wall)",
+        "sit": "Chloe's fingers had blue paint on them yesterday evening. (she / paint / her bedroom wall)",
         "t": "She had been painting her bedroom wall.",
         "v": [
           "She'd been painting her bedroom wall."
         ]
       },
       {
-        "sit": "Budi resigned after two years of working at that factory. (he / work / there / for two years)",
+        "sit": "Lucas resigned after two years of working at that factory. (he / work / there / for two years)",
         "t": "He had been working there for two years.",
         "v": [
           "He'd been working there for two years."
@@ -1189,7 +1189,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "ruleId": "To express current possession, physical traits, relatives, and illnesses (**a headache, a cold**), **I have** and **I've got** mean the same thing. Do not use the continuous form (*is having*) for possession.",
         "examples": [
           "Do you have a spare umbrella? / Have you got a spare umbrella?",
-          "Raka doesn't have a car. / Raka hasn't got a car.",
+          "Daniel doesn't have a car. / Daniel hasn't got a car.",
           "Sari has a slight sore throat today. / Sari's got a slight sore throat today."
         ]
       },
@@ -1209,7 +1209,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "ruleId": "In action phrases like **have breakfast/lunch/dinner, have a shower, have a rest, have a chat, have a good trip, have trouble**, do not use **have got**. The continuous form (**is having**) can be used here.",
         "examples": [
           "What time do you normally have lunch at the office?",
-          "Dimas can't answer your call right now — he's having a shower.",
+          "Ethan can't answer your call right now — he's having a shower.",
           "Did you have a pleasant stay in Bukittinggi?"
         ]
       }
@@ -1238,7 +1238,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "To ask about current item possession, the form **have you got** (or *do you have*) is appropriate."
       },
       {
-        "s": "Sinta can't come to the front gate right now — she ___ a shower.",
+        "s": "Chloe can't come to the front gate right now — she ___ a shower.",
         "a": "is having",
         "o": [
           "has got",
@@ -1298,7 +1298,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The negative form of singular possession with *have* is **doesn't have** (or *hasn't got*)."
       },
       {
-        "s": "Enjoy your weekend in Lombok, Putri! ___ a wonderful time!",
+        "s": "Enjoy your weekend in Lombok, Hannah! ___ a wonderful time!",
         "a": "Have",
         "o": [
           "Have got",
@@ -1348,7 +1348,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "For current possession, the correct negative form is **haven't got** (or *don't have*)."
       },
       {
-        "s": "Rina's older sister ___ a healthy baby girl at the hospital yesterday!",
+        "s": "Sofia's older sister ___ a healthy baby girl at the hospital yesterday!",
         "a": "had",
         "o": [
           "had got",
@@ -1405,8 +1405,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "After the auxiliary verb **Did**, the verb must return to its base form **have**."
       },
       {
-        "w": "Budi doesn't have any brothers or sisters.",
-        "r": "Budi doesn't have any brothers or sisters.",
+        "w": "Lucas doesn't have any brothers or sisters.",
+        "r": "Lucas doesn't have any brothers or sisters.",
         "e": "Correct! Negative sentences for possession with *does* use **doesn't have**."
       },
       {
@@ -1422,10 +1422,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Say that Nadia does not own a car using \"have got\". (Nadia / not / have got / a car)",
-        "t": "Nadia hasn't got a car.",
+        "sit": "Say that Emma does not own a car using \"have got\". (Emma / not / have got / a car)",
+        "t": "Emma hasn't got a car.",
         "v": [
-          "Nadia has not got a car."
+          "Emma has not got a car."
         ]
       },
       {
@@ -1433,10 +1433,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "What time does Kevin usually have lunch?"
       },
       {
-        "sit": "Fajar is in the bathroom under the shower at this moment. (Fajar / have / a shower / right now)",
-        "t": "Fajar is having a shower right now.",
+        "sit": "Ryan is in the bathroom under the shower at this moment. (Ryan / have / a shower / right now)",
+        "t": "Ryan is having a shower right now.",
         "v": [
-          "Fajar's having a shower right now."
+          "Ryan's having a shower right now."
         ]
       },
       {
@@ -1473,7 +1473,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "Past habits and states that have ended",
         "ruleId": "Use **used to + V1** for repeated activities or fixed situations in the past (**used to play, used to live, used to be**) that no longer happen now.",
         "examples": [
-          "Fajar used to put three spoons of sugar in his tea, but now he drinks it plain.",
+          "Ryan used to put three spoons of sugar in his tea, but now he drinks it plain.",
           "There used to be an old cinema on this corner before it became a supermarket.",
           "Elena used to have waist-length hair when she was at university."
         ]
@@ -1509,9 +1509,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "I used to do (past habit)",
-      "leftExample": "Budi used to stay up late every night when he was in college.",
+      "leftExample": "Lucas used to stay up late every night when he was in college.",
       "rightLabel": "I usually do (present habit)",
-      "rightExample": "Nowadays Budi usually goes to sleep before ten o'clock.",
+      "rightExample": "Nowadays Lucas usually goes to sleep before ten o'clock.",
       "noteId": "Used to is strictly for the past and is no longer done; present habits use the present simple (usually with usually), not use to."
     },
     "pitfall": {
@@ -1521,7 +1521,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     },
     "gaps": [
       {
-        "s": "Dimas ___ two cups of sweet iced coffee a day, but he switched to plain water last year.",
+        "s": "Ethan ___ two cups of sweet iced coffee a day, but he switched to plain water last year.",
         "a": "used to drink",
         "o": [
           "use to drink",
@@ -1561,7 +1561,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Questions about past habits or states use **Did you use to + V1**."
       },
       {
-        "s": "Nowadays Rina ___ yoga twice a week at a studio near her apartment.",
+        "s": "Nowadays Sofia ___ yoga twice a week at a studio near her apartment.",
         "a": "usually does",
         "o": [
           "uses to do",
@@ -1591,7 +1591,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Followed by the *-ing* form (*sleeping*) with the meaning \"accustomed to now\", use **is used to**."
       },
       {
-        "s": "Putri ___ very shy in class, whereas today she hosts company webinars with ease.",
+        "s": "Hannah ___ very shy in class, whereas today she hosts company webinars with ease.",
         "a": "used to be",
         "o": [
           "use to be",
@@ -1611,7 +1611,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Past question sentences with *did* use the base form **did you use to play**."
       },
       {
-        "s": "Tono doesn't touch musical instruments any more, though he ___ the bass in a campus band.",
+        "s": "Oliver doesn't touch musical instruments any more, though he ___ the bass in a campus band.",
         "a": "used to play",
         "o": [
           "use to play",
@@ -1641,7 +1641,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The meaning \"accustomed now\" before an *-ing* verb (*waking up*) is expressed with **am used to**."
       },
       {
-        "s": "Budi ___ black coffee because it tasted too bitter to him, though now he loves it.",
+        "s": "Lucas ___ black coffee because it tasted too bitter to him, though now he loves it.",
         "a": "didn't use to drink",
         "o": [
           "doesn't use to drink",
@@ -1715,8 +1715,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "Dimas rode a motorbike in the past, and he does not ride one now. (Dimas / used to / ride / a motorbike)",
-        "t": "Dimas used to ride a motorbike."
+        "sit": "Ethan rode a motorbike in the past, and he does not ride one now. (Ethan / used to / ride / a motorbike)",
+        "t": "Ethan used to ride a motorbike."
       },
       {
         "sit": "There was an old cinema here once, and it is gone now. (there / used to / be / a cinema / here)",
@@ -1734,8 +1734,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "t": "Did Clara use to live in Medan?"
       },
       {
-        "sit": "Say that Raka usually swims on Sundays nowadays. (Raka / usually / swim / on Sundays)",
-        "t": "Raka usually swims on Sundays."
+        "sit": "Say that Daniel usually swims on Sundays nowadays. (Daniel / usually / swim / on Sundays)",
+        "t": "Daniel usually swims on Sundays."
       },
       {
         "sit": "Maya owned a piano years ago before selling it. (Maya / used to / have / a piano)",
@@ -1763,7 +1763,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "Present continuous for personal arrangements & plans",
         "ruleId": "Use **am/is/are + -ing** when you have already made a concrete plan for the future (for example, you've made an appointment or booked a ticket). Do not use **will** for personal plans like this.",
         "examples": [
-          "What are you doing on Saturday night? — We're having dinner with Putri's family.",
+          "What are you doing on Saturday night? — We're having dinner with Hannah's family.",
           "I'm seeing the dentist at half past three tomorrow.",
           "Leo isn't playing badminton tonight because he's working the evening shift."
         ]
@@ -1862,7 +1862,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "For an action about to start this very second, use the present continuous **are leaving**."
       },
       {
-        "s": "Putri and Fajar ___ married next month. They've already sent out all the invitations.",
+        "s": "Hannah and Ryan ___ married next month. They've already sent out all the invitations.",
         "a": "are getting",
         "o": [
           "get",
@@ -1882,7 +1882,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Operating hours of public places follow a fixed schedule, so they use the present simple (**does**)."
       },
       {
-        "s": "Budi ___ to Makassar on Wednesday morning to inspect the new warehouse.",
+        "s": "Lucas ___ to Makassar on Wednesday morning to inspect the new warehouse.",
         "a": "is flying",
         "o": [
           "fly",
@@ -1912,7 +1912,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "The official registration deadline is stated with the present simple (**closes**)."
       },
       {
-        "s": "What time ___ Nadia outside the art gallery tomorrow?",
+        "s": "What time ___ Emma outside the art gallery tomorrow?",
         "a": "are you meeting",
         "o": [
           "do you meet",
@@ -1974,8 +1974,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Correct! Public transport schedules use the present simple **does ... leave**."
       },
       {
-        "w": "Sinta gets married next Sunday — she showed us the wedding venue last week.",
-        "r": "Sinta is getting married next Sunday — she showed us the wedding venue last week.",
+        "w": "Chloe gets married next Sunday — she showed us the wedding venue last week.",
+        "r": "Chloe is getting married next Sunday — she showed us the wedding venue last week.",
         "e": "A person's arranged personal plan uses the present continuous **is getting married**."
       },
       {
@@ -2040,7 +2040,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Ask Rina what time she has arranged to meet Sari tomorrow. (what time / you / meet / Sari / tomorrow)",
+        "sit": "Ask Sofia what time she has arranged to meet Sari tomorrow. (what time / you / meet / Sari / tomorrow)",
         "t": "What time are you meeting Sari tomorrow?"
       },
       {
@@ -2063,7 +2063,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "examples": [
           "I've saved enough money, so I'm going to buy a new helmet on Saturday.",
           "Maya isn't going to renew her gym membership next month.",
-          "What are you going to wear to Raka's graduation ceremony?"
+          "What are you going to wear to Daniel's graduation ceremony?"
         ]
       },
       {
@@ -2189,7 +2189,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Looking at the current time shows we are almost certainly going to be late (**are going to be**)."
       },
       {
-        "s": "Tono ___ his old camera, but then he changed his mind and decided to keep it.",
+        "s": "Oliver ___ his old camera, but then he changed his mind and decided to keep it.",
         "a": "was going to sell",
         "o": [
           "is going to sell",
@@ -2291,8 +2291,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Correct! The question structure **What are you going to + V1** is correct."
       },
       {
-        "w": "Raka is going to learns Mandarin next semester.",
-        "r": "Raka is going to learn Mandarin next semester.",
+        "w": "Daniel is going to learns Mandarin next semester.",
+        "r": "Daniel is going to learn Mandarin next semester.",
         "e": "After **is going to**, the verb must not have *-s* added; use the base form **learn**."
       },
       {
@@ -2317,15 +2317,15 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Ask Putri what subject she intends to study. (what / Putri / going to / study)",
-        "t": "What is Putri going to study?",
+        "sit": "Ask Hannah what subject she intends to study. (what / Hannah / going to / study)",
+        "t": "What is Hannah going to study?",
         "v": [
-          "What's Putri going to study?"
+          "What's Hannah going to study?"
         ]
       },
       {
-        "sit": "You intended to call Dimas yesterday, though you did not. (I / was / going to / call / Dimas / yesterday)",
-        "t": "I was going to call Dimas yesterday."
+        "sit": "You intended to call Ethan yesterday, though you did not. (I / was / going to / call / Ethan / yesterday)",
+        "t": "I was going to call Ethan yesterday."
       },
       {
         "sit": "A glass is right on the table edge. Predict what happens. (that glass / going to / fall)",
@@ -2654,7 +2654,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "Predicting the future generally (not fixed plans)",
         "ruleId": "Use **will / won't** when saying what we know or believe will happen in the future. For personal arrangements already set, still use the **present continuous** (*I'm doing*).",
         "examples": [
-          "Sinta has been travelling across Sumatra for a month. She'll have plenty of stories to share.",
+          "Chloe has been travelling across Sumatra for a month. She'll have plenty of stories to share.",
           "Next Sunday my grandfather will turn eighty.",
           "Sorry, I can't meet tomorrow morning — I'm taking my mother to the clinic. (bukan I'll take)"
         ]
@@ -2687,9 +2687,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
       "noteId": "In affirmative sentences, probably comes after 'll; in negative sentences, probably is generally placed before won't."
     },
     "pitfall": {
-      "wrong": "Do you think will Rina accept the job offer in Batam?",
-      "right": "Do you think Rina will accept the job offer in Batam?",
-      "whyId": "Since the beginning is already in question form (Do you think ...?), the clause that follows must have normal subject + will word order (Rina will), not inverted."
+      "wrong": "Do you think will Sofia accept the job offer in Batam?",
+      "right": "Do you think Sofia will accept the job offer in Batam?",
+      "whyId": "Since the beginning is already in question form (Do you think ...?), the clause that follows must have normal subject + will word order (Sofia will), not inverted."
     },
     "gaps": [
       {
@@ -2743,7 +2743,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Personal arrangements already set for tomorrow morning use the present continuous (**I'm visiting**), not *will*."
       },
       {
-        "s": "Tono has studied in Osaka for four years now. ___ a huge improvement in his Japanese.",
+        "s": "Oliver has studied in Osaka for four years now. ___ a huge improvement in his Japanese.",
         "a": "You'll notice",
         "o": [
           "You notice",
@@ -2803,7 +2803,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "A pre-arranged badminton promise uses **I'm playing**, not *I'll play*."
       },
       {
-        "s": "Putri loves historical fiction, so I expect ___ this book thoroughly.",
+        "s": "Hannah loves historical fiction, so I expect ___ this book thoroughly.",
         "a": "she'll enjoy",
         "o": [
           "she enjoys",
@@ -2847,8 +2847,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "fixes": [
       {
-        "w": "Can we reschedule? Tomorrow morning I will play tennis with Tono.",
-        "r": "Can we reschedule? Tomorrow morning I'm playing tennis with Tono.",
+        "w": "Can we reschedule? Tomorrow morning I will play tennis with Oliver.",
+        "r": "Can we reschedule? Tomorrow morning I'm playing tennis with Oliver.",
         "e": "Do not use *will* for personal schedules already planned; use **I'm playing**."
       },
       {
@@ -2857,9 +2857,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Spot on! **I'm sure** is followed by the prediction **you'll do well**."
       },
       {
-        "w": "Do you think will Rina accept the job offer in Batam?",
-        "r": "Do you think Rina will accept the job offer in Batam?",
-        "e": "After *Do you think*, the word order must be a normal statement: **Rina will accept**."
+        "w": "Do you think will Sofia accept the job offer in Batam?",
+        "r": "Do you think Sofia will accept the job offer in Batam?",
+        "e": "After *Do you think*, the word order must be a normal statement: **Sofia will accept**."
       },
       {
         "w": "I probably won't stay until the end of the concert tonight.",
@@ -2882,8 +2882,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "To ask about someone's arranged plans for tomorrow night, use **What are you doing**."
       },
       {
-        "w": "Fajar has practised every day, so I expect he'll pass the test easily.",
-        "r": "Fajar has practised every day, so I expect he'll pass the test easily.",
+        "w": "Ryan has practised every day, so I expect he'll pass the test easily.",
+        "r": "Ryan has practised every day, so I expect he'll pass the test easily.",
         "e": "Spot on! **I expect** pairs naturally with **he'll pass**."
       }
     ],
@@ -2921,8 +2921,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Ask if your friend thinks Budi will like the gift. (do you think / Budi / like / the gift)",
-        "t": "Do you think Budi will like the gift?"
+        "sit": "Ask if your friend thinks Lucas will like the gift. (do you think / Lucas / like / the gift)",
+        "t": "Do you think Lucas will like the gift?"
       },
       {
         "sit": "Say that Elena turns twenty-five next month using \"will be\". (Elena / be / twenty-five / next month)",
@@ -2983,9 +2983,9 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "contrast": {
       "leftLabel": "I'll do it (decided this second)",
-      "leftExample": "A: Raka is in hospital. B: Oh no, I had no idea! I'll visit him tonight.",
+      "leftExample": "A: Daniel is in hospital. B: Oh no, I had no idea! I'll visit him tonight.",
       "rightLabel": "I'm going to do it (already intended)",
-      "rightExample": "A: Raka is in hospital. B: Yes, I heard earlier. I'm going to visit him tonight.",
+      "rightExample": "A: Daniel is in hospital. B: Yes, I heard earlier. I'm going to visit him tonight.",
       "noteId": "In the left example, B just heard the news and spontaneously decided (I'll); in the right example, B already knew and intended to do it beforehand (I'm going to)."
     },
     "pitfall": {
@@ -3015,7 +3015,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "B just found out the garlic is gone (*Oh, have we?*) and decided at that exact second (**I'll nip**)."
       },
       {
-        "s": "A: Nadia called you while you were out. B: Yes, she sent a text too. ___ her back after dinner.",
+        "s": "A: Emma called you while you were out. B: Yes, she sent a text too. ___ her back after dinner.",
         "a": "I'm going to call",
         "o": [
           "I'll call",
@@ -3025,7 +3025,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Because B already knew beforehand (*Yes, she sent a text too*), use the pre-existing intention (**I'm going to call**)."
       },
       {
-        "s": "A: Nadia called while you were in the meeting. B: Oh, did she? ___ her back right away.",
+        "s": "A: Emma called while you were in the meeting. B: Oh, did she? ___ her back right away.",
         "a": "I'll call",
         "o": [
           "I'm going to call",
@@ -3105,7 +3105,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "A waiter's spontaneous response right at that moment uses **I'll bring**."
       },
       {
-        "s": "A: Why is Dimas putting a ladder against the mango tree? B: ___ the ripe mangoes.",
+        "s": "A: Why is Ethan putting a ladder against the mango tree? B: ___ the ripe mangoes.",
         "a": "He's going to pick",
         "o": [
           "He'll pick",
@@ -3189,10 +3189,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
     ],
     "builds": [
       {
-        "sit": "You just heard that Budi is unwell. Decide right now to phone him. (I / phone / Budi / right now)",
-        "t": "I'll phone Budi right now.",
+        "sit": "You just heard that Lucas is unwell. Decide right now to phone him. (I / phone / Lucas / right now)",
+        "t": "I'll phone Lucas right now.",
         "v": [
-          "I will phone Budi right now."
+          "I will phone Lucas right now."
         ]
       },
       {
@@ -3252,7 +3252,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "In progress at a point in time in the future: will be doing",
         "ruleId": "Use **will be + -ing** if at a certain hour or moment in the future, the action has already started and is still ongoing.",
         "examples": [
-          "At ten tomorrow morning, Nadia will be flying over the Java Sea.",
+          "At ten tomorrow morning, Emma will be flying over the Java Sea.",
           "Please don't call at eight tonight — we'll be having family dinner.",
           "This time next week, I'll be sitting on a beach in Belitung."
         ]
@@ -3454,8 +3454,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Spot on! At eight o'clock tonight, the match will be watched (**I'll be watching**)."
       },
       {
-        "w": "Don't call Rina at 3 p.m. tomorrow because she will have chaired a meeting then.",
-        "r": "Don't call Rina at 3 p.m. tomorrow because she will be chairing a meeting then.",
+        "w": "Don't call Sofia at 3 p.m. tomorrow because she will have chaired a meeting then.",
+        "r": "Don't call Sofia at 3 p.m. tomorrow because she will be chairing a meeting then.",
         "e": "The reason for not being reachable at 3 o'clock tomorrow is that the meeting will be in progress then (**will be chairing**)."
       },
       {
@@ -3511,10 +3511,10 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Budi will complete his report before Friday arrives. (Budi / complete / his report / by Friday)",
-        "t": "Budi will have completed his report by Friday.",
+        "sit": "Lucas will complete his report before Friday arrives. (Lucas / complete / his report / by Friday)",
+        "t": "Lucas will have completed his report by Friday.",
         "v": [
-          "Budi'll have completed his report by Friday."
+          "Lucas'll have completed his report by Friday."
         ]
       },
       {
@@ -3566,7 +3566,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "headingId": "Differentiating between when (certain) and if (possible)",
         "ruleId": "Use **when** if we are sure the event will definitely happen. Use **if** if the event might happen and might not. Both are followed by the **present tense**.",
         "examples": [
-          "Dimas lands at 4 p.m. When he comes through the gate, wave to him.",
+          "Ethan lands at 4 p.m. When he comes through the gate, wave to him.",
           "If the toll road is jammed tomorrow morning, we'll take the commuter train.",
           "Don't wait up for me if I'm late home from the hospital tonight."
         ]
@@ -3627,14 +3627,14 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Rain tomorrow afternoon is not certain (a possibility), so use **If** + present simple (**If it rains**)."
       },
       {
-        "s": "Fajar's bus gets in at 5.30 today. ___ off the bus, I'll help him with his bags.",
+        "s": "Ryan's bus gets in at 5.30 today. ___ off the bus, I'll help him with his bags.",
         "a": "When he steps",
         "o": [
           "When he will step",
           "If he will step",
           "When he stepped"
         ],
-        "e": "Fajar's arrival is a scheduled certainty, so use **When** + present simple (**When he steps**)."
+        "e": "Ryan's arrival is a scheduled certainty, so use **When** + present simple (**When he steps**)."
       },
       {
         "s": "Could I use the scissors after ___ wrapping that parcel?",
@@ -3761,8 +3761,8 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         "e": "Correct! Time clauses after **until** use the present simple **rings**."
       },
       {
-        "w": "As soon as Raka will receive his passport, he'll book the ticket.",
-        "r": "As soon as Raka receives his passport, he'll book the ticket.",
+        "w": "As soon as Daniel will receive his passport, he'll book the ticket.",
+        "r": "As soon as Daniel receives his passport, he'll book the ticket.",
         "e": "After **As soon as**, use the present simple **receives**, not *will receive*."
       },
       {
@@ -3828,7 +3828,7 @@ export const GIU_DATA_013_025: GiuUnitContent[] = [
         ]
       },
       {
-        "sit": "Tell Putri not to worry in case you are late tonight using \"if\". (don't / worry / if I / be / late / tonight)",
+        "sit": "Tell Hannah not to worry in case you are late tonight using \"if\". (don't / worry / if I / be / late / tonight)",
         "t": "Don't worry if I'm late tonight.",
         "v": [
           "Do not worry if I am late tonight.",
