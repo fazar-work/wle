@@ -7,7 +7,6 @@ import {
   Flame,
   GraduationCap,
   LogOut,
-  Sparkles,
   User,
 } from 'lucide-react';
 import { ReactNode } from 'react';
@@ -51,8 +50,6 @@ export function AppShell({
   children,
   userName,
   streakDays,
-  storageMode,
-  aiLive,
   completedChaptersCount = 0,
   completedGrammarUnitsCount = 0,
 }: AppShellProps) {
@@ -113,7 +110,7 @@ export function AppShell({
       {/* Main Content */}
       <div className="mx-auto flex w-full max-w-6xl flex-1 gap-6 px-4 py-6 pb-28 md:pb-12 sm:px-6">
         {/* Desktop Sidebar */}
-        <aside className="hidden md:flex md:w-64 md:shrink-0 md:flex-col md:gap-4">
+        <aside className="hidden md:sticky md:top-22 md:flex md:w-64 md:shrink-0 md:self-start md:flex-col md:gap-4">
           {/* Greeting & 2 Independent Progress Bars */}
           <div className="card-elevated p-4 space-y-3.5">
             <div className="flex items-center gap-3">
@@ -202,25 +199,6 @@ export function AppShell({
               );
             })}
           </nav>
-
-          {/* Status Indicator */}
-          <div className="mt-auto rounded-xl border border-slate-200/80 bg-white/80 p-3.5 text-xs space-y-1">
-            <div className="flex items-center gap-1.5 font-extrabold text-blue-700">
-              <Sparkles className="h-3.5 w-3.5 text-cyan-500" />
-              <span>Connection</span>
-            </div>
-            <p className="text-[11px] leading-relaxed text-slate-500">
-              Storage:{' '}
-              <strong className="text-slate-700">
-                {storageMode === 'supabase' ? 'Supabase Cloud' : 'Local Active'}
-              </strong>
-              <br />
-              Audio:{' '}
-              <strong className="text-slate-700">
-                {aiLive ? 'Gemini Studio HD' : 'Browser Voice'}
-              </strong>
-            </p>
-          </div>
         </aside>
 
         {/* Page Body */}
