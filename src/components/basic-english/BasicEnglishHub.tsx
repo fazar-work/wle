@@ -102,9 +102,9 @@ export function BasicEnglishHub({ progressMap }: BasicEnglishHubProps) {
         <div className="bg-gradient-to-br from-blue-800 via-blue-600 to-cyan-500 p-5 sm:p-7 text-white space-y-5">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
             <div className="space-y-2 max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-extrabold uppercase tracking-wider">
-                <GraduationCap className="h-4 w-4" />
-                Practice Makes Perfect • 9 Modules • 64 Chapters
+              <span className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-white/20 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider">
+                <GraduationCap className="h-3.5 w-3.5 shrink-0" />
+                9 Modules • 64 Chapters
               </span>
               <h1 className="text-2xl sm:text-3xl font-extrabold leading-tight">
                 Basic English Curriculum

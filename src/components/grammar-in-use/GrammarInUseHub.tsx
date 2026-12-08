@@ -105,9 +105,9 @@ export function GrammarInUseHub({ progressMap }: GrammarInUseHubProps) {
         <div className="bg-gradient-to-br from-slate-900 via-blue-800 to-cyan-600 p-5 sm:p-7 text-white space-y-5">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
             <div className="space-y-2 max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-extrabold uppercase tracking-wider">
-                <BookMarked className="h-4 w-4" />
-                English Grammar in Use • 16 Sections • 145 Units
+              <span className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-white/20 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider">
+                <BookMarked className="h-3.5 w-3.5 shrink-0" />
+                16 Sections • 145 Units
               </span>
               <h1 className="text-2xl sm:text-3xl font-extrabold leading-tight">
                 Reference & Contextual Practice (145 Units)
