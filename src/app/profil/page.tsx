@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import {
-  AlertTriangle,
   ArrowRight,
+  Award,
   BookMarked,
+  CheckCircle2,
   Clock,
   Flame,
   GraduationCap,
-  Repeat,
+  Lock,
 } from 'lucide-react';
 import { AppShell } from '@/components/layout/AppShell';
 import { ProfileSettingsForm } from '@/components/profile/ProfileSettingsForm';
@@ -23,6 +24,57 @@ export default async function ProfilPage() {
   const profile = await getOrCreateProfile(identity);
   const basicSummary = computeBasicEnglishSummary(profile.basic_english_progress);
   const giuSummary = computeGrammarInUseSummary(profile.grammar_in_use_progress);
+
+  const totalCompleted =
+    basicSummary.completedChaptersCount + giuSummary.completedUnitsCount;
+  const totalRounds =
+    basicSummary.totalRoundsPracticed + giuSummary.totalRoundsPracticed;
+
+  const milestones = [
+    {
+      id: 'first-lesson',
+      title: 'First Step',
+      desc: 'Complete your first chapter or unit',
+      unlocked: totalCompleted >= 1,
+      progress: `${Math.min(totalCompleted, 1)}/1`,
+    },
+    {
+      id: 'streak-3',
+      title: '3-Day Streak',
+      desc: 'Study 3 days in a row',
+      unlocked: profile.streak_days >= 3,
+      progress: `${Math.min(profile.streak_days, 3)}/3 days`,
+    },
+    {
+      id: 'basic-10',
+      title: 'Basic Explorer',
+      desc: 'Finish 10 Basic English chapters',
+      unlocked: basicSummary.completedChaptersCount >= 10,
+      progress: `${Math.min(basicSummary.completedChaptersCount, 10)}/10 ch.`,
+    },
+    {
+      id: 'giu-10',
+      title: 'Grammar Builder',
+      desc: 'Finish 10 Grammar in Use units',
+      unlocked: giuSummary.completedUnitsCount >= 10,
+      progress: `${Math.min(giuSummary.completedUnitsCount, 10)}/10 units`,
+    },
+    {
+      id: 'study-60',
+      title: '1-Hour Club',
+      desc: 'Reach 60 total study minutes',
+      unlocked: profile.total_study_minutes >= 60,
+      progress: `${Math.min(profile.total_study_minutes, 60)}/60 min`,
+    },
+    {
+      id: 'rounds-5',
+      title: 'Practice Pro',
+      desc: 'Complete 5 practice rounds',
+      unlocked: totalRounds >= 5,
+      progress: `${Math.min(totalRounds, 5)}/5 rounds`,
+    },
+  ];
+  const unlockedCount = milestones.filter((m) => m.unlocked).length;
 
   return (
     <AppShell
@@ -131,48 +183,59 @@ export default async function ProfilPage() {
         {/* Simple Settings Form */}
         <ProfileSettingsForm profile={profile} />
 
-        {/* Practice Notes */}
-        <section className="card-elevated p-6 sm:p-8 space-y-4">
-          <div className="flex items-center gap-2">
-            <AlertTriangle className="h-5 w-5 text-amber-500" />
-            <h2 className="text-lg font-extrabold text-slate-900">
-              Recent Correction Notes
-            </h2>
+        {/* Study Milestones */}
+        <section className="card-elevated p-6 sm:p-8 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Award className="h-5 w-5 text-blue-600" />
+              <h2 className="text-lg font-extrabold text-slate-900">
+                Study Milestones
+              </h2>
+            </div>
+            <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-extrabold text-blue-700 border border-blue-200/80">
+              {unlockedCount} / {milestones.length} Unlocked
+            </span>
           </div>
 
-          {profile.recurring_errors.length === 0 ? (
-            <p className="text-xs sm:text-sm text-slate-500">
-              No correction notes yet. Any tricky sentences you fix during practice will be saved
-              here for quick review.
-            </p>
-          ) : (
-            <div className="grid gap-3.5 md:grid-cols-2">
-              {profile.recurring_errors.map((err) => (
-                <div
-                  key={err.pattern_key}
-                  className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-[10px] font-extrabold uppercase text-blue-700">
-                      {err.category}
-                    </span>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-800">
-                      <Repeat className="h-3 w-3" />
-                      Practised {err.occurrences}x
-                    </span>
-                  </div>
-                  <p className="text-sm font-extrabold text-slate-900">{err.title}</p>
-                  <p className="text-xs leading-relaxed text-slate-600">{err.description}</p>
-                  <div className="pt-1 text-xs space-y-1">
-                    <p className="text-slate-600">Prompt: {err.example_wrong}</p>
-                    <p className="font-extrabold text-emerald-700">
-                      ✓ Correct Form: {err.example_right}
-                    </p>
-                  </div>
+          <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+            {milestones.map((m) => (
+              <div
+                key={m.id}
+                className={`rounded-xl border p-4 space-y-2 transition-colors ${
+                  m.unlocked
+                    ? 'border-emerald-200 bg-emerald-50/50'
+                    : 'border-slate-200 bg-slate-50/60'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 text-sm font-extrabold ${
+                      m.unlocked ? 'text-emerald-800' : 'text-slate-700'
+                    }`}
+                  >
+                    {m.unlocked ? (
+                      <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
+                    ) : (
+                      <Lock className="h-3.5 w-3.5 text-slate-400 shrink-0" />
+                    )}
+                    {m.title}
+                  </span>
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
+                      m.unlocked
+                        ? 'bg-emerald-600 text-white'
+                        : 'bg-slate-200/80 text-slate-600'
+                    }`}
+                  >
+                    {m.progress}
+                  </span>
                 </div>
-              ))}
-            </div>
-          )}
+                <p className="text-xs leading-relaxed text-slate-500">
+                  {m.desc}
+                </p>
+              </div>
+            ))}
+          </div>
         </section>
       </div>
     </AppShell>
