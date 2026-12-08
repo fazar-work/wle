@@ -110,7 +110,7 @@ export function GrammarInUseHub({ progressMap }: GrammarInUseHubProps) {
                 16 Sections • 145 Units
               </span>
               <h1 className="text-2xl sm:text-3xl font-extrabold leading-tight">
-                Reference & Contextual Practice (145 Units)
+                Grammar in Use
               </h1>
               <p className="text-xs sm:text-sm text-sky-100 leading-relaxed">
                 Completely separate from Basic English. Study sequentially from Unit 1 or jump
